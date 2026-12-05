@@ -193,7 +193,8 @@ function layout({ title, description, route, body, active = '', image = '/assets
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">${s.christmas ? `
+<script>if (new Date().getMonth() === 11) document.documentElement.classList.add('navidad');</script>` : ''}
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="index, follow, max-image-preview:large">

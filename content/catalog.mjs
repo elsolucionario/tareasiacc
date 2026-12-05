@@ -14,6 +14,9 @@ export const settings = {
   // Vacío = sin contador. Desde localhost se usa el espacio "<espacio>-prueba" para no sumar vistas falsas.
   viewsApi: 'https://abacus.jasoncameron.dev',
   viewsNamespace: 'tareasiacc-biblioteca',
+  // Estilo navideño (guirnalda, nieve y gorros): solo del 1 al 31 de diciembre según la fecha del visitante.
+  // El 1 de enero desaparece solo, sin volver a publicar. false = no se muestra nunca.
+  christmas: true,
 };
 // Países que se muestran con su bandera. Cada uno abre WhatsApp con un mensaje indicando el país.
 export const countries = [
