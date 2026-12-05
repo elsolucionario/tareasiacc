@@ -1,0 +1,333 @@
+## Página 1
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+PAG. 1
+
+Tarea
+
+UNIDAD 2
+
+ESTADÍSTICA APLICADA
+
+## Página 2
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Recuerda que las respuestas que impliquen cálculos deben venir acompañadas del archivo Excel correspondiente, ya que presentar los resultados dentro de cuadros de texto en la plantilla no permite comprobar la aplicabilidad de las fórmulas matemáticas utilizadas. Por ello, debes adjuntar el archivo Excel en el que cada celda evidencie la fórmula aplicada para obtener los resultados solicitados.
+
+• Ten presente que, para evidenciar el uso de Infostat en el desarrollo de la tarea, debes incorporar en el lugar correspondiente de tu informe las capturas de pantalla de cada proceso ejecutado en el software (ingreso de datos, selección de variables, generación de tablas, gráficos y resultados de las funciones estadísticas), esto permite comprobar que el procesamiento de los datos se realizó efectivamente con la herramienta indicada
+
+• Esta evaluación corresponde al nivel 2 de uso de inteligencia artificial. Puedes utilizar herramientas de IA generativa para comprender conceptos estadísticos, resolver dudas sobre el uso de Infostat y revisar la redacción de tu informe, ya que pueden apoyar la elaboración de tu entrega sin reemplazar tu aprendizaje.
+
+Sin embargo, no debes utilizarlas para calcular los coeficientes, construir las tablas y gráficos ni interpretar el modelo de regresión del caso, debido a que estas permiten evidenciar los aprendizajes y habilidades alcanzados. Al final de tu entrega, indica qué herramienta utilizaste y con qué propósito. Si decides no utilizar IA generativa, también debes señalarlo. Ninguna de las dos opciones afectará tu evaluación.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea2) en formato PDF.
+
+Desarrollo de la actividad
+
+PAG. 2
+
+## Página 3
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Caso: vibración de las bombas de alimentación de AcuaSur
+
+AcuaSur, la empresa acuícola de la Región de Los Lagos, tiene 38 bombas de alimentación repartidas entre sus centros de las zonas de Chiloé y del seno de Reloncaví. Tras el análisis de tiempos de reparación, la jefatura de mantenimiento decidió pasar de un esquema reactivo a uno preventivo, y para eso necesita saber cada cuántas horas de operación conviene intervenir las bombas.
+
+El fabricante recomienda detener una bomba cuando su vibración alcanza 4,5 mm/s, porque sobre ese valor el desgaste de rodamientos se acelera y la falla suele ocurrir en pocos días. Hoy las bombas se mantienen cada 1.500 horas por costumbre, pero en el último trimestre tres de ellas fallaron antes de llegar a esa cifra. El equipo técnico midió la vibración de 20 bombas junto con las horas acumuladas desde su última mantención, y registró además la zona y la temperatura del agua al momento de la medición.
+
+La jefatura te encarga, en tu rol dentro del área de mantenimiento, analizar esos registros en Infostat para describir la forma de la distribución de la vibración, medir la relación entre horas de operación y vibración y proponer un intervalo de mantención preventiva sustentado en un modelo de regresión. Los datos se presentan en la Tabla 1.
+
+Si la vibración sube con las horas, ¿en qué momento deja de ser razonable esperar a las
+
+1.500 horas?
+
+Equipo Zona Horas de operación desde la última mantención
+
+Vibración (mm/s) Estado Temperatura del agua (°C)
+
+BA-01 Chiloé 1197 4,3 Alerta 13,2
+
+BA-02 Chiloé 1442 4,1 Alerta 12,2
+
+BA-03 Chiloé 1641 5,9 Crítico 10,9
+
+BA-04 Chiloé 363 2,5 Normal 9,1
+
+BA-05 Reloncaví 547 2,4 Normal 9,8
+
+BA-06 Chiloé 1475 6,0 Crítico 12,1
+
+BA-07 Chiloé 912 4,4 Alerta 10
+
+BA-08 Chiloé 545 4,5 Crítico 13,4
+
+BA-09 Chiloé 663 3,5 Normal 9,9
+
+BA-10 Chiloé 1750 5,6 Crítico 13,8
+
+BA-11 Chiloé 1630 5,3 Crítico 13,7
+
+BA-12 Reloncaví 622 3,2 Normal 10,5
+
+BA-13 Reloncaví 1165 4,9 Crítico 9,3
+
+BA-14 Reloncaví 769 3,2 Normal 11,4
+
+BA-15 Chiloé 705 2,3 Normal 10,3
+
+BA-16 Reloncaví 1702 5,7 Crítico 13,2
+
+BA-17 Chiloé 229 1,9 Normal 11,3
+
+BA-18 Chiloé 1332 4,2 Alerta 9,6
+
+PAG. 3
+
+## Página 4
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Equipo Zona Horas de operación desde la última mantención
+
+Vibración (mm/s) Estado Temperatura del agua (°C)
+
+BA-19 Reloncaví 594 3,0 Normal 13,5
+
+BA-20 Reloncaví 601 2,3 Normal 9,5 Tabla 1. Registro de 20 mediciones de bomba de alimentación de AcuaSur
+
+Fuente: elaboración propia
+
+A continuación, desarrolla las siguientes actividades:
+
+1. Construye una tabla de frecuencia bivariada que organice los equipos según zona y
+
+estado.
+
+a) Construye la tabla de frecuencias absolutas cruzando zona (filas) y estado
+
+(columnas), con totales marginales.
+
+b) Agrega los porcentajes por fila, de modo que cada zona sume 100 %.
+
+c) Indica qué zona concentra la mayor proporción de equipos en estado alerta o
+
+crítico y justifica con los porcentajes.
+
+Procedimiento sugerido: Abrir Infostat / Archivo / Nueva tabla / Ingresar las columnas Zona y Estado (categóricas) y Horas, Vibración, Temperatura (numéricas) de las 20 bombas / Estadísticas / Tablas de contingencia (o Frecuencias cruzadas, según la versión) / seleccionar Zona como variable fila y Estado como variable columna / marcar porcentaje por fila / Aceptar / capturar la tabla con conteos y totales marginales / calcular manualmente el % de "Alerta + Crítico" por zona sumando las columnas correspondientes de cada fila.
+
+2. Calcula el coeficiente de asimetría de Fisher de la variable vibración mediante uso de
+
+Infostat.
+
+a) Calcula el coeficiente e incorpora la salida de Infostat.
+
+b) Interpreta el signo y la magnitud del coeficiente obtenido.
+
+c) Compara la media y la mediana de la vibración y explica si esa comparación es
+
+coherente con el coeficiente.
+
+Procedimiento sugerido: Estadísticas / Medidas de resumen / seleccionar Vibración / marcar Media, Mediana y Asimetría (Coef. de Fisher) / Aceptar / capturar el resultado / comparar el signo del coeficiente obtenido con la relación entre media y mediana, considerando que un valor cercano a 0 (dentro de ±0,5) indica una distribución aproximadamente simétrica, independiente de cuál de las dos medidas sea mayor.
+
+PAG. 4
+
+## Página 5
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+3. Determina el coeficiente de curtosis de la variable vibración utilizando Infostat.
+
+a) Determina el coeficiente e incorpora la salida de Infostat.
+
+b) Clasifica la distribución como leptocúrtica, mesocúrtica o platicúrtica,
+
+indicando el criterio que usaste.
+
+c) Explica qué implica esa forma para la frecuencia de valores extremos de
+
+vibración en los equipos.
+
+Procedimiento sugerido: En la misma ventana de Estadísticas / Medidas de resumen sobre Vibración, marcar adicionalmente Curtosis / Aceptar / capturar el resultado / clasificar la distribución usando el criterio: curtosis < -0,5 aprox.
+
+platicúrtica; cercana → a 0 mesocúrtica; > 0,5 aprox.
+
+leptocúrtica.
+
+→ →
+
+4. Determina la covarianza con el coeficiente de correlación entre horas de operación y
+
+vibración, en Infostat y en planilla de cálculo.
+
+a) Determina la covarianza muestral con ambas herramientas y compara los
+
+resultados.
+
+b) Determina el coeficiente de correlación de Pearson.
+
+c) Analiza la dirección y la fuerza de la asociación a partir del coeficiente de
+
+correlación.
+
+d) Explica por qué la covarianza por sí sola no permite juzgar la fuerza de la
+
+asociación.
+
+Procedimiento sugerido:
+
+En Infostat:
+
+• Para obtener la covarianza muestral: ingresar a Estadísticas / Análisis multivariado / Estadística descriptiva multivariada / Matriz de Covarianzas Total (insesgada) / seleccionar Horas de operación y Vibración / Aceptar / capturar la salida correspondiente a la covarianza.
+
+• Para obtener el coeficiente de correlación de Pearson: ingresar a Estadísticas / Análisis de correlación / Coeficientes de correlación / seleccionar Horas de operación y Vibración / seleccionar Pearson / Aceptar / capturar la salida correspondiente al coeficiente de correlación.
+
+En Excel (planilla de cálculo): transcribe las columnas Horas y Vibración de forma vertical. Calcula la covarianza muestral con =COVARIANZA.M(rango_horas; rango_vibración) y el coeficiente de correlación con
+
+PAG. 5
+
+## Página 6
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+=COEF.DE.CORREL(rango_horas; rango_vibración). Compara ambos resultados con los que entregó Infostat — deberían coincidir o ser muy cercanos.
+
+5. Examina el coeficiente de determinación del modelo de regresión de vibración en
+
+función de horas de operación generado con Infostat.
+
+a) Genera el modelo de regresión lineal simple e incorpora la salida con el valor de
+
+R².
+
+b) Interpreta el valor de R² como porcentaje de la variabilidad de vibración
+
+explicada por el modelo.
+
+c) Señala qué porcentaje queda sin explicar y propón un factor del caso que
+
+podría explicar parte de esa diferencia.
+
+Procedimiento sugerido: Estadísticas / Regresión lineal / seleccionar Vibración como variable dependiente y Horas de operación como variable regresora (independiente) / Aceptar / capturar la salida, identificando el valor de R² en la tabla de resultados / interpretar (1-R²) como el porcentaje de variabilidad no explicada por el modelo.
+
+6. Establece la relación entre el coeficiente de determinación, la covarianza y el
+
+coeficiente de correlación obtenidos en Infostat.
+
+a) Calcula el coeficiente de correlación a partir de la covarianza y de las
+
+desviaciones estándar de ambas variables, mostrando el procedimiento.
+
+b) Verifica que el cuadrado del coeficiente de correlación coincide con el R² del
+
+modelo.
+
+c) Explica qué información entrega cada uno de los tres valores y por qué están
+
+conectados.
+
+Procedimiento sugerido: En Excel, con las columnas de Horas y Vibración ya transcritas: calcula la desviación estándar de cada variable con =DESVEST.M(rango), y la covarianza con =COVARIANZA.M(rango_horas; rango_vibración) (mismos valores usados en la pregunta 4). Aplica manualmente la fórmula r = covarianza / (desviación estándar horas × desviación estándar vibración) en una celda, mostrando cada término. Eleva ese resultado al cuadrado y compáralo con el R² obtenido en Infostat en la pregunta 5 — ambos valores deben coincidir.
+
+7. Elabora un gráfico de dispersión que represente los pares de datos de horas de
+
+operación y vibración.
+
+a) Elabora el gráfico con horas de operación en el eje horizontal y vibración en el
+
+eje vertical, con títulos y unidades.
+
+PAG. 6
+
+## Página 7
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+b) Incorpora la recta de regresión en el gráfico.
+
+c) Agrega una línea horizontal en el límite de 4,5 mm/s e identifica el equipo más
+
+alejado de la tendencia.
+
+Procedimiento sugerido: En Infostat, en el módulo de Estadísticas / Regresión lineal genera automáticamente el gráfico de dispersión con la recta de regresión incorporada; realiza una capture del grafico generado
+
+8. Interpreta el comportamiento de los datos mediante el modelo de regresión,
+
+analizando la tendencia observada en el gráfico de dispersión.
+
+a) Escribe la ecuación del modelo con sus coeficientes.
+
+b) Interpreta la pendiente en las unidades del caso.
+
+c) Estima con el modelo el valor de horas de operación en que la vibración alcanza
+
+el límite de 4,5 mm/s.
+
+d) Recomienda a AcuaSur un intervalo de mantención preventiva, comparándolo
+
+con el intervalo actual y considerando qué tan confiable es el modelo.
+
+Procedimiento sugerido: Toma la ecuación del modelo obtenida en la salida de Infostat de la pregunta 5 (Vibración = a + b × Horas). En una celda de Excel o con calculadora, despeja Horas a partir de Vibración = 4,5, es decir: Horas = (4,5 − a) / b. Usa ese resultado para comparar con el intervalo actual de mantención (1.500 horas) y fundamentar la recomendación, considerando además el valor de R² (pregunta 5) como medida de qué tan confiable es la proyección del modelo.
+
+PAG. 7
+
+## Página 8
+
+TAREA UNIDAD 2 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Indicadores de Evaluación
+
+• Construye tablas de frecuencia bivariadas organizando datos de dos variables mediante diversos criterios de clasificación.
+
+• Calcula el coeficiente de asimetría de Fisher utilizando datos organizados en tablas o conjuntos numéricos mediante uso de Infostat.
+
+• Determina el coeficiente de Curtosis a partir de conjuntos de datos utilizando Infostat para el análisis estadístico.
+
+• Determina la covarianza con el coeficiente de correlación a partir de datos bivariados, analizando la dirección y fuerza de la asociación entre variables en Infostat y planilla de cálculo.
+
+• Examina el coeficiente de determinación interpretando su valor a partir de modelos de regresión generados con Infostat.
+
+• Establece una relación entre el coeficiente de determinación, a partir de la covarianza y el coeficiente de correlación obtenidos mediante Infostat.
+
+• Elabora gráficos de dispersión representando pares de datos mediante herramientas digitales de análisis.
+
+• Interpreta el comportamiento de los datos mediante el modelo de regresión, analizando la tendencia observada en el gráfico de dispersión.
+
+PAG. 8

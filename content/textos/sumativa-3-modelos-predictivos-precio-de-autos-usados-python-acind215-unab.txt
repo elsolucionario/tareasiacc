@@ -1,0 +1,79 @@
+## Página 1
+
+ACIND215
+
+Sumativa 3: Modelos predictivos
+
+## Página 2
+
+Sumativa 3: Modelos predictivos 2
+
+MODELOS PREDICTIVOS
+
+Utilice el conjunto de datos preprocesado en la etapa anterior (Evaluación Sumativa 2:
+
+Preprocesamiento) para realizar predicciones utilizando modelos predictivos.
+
+Tiene que usar el archivo Excel generado en la Sumativa 2 para poder cumplir con el siguiente objetivo planteado en el caso trimestral:
+
+• Predecir el precio de venta de autos usados: A partir de los datos históricos de
+
+ventas, la empresa desea crear modelos que permitan estimar de manera precisa el precio de venta de sus autos.
+
+DESARROLLO
+
+Utilice lenguaje Python, para realizar los siguientes puntos:
+
+1. Identifique las variables independientes y dependiente (objetivo). Luego realice una
+
+separación del dataset en conjuntos de entrenamiento (train) y prueba (test) para
+
+validar los resultados de los modelos.
+
+2. Experimente con distintos algoritmos para realizar sus predicciones de prueba,
+
+con un mínimo de 5 modelos (se aconsejan 10 para obtener mejores resultados).
+
+3. Evalúe el nivel de error y exactitud de cada modelo. Compare los modelos
+
+realizados. Interprete los resultados de cada modelo.
+
+4. Seleccione el modelo ganador con base en los criterios de la etapa de evaluación,
+
+justificando su elección y realice una implementación de dicho modelo para
+
+obtener predicciones operativas (inferencia).
+
+5. Redacte una conclusión donde interprete los resultados de las predicciones
+
+operativas realizadas con el modelo ganador.
+
+6. Indique al menos 3 referencias bibliográficas utilizadas en su trabajo, en norma
+
+APA (puede incluir la documentación de las librerías de Python).
+
+## Página 3
+
+Sumativa 3: Modelos predictivos 3
+
+CÓDIGO
+
+Utilice como base el código presente en el archivo 3_Guia_Modelos_Predictivos.ipynb para realizar su entrega. Debe adaptar el código al archivo Excel preprocesado en la entrega anterior (Sumativa 2).
+
+La entrega NO es solo código, debe agregar bloques de texto para escribir sus interpretaciones, explicaciones y justificaciones.
+
+ENTREGABLE
+
+Entregue su trabajo en un Notebook de Python en formato .ipynb.
+
+La evaluación es de carácter grupal, con un máximo de 5 integrantes por grupo.
+
+El nombre del archivo se debe ajustar al siguiente ejemplo:
+
+acin215_NRC_grupo1.ipynb, y no debe incluir tildes, símbolos, letra “ñ”, un solo guion medio o bajo, y no superar los 20 caracteres.
+
+Deben indicar su NRC, numero de grupo y los integrantes.
+
+NOTA
+
+Revise los criterios de evaluación presentes en la rúbrica para desarrollar el entregable.

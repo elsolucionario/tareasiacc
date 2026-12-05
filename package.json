@@ -1,0 +1,20 @@
+{
+  "name": "tareasiacc",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "pdf": "python scripts/procesar_pdfs.py",
+    "pdf:marca": "python scripts/remarcar_pdfs.py",
+    "imagenes": "python scripts/procesar_imagenes.py",
+    "figuras": "python scripts/figuras.py",
+    "referencias": "python scripts/referencias.py",
+    "wifi": "node scripts/serve.mjs --wifi"
+  }
+}

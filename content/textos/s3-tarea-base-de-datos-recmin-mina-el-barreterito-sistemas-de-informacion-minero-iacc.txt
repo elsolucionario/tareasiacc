@@ -1,0 +1,75 @@
+## Página 1
+
+Sistemas de Información Minero Semana 3
+
+TAREA
+
+## Página 2
+
+Sistemas de Información Minero
+
+Nombre: Base de datos
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea3) en formato PDF.
+
+## Página 3
+
+Sistemas de Información Minero
+
+2. Desarrollo de la actividad
+
+Situación
+
+Se te contacta desde la empresa Mining Exploration Limited para ofrecerte el cargo de Ingeniero de Diseño y Planificación para el proyecto de Mina El Barreterito. Para esta tarea, se te otorgó acceso al software Recmin que debes descargar desde el siguiente enlace:
+
+https://recmin.com/WP/?page_id=4459
+
+Junto con esto, se te envía el siguiente mensaje:
+
+Estimado(a) Ingeniero(a) en Minas:
+
+Junto con saludar, te doy la bienvenida a Mining Exploration Ltd., como Ingeniero(a) de Diseño y Planificación para el proyecto de Mina El Barreterito.
+
+Adjunto encontrarás la base de datos correspondiente a la información geológica del sector a explotar.
+
+Favor redactar un informe sobre los datos del proyecto con el software que instalaste en tu equipo, para presentar el inicio del diseño de la mina.
+
+Atte.
+
+A continuación, realiza un informe con lo siguiente:
+
+1. Construye una tabla ordenando los datos y clasificándolos en grupos de acuerdo con el sector explotable en el cual se encuentran.
+
+2. Carga en el software los datos adjuntos que permitan iniciar el proyecto que nombrarás “Barreterito_TuPrimerApellido”. Presenta las capturas de pantalla que evidencien los tres pasos necesarios para esta tarea (Editar yacimientos; Nombrar proyecto; Visualizar correcta carga de datos).
+
+3. Presenta una captura de pantalla donde se visualice el inicio del software en su módulo 3D, con los datos cargados exitosamente en los pasos anteriores.
+
+## Página 4
+
+Sistemas de Información Minero
+
+Indicadores de Evaluación
+
+Organiza los datos mineros considerando su importancia y definición, con la finalidad de desarrollar el modelo de bloques de un proyecto minero.
+
+Efectúa la carga de la información considerando la base de datos mineros, con el objetivo de desarrollar un modelo de bloques de un proyecto de exploración minera.
+
+Realiza la carga de información de la base de datos en software minero, considerando su importancia, con el objetivo de desarrollar un modelo de bloques de un proyecto minero.

@@ -1,0 +1,98 @@
+{
+  "s6-tarea-simbologia-canerias-pid-interpretacion-de-planos": [
+    {
+      "src": "/assets/documents/s6-tarea-simbologia-canerias-pid-interpretacion-de-planos/figura-4-1.jpg",
+      "page": 4,
+      "width": 1000,
+      "height": 773,
+      "caption": "Figura 1. Plano en AutoCAD P&ID, área de plano asignada",
+      "ocr": ""
+    },
+    {
+      "src": "/assets/documents/s6-tarea-simbologia-canerias-pid-interpretacion-de-planos/figura-4-2.jpg",
+      "page": 4,
+      "width": 355,
+      "height": 225,
+      "caption": "Figura 2. Designación",
+      "ocr": "LETRA Variable medir XXX"
+    },
+    {
+      "src": "/assets/documents/s6-tarea-simbologia-canerias-pid-interpretacion-de-planos/figura-5-1.jpg",
+      "page": 5,
+      "width": 1083,
+      "height": 1050,
+      "caption": "Figura 3. Plano en AutoCAD P&ID, área de plano asignada.",
+      "ocr": "TURPENTINE CONDENSER Pam VENT CYCLONE"
+    },
+    {
+      "src": "/assets/documents/s6-tarea-simbologia-canerias-pid-interpretacion-de-planos/figura-6-1.jpg",
+      "page": 6,
+      "width": 1200,
+      "height": 556,
+      "caption": "Imagen 4. Ejemplo de uso de herramientas en dibujo DWG a la izquierda un plano isométrico y a la derecha un plano de",
+      "ocr": ""
+    }
+  ],
+  "s7-tarea-simbologia-electrica-edificacion-motores-interpretacion-de-planos": [
+    {
+      "src": "/assets/documents/s7-tarea-simbologia-electrica-edificacion-motores-interpretacion-de-planos/figura-5-1.jpg",
+      "page": 5,
+      "width": 588,
+      "height": 447,
+      "caption": "Fuente. Cebolla y Santoro (2019)",
+      "ocr": "KM2 KMI KM1"
+    },
+    {
+      "src": "/assets/documents/s7-tarea-simbologia-electrica-edificacion-motores-interpretacion-de-planos/figura-6-1.jpg",
+      "page": 6,
+      "width": 1200,
+      "height": 399,
+      "caption": "Figura 2. Ejemplos para usar la herramienta capa y grosor",
+      "ocr": "Ejemplo ‘uente Cebolla Santoro PLANO TRABAJAR SALA"
+    }
+  ],
+  "s8-tarea-simbologia-arquitectonica-autocad-interpretacion-de-planos": [
+    {
+      "src": "/assets/documents/s8-tarea-simbologia-arquitectonica-autocad-interpretacion-de-planos/figura-4-1.jpg",
+      "page": 4,
+      "width": 988,
+      "height": 879,
+      "caption": "Imagen 1. Plano simple. Fuente. Elaboración propia.",
+      "ocr": ""
+    }
+  ],
+  "s9-evaluacion-final-interpretacion-de-planos-industriales": [
+    {
+      "src": "/assets/documents/s9-evaluacion-final-interpretacion-de-planos-industriales/figura-4-1.jpg",
+      "page": 4,
+      "width": 796,
+      "height": 779,
+      "caption": "Figura 1. Plano detallado de la pieza mecánica",
+      "ocr": ""
+    },
+    {
+      "src": "/assets/documents/s9-evaluacion-final-interpretacion-de-planos-industriales/figura-6-1.jpg",
+      "page": 6,
+      "width": 1200,
+      "height": 501,
+      "caption": "Figura 2. Ejemplo de un diagrama de tuberías (P&ID)",
+      "ocr": ""
+    },
+    {
+      "src": "/assets/documents/s9-evaluacion-final-interpretacion-de-planos-industriales/figura-6-2.jpg",
+      "page": 6,
+      "width": 511,
+      "height": 537,
+      "caption": "Figura 3. Símbolos comunes en planos de edificaciones eléctricas",
+      "ocr": ""
+    },
+    {
+      "src": "/assets/documents/s9-evaluacion-final-interpretacion-de-planos-industriales/figura-7-1.jpg",
+      "page": 7,
+      "width": 1176,
+      "height": 705,
+      "caption": "Figura 4. Diagrama de sala de circuito eléctrico con simbología de motores",
+      "ocr": "Disparo térmico Parada Marcha KMI KM2 Realimentación Enclavamiento KM1 Bobinas"
+    }
+  ]
+}

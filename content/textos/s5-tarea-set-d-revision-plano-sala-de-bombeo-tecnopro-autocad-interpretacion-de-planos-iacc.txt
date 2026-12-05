@@ -1,0 +1,135 @@
+## Página 1
+
+Interpretación de planos Semana 05
+
+TAREA
+
+## Página 2
+
+Interpretación de Planos
+
+1. Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la unidad. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta unidad.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible
+
+en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar
+
+en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en
+
+formato PDF.
+
+• Para la correcta evaluación de esta actividad, es obligatorio adjuntar el archivo
+
+desarrollado en AutoCAD (formato DWG). La ausencia de este archivo impedirá verificar la elaboración de los dibujos solicitados y afectará la evaluación de los indicadores asociados a representación gráfica y uso de herramientas CAD. No se considerarán como evidencia suficiente únicamente imágenes, capturas de pantalla o documentos que no incluyan el archivo editable generado en AutoCAD.
+
+## Página 3
+
+Interpretación de Planos
+
+2. Desarrollo de la actividad
+
+La empresa TecnoPro Ingeniería Ltda. se encuentra desarrollando el proyecto de una nueva sala de bombeo destinada al abastecimiento de agua para una instalación industrial. Como parte del proceso de control de calidad, todos los planos deben ser revisados antes de ser aprobados y enviados al área de construcción.
+
+Usted forma parte del equipo de revisión técnica y ha recibido el plano de la instalación para verificar que la información representada sea clara, coherente y cumpla con los criterios básicos de interpretación de planos. Durante esta revisión deberá analizar la representación gráfica, identificar los principales elementos y referencias presentes, detectar posibles observaciones técnicas y, posteriormente, realizar las correcciones solicitadas utilizando AutoCAD.
+
+Con base en el plano entregado, responda las siguientes preguntas y desarrolle la actividad práctica solicitada.
+
+Pregunta 01
+
+Observe el plano técnico entregado y responda las siguientes preguntas:
+
+a) ¿Qué tipo de representación gráfica corresponde al plano presentado (vista en planta, corte o detalle)? Justifique brevemente su respuesta.
+
+b) Identifique cinco elementos principales representados en el plano, indicando su nombre o código de identificación.
+
+c) Seleccione dos símbolos o elementos gráficos presentes en el plano (por ejemplo, cotas, ejes, flechas de flujo o simbología de equipos) y explique qué información aportan para su correcta interpretación.
+
+Pregunta 02
+
+Revise el plano y responda:
+
+a) Identifique dos elementos que utilicen la misma simbología o que se repitan dentro del plano.
+
+b) Mencione las referencias gráficas que facilitan la ubicación de los componentes.
+
+c) Explique por qué mantener una representación uniforme de la simbología mejora la interpretación del plano.
+
+Pregunta 03
+
+a) ¿Qué aspectos del dibujo revisaría antes de realizar modificaciones?
+
+## Página 4
+
+Interpretación de Planos
+
+b) Mencione cuatro comandos de AutoCAD que considere necesarios para efectuar la revisión y posterior edición del plano, indicando la función de cada uno.
+
+Pregunta 04
+
+Durante la revisión del plano, detecte al menos cuatro observaciones técnicas que deban ser corregidas antes de aprobar el documento.
+
+Para cada observación indique:
+
+• El elemento involucrado
+
+• La situación detectada
+
+• La acción correctiva que propone.
+
+Pregunta 05
+
+Abra el archivo AutoCAD entregado y realice las siguientes modificaciones:
+
+• Reubique los elementos que se encuentran mal posicionados o causando interferencias
+
+utilizando el comando MOVER.
+
+• Corrija la orientación de la válvula V-103 utilizando el comando GIRAR.
+
+• Elimine las líneas sobrantes mediante RECORTA Y BORRAR.
+
+• Incorpore el texto faltante al equipo correspondiente utilizando el comando TEXT.
+
+• Guarde el archivo con el nombre: Tarea5_Apellido_Nombre.dwg Finalmente, adjunte el archivo DWG junto con la respuesta de la evaluación.
+
+## Página 5
+
+Interpretación de Planos
+
+Indicadores de Evaluación
+
+Examina planos técnicos simples reconociendo vistas, cortes, acotaciones, simbología, relaciones espaciales y elementos principales.
+
+Distingue esquemas y componentes representados en distintos tipos de planos identificando conexiones, elementos repetitivos, interferencias, ejes, niveles y referencias básicas.
+
+Reconoce el entorno de trabajo de AutoCAD, identificando las primeras acciones y comandos básicos para el dibujo inicial.
+
+Identifica interferencias simples y la ubicación de elementos principales en planos básicos, reconociendo la relación entre componentes de distintas áreas como arquitectura, procesos o piezas simples.
+
+Desarrolla dibujos técnicos básicos en AutoCAD mediante el uso de herramientas de dibujo y edición, organización por capas y construcción de figuras geométricas simples.

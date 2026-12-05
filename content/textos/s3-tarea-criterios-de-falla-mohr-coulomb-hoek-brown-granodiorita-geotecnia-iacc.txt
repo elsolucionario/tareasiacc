@@ -1,0 +1,83 @@
+## Página 1
+
+Geotecnia Semana 3
+
+TAREA
+
+## Página 2
+
+Geotecnia
+
+Nombre: Criterios de Falla
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea3).
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+Al laboratorio del cual estás a cargo, llegan 25 muestras procedentes de una mina del norte de Chile con el fin de evaluar los parámetros de resistencia de la roca, para un proyecto de expansión con roca de predominancia de granodiorita.
+
+Para esta evaluación se realizan los siguientes ensayos:
+
+Ensayo σ1 [MPa] σ3 [MPa] 1 85,1 10 2 105,3 14,2 3 163,9 18,7 4 133,4 23,5 5 145,7 28,9 6 138,5 32,1 7 155,9 35,8 8 172 40,2 9 180,3 45,3 10 190 49,7 11 195,8 52,9 12 202 58,4 13 120,4 63,1 14 218,7 67,5 15 156,6 72,8 16 238,4 78,2 17 245 82,5 18 250,7 88,3 19 191,5 92,1 20 265,3 95,7 21 275 98,9 22 283,5 102,4 23 290,1 105,8 24 333,4 109,3 25 302,3 112,5 Tabla 1: Magnitud de los esfuerzos aplicados en ensayos triaxiales.
+
+Fuente Elaboración propia.
+
+El ángulo de fricción observado, se encuentra en un rango de 35 a 38°.
+
+A continuación, responde las siguientes preguntas:
+
+1. Considerando los ensayos y las cargas aplicadas ¿Cuál es la resistencia a la compresión que
+
+presentan las muestras? Justifica a partir al cálculo de los criterios de falla.
+
+## Página 4
+
+Geotecnia
+
+2. Grafica las variables de los criterios de falla presentando la ecuación de la recta ajustada a
+
+los ensayos. Justifica la razón de esta ecuación considerando las variables determinadas.
+
+3. Según los ensayos realizados y la ecuación de la recta ajustada ¿Qué comportamiento
+
+presentan las muestras de roca?
+
+Indicadores de Evaluación
+
+Identifica los criterios de falla a partir de sus conceptos, con el objetivo de reconocer las variables asociadas al comportamiento de las rocas.
+
+Considera las variables y criterios de Mohr-Coulomb y Hoek & Brown a partir de sus elementos, con la finalidad de identificar los esfuerzos actuantes en la roca que permitan predecir su falla.
+
+Discrimina el comportamiento del macizo rocoso y roca intacta considerando los criterios, con el propósito de evaluar la falla que permita mejorar el diseño de labores mineras.

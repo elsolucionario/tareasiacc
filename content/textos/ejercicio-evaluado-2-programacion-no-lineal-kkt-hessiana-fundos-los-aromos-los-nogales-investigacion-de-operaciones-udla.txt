@@ -1,0 +1,219 @@
+## Página 1
+
+EJERCICIO EVALUADO N° 2
+
+Este material es de propiedad de la Universidad de las Américas con uso exclusivo para fines académicos
+
+Asignatura EIN7937: Investigación de Operaciones
+
+Unidad
+
+Unidad 4: programación no lineal
+
+• Optimización Restringida
+
+• Condiciones de Karush-Kuhn-Tucker (KKT)
+
+• Optimización Restringida.
+
+• Revisión de Solvers para Programación No Lineal
+
+Semana N° 4 y 5
+
+Resultados de aprendizaje
+
+RAA6: Aplicar los conocimientos de programación lineal, no lineal, lineal entera, lineal entera binaria y flujos de redes en la formulación y resolución de problemas de optimización.
+
+RAA8: Demostrar una actitud responsable hacia las exigencias propias de la asignatura.
+
+Tipo de trabajo GRUPAL
+
+Formato de entrega Documento PDF
+
+## Página 2
+
+INSTRUCIONES
+
+Estimado/a estudiante esta evaluación corresponde al EJERCICIO EVALUADO 2 del plan de evaluación de la asignatura. Para su realización, debes tener en cuenta los siguientes puntos:
+
+Esta evaluación debe ser resuelta en grupos de máximo 4 integrantes, del mismo NRC.
+
+Respetar las fecha y hora tope para la entrega del informe con las respuestas.
+
+EL tiempo para el desarrollo de esta actividad es ILIMITADO entre el día y hora de inicio y el día y hora de finalización establecido.
+
+El informe digital, debe ser entregado en formato .pdf. Debe tener una portada, con el nombre completo de los estudiantes del grupo, NRC al cual pertenecen, nombre y sigla de la asignatura y logo de la UDLA.
+
+En el informe no es necesario volver a escribir las preguntas. Solo deben identificar con un número, o la frase PREGUNTA 1, PREGUNTA 2, cada una de sus respuestas.
+
+Puede utilizar para sus cálculos, además del desarrollo analítico, la utilización de algún software como SOLVER-MS-Excel, POM-QM, R, PHYTON o cualquier otro software de resolución de modelos de optimización. El desarrollo escrito más los procesos utilizados con el software, presentando las capturas de las imágenes, con los datos ingresados y/o códigos realizados, así como la de los resultados, deben ser entregados en el informe, a través del Blackboard.
+
+Es conveniente identificar sus archivos de entrega. Por ejemplo, el nombre de sus archivos puede tener el siguiente formato NRC-APELLIDO1-NOMBRE1- EXAMEN
+
+Ejemplo:
+
+8435-FERNANDEZ-MIGUEL-EXAMEN
+
+Deberán cargar en el Blackboard UN SOLO archivo de respuestas o informe de respuestas por grupo.
+
+La evaluación consta de DOS (2) problemas de desarrollo y cada uno tiene su puntaje asignado, con un total de 100 puntos.
+
+Toda similitud entre el desarrollo entregado y el de otro estudiante, o con una respuesta generada por una herramienta de inteligencia artificial sin evidencia de trabajo propio, será evaluada según el reglamento de la UDLA.
+
+ÉXITOS.
+
+Este material es de propiedad de la Universidad de las Américas con uso exclusivo para fines académicos
+
+## Página 3
+
+PROBLEMA 1: Caso: Fundo Agroexportador "Los Aromos" (60 puntos)
+
+El fundo agroexportador "Los Aromos", ubicado en la Región de Valparaíso, debe planificar la expansión de su superficie cultivada para la próxima temporada, destinando nuevas hectáreas a dos cultivos de exportación: Paltos y Arándanos. La gerencia necesita decidir cuántas hectáreas nuevas destinar a cada cultivo para maximizar la utilidad neta total.
+
+El área de estudios agronómicos y comerciales de la empresa estimó lo siguiente:
+
+Ingresos: si se destinan "x" hectáreas nuevas a Paltos, el ingreso neto por hectárea será de (50 − x) miles de dólares, ya que a medida que aumenta la superficie exportadora se satura el mercado y cae el precio promedio obtenido. Si se destinan "y" hectáreas nuevas a Arándanos, el ingreso neto por hectárea será de (60 − y) miles de dólares, por la misma razón.
+
+Costos de desarrollo: el costo total de habilitación de suelo y sistemas de riego tecnificado para las x hectáreas de Paltos es de 1,5x² miles de dólares (crece más que proporcionalmente porque las nuevas hectáreas disponibles tienen peor calidad de suelo y mayor distancia a las fuentes de agua). El costo total para las y hectáreas de Arándanos es de 2y² miles de dólares (los arándanos requieren sistemas de riego por goteo más sofisticados a mayor escala).
+
+Además, existen las siguientes limitaciones:
+
+(1) Superficie disponible: por restricciones prediales, la suma de las nuevas hectáreas destinadas a ambos cultivos no puede exceder las 30 hectáreas disponibles en el fundo.
+
+(2) Presupuesto: el capital total disponible para el desarrollo de ambos cultivos esta temporada es de 400 mil dólares.
+
+Se desea determinar cuántas hectáreas destinar a cada cultivo de manera de maximizar la utilidad neta global.
+
+Se pide:
+
+1. Formule el problema de programación no lineal (PPNL) para ayudar al fundo a maximizar su utilidad neta.
+
+a) Variables de decisión. (5 puntos)
+
+b) Función objetivo. (10 puntos)
+
+c) Restricciones. (5 puntos)
+
+2. Resuelva el problema de programación no lineal. (20 puntos)
+
+Puede emplear un software de PNL (Excel-Solver, POM-QM, R, Python), presentando las capturas con los datos ingresados y/o el código empleado y los resultados obtenidos; o resolverlo analíticamente mediante multiplicadores de Lagrange y condiciones KKT. La solución debe indicar la cantidad de hectáreas óptimas a destinar a cada cultivo y la utilidad neta máxima, en miles de dólares.
+
+3. Interprete la siguiente situación. (20 puntos)
+
+En base a la solución óptima calculada en la pregunta anterior, ¿cuál es la razón de no poder aumentar la superficie destinada a cada cultivo, si el gasto total incurrido está por debajo de la máxima disponibilidad presupuestaria de 400 mil dólares y la superficie total utilizada está por debajo del máximo de 30 hectáreas disponibles?
+
+Este material es de propiedad de la Universidad de las Américas con uso exclusivo para fines académicos
+
+## Página 4
+
+PROBLEMA 2: Caso: Fundo Agrícola "Los Nogales" (40 puntos)
+
+El fundo agrícola "Los Nogales" produce nueces de exportación y busca maximizar la ganancia neta por hectárea de su próxima temporada. El equipo agronómico determinó que la ganancia depende de la dosis aplicada de dos fertilizantes: fertilizante nitrogenado (x₁) y fertilizante fosfatado (x₂), ambos medidos en sacos estándar aplicados por hectárea.
+
+A partir de ensayos de campo de temporadas anteriores, el equipo de agronomía ajustó la siguiente función de ganancia neta por hectárea, en miles de dólares:
+
+g(x₁, x₂) = 12x₁ + 9x₂ − x₁² − x₂² + x₁x₂
+
+El término x₁x₂ refleja un efecto de sinergia entre ambos nutrientes: la aplicación conjunta de nitrógeno y fósforo mejora la absorción de nutrientes por parte del cultivo, más allá del efecto de cada fertilizante por separado.
+
+El fundo no tiene, por ahora, una restricción de presupuesto para la compra de fertilizantes, por lo que el objetivo es encontrar la dosis de cada fertilizante que maximice la ganancia neta por hectárea, sin más limitación que la propia forma de la función de respuesta agronómica.
+
+Se pide:
+
+1. Determine los puntos críticos o estacionarios de la función de ganancia. (10 puntos)
+
+2. Formule y utilice la matriz Hessiana para clasificar el punto crítico e identifique si corresponde a un máximo, un mínimo o un punto de silla. (10 puntos)
+
+3. Calcule analíticamente la dosis óptima de cada fertilizante (en sacos por hectárea) y la ganancia neta máxima que el fundo puede obtener por hectárea. (10 puntos)
+
+4. Verifique y compare sus resultados analíticos mediante el empleo de algún software de PNL, tales como Excel-Solver, POM-QM, R o Python, presentando las capturas de las imágenes, con los datos ingresados y/o los códigos realizados, así como la de los resultados. (10 puntos)
+
+Este material es de propiedad de la Universidad de las Américas con uso exclusivo para fines académicos
+
+## Página 5
+
+EIN7937: Investigación de Operaciones - Rúbrica de Evaluación del Ejercicio Evaluado N° 2
+
+Método de asignación del puntaje
+
+Cumple con todos los criterios 100%
+
+Cumple con más del 50% de los criterios 51 a 99%
+
+Cumple con menos del 50% de los criterios 1 a 50%
+
+No cumple con la tarea 0% TOTAL PUNTOS:
+
+Pregunta Criterios
+
+No cumple
+
+con la
+
+tarea
+
+Cumple con menos del 50% de
+
+los criterios
+
+Cumple con más del 50% de
+
+los criterios
+
+Cumple con todos
+
+los criterios
+
+Comentarios
+
+PREGUNTA 1 PUNTAJE
+
+1.a. Variables de decisión Identificar de las Variables de decisión 0 0,1 a 2,5 2,6 a 4,9 5
+
+1.b. Función objetivo Plantear la Función Objetivo 0 0,1 a 5 5,1 a 9,9 10
+
+1.c. Restricciones Plantear las Restricciones 0 0,1 a 2,5 2,6 a 4,9 5
+
+2. Solución óptima: con software y/o analítica
+
+Determinar la Solución óptima a través del método de KKT.o con Software
+
+0 0,1 a 10 10,1 a 19,9 20
+
+3. Interpretación de la situación generada por la solución óptima.
+
+Interpretar la situación generada por la solución óptima.
+
+0 0,1 a 10 10,1 a 19,9 20
+
+PREGUNTA 2 PUNTAJE
+
+2.1. Puntos críticos o estacionarios
+
+Encontrar los puntos críticos o estacionarios
+
+0 0,1 a 5 5,1 a 9,9 10
+
+2.2. Matriz Hessiana, puntos máximos o mínimos.
+
+Formular la matriz Hessiana 0 0,1 a 5 5,1 a 9,9 10
+
+2.3. Solución óptima: analítica
+
+Determinar la Solución óptima:
+
+Método Gradiente.
+
+0 0,1 a 5 5,1 a 9,9 10
+
+2.4. Solución óptima: software
+
+Determinar la Solución óptima con software adecuado.
+
+0 0,1 a 5 5,1 a 9,9 10
+
+Este material es de propiedad de la Universidad de las Américas con uso exclusivo para fines académicos
+
+## Página 6
+
+Este material es de propiedad de la Universidad de las Américas con uso exclusivo para fines académicos

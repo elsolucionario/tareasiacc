@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.zip
+*.tmp.pdf
+.DS_Store
+preview.log
+__pycache__/
+# Copias de los PDF con la marca antigua (solo respaldo local, no se publican)
+referencias/pdf-originales/
+# Capturas originales de WhatsApp (tienen nombres y números de alumnos) y borradores sin revisar
+referencias/capturas/
+referencias/revisar/
+# Configuración local del editor y de Claude (no se publica)
+.claude/

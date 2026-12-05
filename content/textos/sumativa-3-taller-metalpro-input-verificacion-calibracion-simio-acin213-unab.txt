@@ -1,0 +1,217 @@
+## Página 1
+
+Simulación de Sistemas Industriales (ACIN213) Del dato al modelo confiable: input, verificación y calibración en el taller MetalPro
+
+Semana 9 Evaluación Sumativa 3
+
+## Página 2
+
+Unidad IV “Modelación del Input, Verificación, Calibración y Validación de Modelos de
+
+Simulación” – Fase III: Discusión ampliada de las soluciones
+
+Resultados de Aprendizaje (o Aprendizajes Esperados)
+
+AE4. Interpretar los métodos de recolección y modelación de datos de input, considerando técnicas de verificación, calibración y validación para asegurar la precisión de los modelos de simulación.
+
+Indicadores de Desempeño (o Indicadores de Logro)
+
+IL 4.1. Diferencian los métodos de estimación de parámetros y las pruebas de bondad de ajuste en función de sus características y requerimientos de aplicación.
+
+IL 4.2. Distinguen la adecuación de los modelos de input multivariados y de series de tiempo, considerando su precisión en la simulación.
+
+IL 4.3. Examinan los procedimientos de verificación y calibración de modelos, identificando posibles fuentes de error en su aplicación.
+
+Instrucciones Generales
+
+Les damos la bienvenida a la Sumativa 3 del curso Simulación de Sistemas Industriales, evaluación que cierra la Fase III de la metodología de casos. Su propósito es que el grupo interprete los métodos de recolección y modelación de los datos de input del caso MetalPro y examine los procedimientos de verificación y calibración del modelo construido, identificando las fuentes de error que pueden afectar su precisión. El producto a entregar es un informe grupal de análisis de caso, acompañado del archivo del modelo construido en SIMIO y de la planilla con los cálculos.
+
+Material de apoyo. Utilicen los recursos de las semanas 7 a 9 disponibles en Canvas: el apunte de recolección de datos e identificación de distribuciones, la infografía de estimación de parámetros y pruebas de bondad de ajuste, el módulo interactivo de selección de modelos de input, la cápsula de modelos multivariados y series de tiempo, la infografía dinámica de verificación, calibración y validación, la guía de discusión ampliada y su solucionario, y el archivo de datos datos_input.xlsx. Usen Excel para los cálculos.
+
+Uso de IA. No se permite emplear herramientas automatizadas de generación de contenidos (IA generativa) para producir respuestas completas; estas herramientas podrán utilizarse únicamente para organizar ideas o mejorar la redacción, siempre que se explicite su uso en el material de apoyo correspondiente.
+
+## Página 3
+
+Consultas al docente. Recuerden que pueden plantear cualquier duda sobre los contenidos o la evaluación en el foro “Consultas al docente”, disponible durante toda la semana para acompañar su proceso de trabajo.
+
+Características de la Evaluación. Esta evaluación es de intencionalidad sumativa y de modalidad grupal (grupos de 3 a 4 integrantes), con agente de heteroevaluación e instrumento rúbrica. Su ponderación es de un 20 % (equivalente a un 14 % en Canvas según la estructura evaluativa del curso).
+
+Retroalimentación. Recibirán retroalimentación grupal en la plataforma mediante la rúbrica en Canvas, con comentarios asociados a cada criterio, dentro de un plazo máximo de 3 días después del cierre de la evaluación.
+
+Instrucciones Específicas
+
+Lean atentamente el siguiente caso, que será la base de todo el informe:
+
+Caso: Taller MetalPro. El taller metalmecánico MetalPro fabrica tres tipos de piezas (tipo 1, tipo 2 y tipo 3) con dos máquinas CNC y una zona de inspección. Las piezas llegan al taller y se distribuyen en 45 % tipo 1, 30 % tipo 2 y 25 % tipo 3. Cada tipo sigue una ruta distinta: las tipo 1 se procesan solo en la Máquina 1; las tipo 2 pasan por la Máquina 1 y luego por la Máquina 2; y las tipo 3 pasan por la Máquina 2 y luego por la Máquina 1. Al terminar su ruta, todas las piezas son revisadas por un operario en la zona de inspección; según los registros históricos, un porcentaje de cada tipo resulta defectuoso y se elimina, mientras que las piezas conformes salen del sistema. El taller opera en turnos de 8 horas y la demanda de piezas se concentra en las primeras horas de cada turno. El archivo datos_input.xlsx, disponible en Canvas, contiene los registros históricos del taller: tiempos entre llegadas, tiempos de proceso por tipo de pieza y máquina, tiempos de inspección, resultados de la inspección, tamaño de los lotes recibidos y tiempos de descarga asociados a cada lote.
+
+Parte 1. Estimación de parámetros y pruebas de bondad de ajuste (IL 4.1 – Criterio 1 – 21 puntos)
+
+a) Seleccionen tres variables del archivo datos_input.xlsx: los tiempos entre llegadas, los tiempos de proceso de un tipo de pieza en una de las máquinas y los tiempos de inspección.
+
+Para cada una, construyan el histograma y propongan una distribución candidata a partir de su forma y de sus estadísticos descriptivos.
+
+b) Estimen los parámetros de cada distribución candidata, indicando explícitamente qué método de estimación utilizaron —método de los momentos o máxima verosimilitud— y por qué resulta adecuado según las características de la variable y la información disponible.
+
+c) Apliquen a cada variable una prueba de bondad de ajuste a un 95 % de confianza, señalando cuál de las dos pruebas disponibles (χ² o Kolmogórov-Smirnov) escogieron en cada caso y qué requisitos de aplicación sustentan esa elección. Presenten hipótesis, estadístico, valor crítico y conclusión.
+
+## Página 4
+
+Parte 2. Adecuación de modelos de input multivariados y de series de tiempo (IL 4.2 – Criterio 2 – 21 puntos)
+
+a) Analicen la relación entre el tamaño de los lotes recibidos y su tiempo de descarga:
+
+construyan el gráfico de dispersión, calculen el coeficiente de correlación y determinen si corresponde tratar ambas variables como independientes o mediante un modelo de input multivariado.
+
+b) Analicen el comportamiento de las llegadas a lo largo del turno: comparen la tasa de llegadas por franja horaria y determinen si corresponde utilizar una tasa constante o un modelo que represente su variación en el tiempo.
+
+c) Para cada uno de los dos análisis anteriores, señalen qué modelo de input resulta adecuado y qué efecto tendría sobre la precisión de la simulación la alternativa descartada.
+
+Parte 3. Verificación y calibración del modelo (IL 4.3 – Criterio 3 – 21 puntos)
+
+a) Construyan el modelo del caso en SIMIO con las distribuciones ajustadas en la Parte 1, aplicando la lógica trabajada en la guía “Pasos Caso 3” (tabla de datos con los tipos de pieza y su mix, tablas de secuencia para las rutas, tiempos por tipo leídos desde la tabla, inspección y separación de piezas conformes y defectuosas). Esta construcción es requisito para desarrollar las tareas evaluadas de esta parte.
+
+b) Verifiquen el modelo: describan al menos dos procedimientos de verificación aplicados (por ejemplo, seguimiento de una entidad por su ruta, conteo de entidades por tipo o prueba de caso extremo), señalando qué comprobó cada uno y qué resultado obtuvieron.
+
+c) Calibren el modelo: comparen los resultados obtenidos con los registros históricos del taller, identifiquen las diferencias y describan los ajustes de parámetros o supuestos que realizaron, justificando por qué se mantienen dentro de rangos plausibles.
+
+d) Identifiquen las posibles fuentes de error presentes en la aplicación de estos procedimientos, señalando en qué etapa del proyecto se origina cada una y cómo la detectaron o cómo podrían detectarla.
+
+Parte 4. Aspectos formales (Criterio 4 – 12 puntos) Cuiden la presentación del informe según lo indicado en el apartado “Aspectos Formales”:
+
+estructura completa, formato, extensión, citación, ortografía, redacción, nombre del archivo y entrega del modelo SIMIO y de la planilla de cálculos.
+
+## Página 5
+
+Aspectos Formales
+
+Considere el siguiente formato (evaluación de modalidad Grupal):
+
+En textos, utilicen letra Arial, tamaño 12 e interlineado 1,5.
+
+Extensión: 6 a 8 páginas (sin considerar portada ni bibliografía; las tablas, gráficos y capturas de pantalla se incluyen dentro del desarrollo).
+
+Estructura: portada con el nombre de todos los integrantes, introducción, desarrollo según las Partes 1 a 3 (identificadas con su respectivo título), conclusiones y bibliografía.
+
+Utilicen formato APA en citas y referencias.
+
+Uso adecuado de la ortografía, la gramática y la redacción académica.
+
+El nombre del archivo se debe ajustar al siguiente ejemplo: acin213_s9_grupo1 Un (1) integrante del grupo entrega el informe en formato PDF en la Tarea “Sumativa 3” de Canvas, adjuntando el archivo del modelo SIMIO (.spfx) y la planilla con los cálculos.
+
+Plazo de entrega: hasta las 23:59 hrs. del último día de la semana 9.
+
+## Página 6
+
+Rúbrica
+
+Criterios
+
+Niveles de logro
+
+Excelente Bueno Insuficiente Deficiente/ no
+
+entrega/ no
+
+cumple
+
+Criterio 1: Estimación de parámetros y pruebas de bondad de ajuste (IL 4.1)
+
+21 puntos máximos
+
+Propone para cada variable una distribución candidata sustentada en la forma del histograma y en los estadísticos descriptivos; estima sus parámetros señalando el método utilizado y justificando su pertinencia según las características de la variable; y aplica en cada caso una prueba de bondad de ajuste al 95 %, fundamentando la elección de la prueba en sus requisitos de aplicación y presentando hipótesis, estadístico, valor crítico y conclusión.
+
+Propone las distribuciones candidatas y desarrolla las estimaciones y las pruebas de bondad de ajuste para las tres variables, con errores menores de cálculo o con una justificación parcial del método de estimación o de la prueba escogida.
+
+Propone distribuciones sin sustento en los datos, o desarrolla la estimación o la prueba de ajuste solo en algunas variables, o presenta las pruebas sin declarar el método ni los requisitos que sustentan su elección.
+
+No presenta la sección, o la información entregada no corresponde a lo solicitado.
+
+21 puntos 14 puntos 7 puntos 0 puntos
+
+## Página 7
+
+Criterios
+
+Niveles de logro
+
+Excelente Bueno Insuficiente Deficiente/ no
+
+entrega/ no
+
+cumple
+
+Criterio 2:
+
+Adecuación de los modelos de input multivariados y de series de tiempo (IL
+
+4.2)
+
+21 puntos máximos
+
+Analiza la relación entre las variables asociadas a los lotes mediante el gráfico de dispersión y el coeficiente de correlación, y determina el tratamiento que corresponde darles; analiza el comportamiento de las llegadas por franja horaria y determina el modelo de input que corresponde utilizar; y en ambos casos fundamenta su decisión y describe el efecto que tendría sobre la precisión de la simulación la alternativa descartada.
+
+Desarrolla ambos análisis y determina el modelo de input que corresponde en cada caso, con imprecisiones menores en el cálculo o en la descripción del efecto de la alternativa descartada.
+
+Desarrolla solo uno de los análisis, o determina el modelo de input sin sustentarlo en la evidencia obtenida, o no describe el efecto sobre la precisión de la simulación.
+
+No presenta la sección, o el análisis no corresponde a lo solicitado.
+
+21 puntos 14 puntos 7 puntos 0 puntos
+
+## Página 8
+
+Criterios
+
+Niveles de logro
+
+Excelente Bueno Insuficiente Deficiente/ no
+
+entrega/ no
+
+cumple
+
+Criterio 3:
+
+Verificación y calibración del modelo e identificación de fuentes de error (IL
+
+4.3)
+
+21 puntos máximos
+
+Describe al menos dos procedimientos de verificación aplicados al modelo, señalando qué comprobó cada uno y su resultado; compara los resultados del modelo con los registros históricos e informa los ajustes de calibración realizados, justificando que los parámetros se mantienen en rangos plausibles; e identifica las posibles fuentes de error de estos procedimientos, señalando la etapa del proyecto en que se origina cada una y la forma de detectarla.
+
+Describe los procedimientos de verificación y los ajustes de calibración realizados, e identifica algunas fuentes de error, con imprecisiones menores en la justificación de los ajustes o en la etapa asociada a cada fuente.
+
+Describe la ejecución del modelo sin distinguir los procedimientos de verificación aplicados, o realiza ajustes sin justificar su plausibilidad, o no identifica fuentes de error.
+
+No presenta la sección, o el trabajo no corresponde a lo solicitado.
+
+21 puntos 14 puntos 7 puntos 0 puntos
+
+## Página 9
+
+Criterios
+
+Niveles de logro
+
+Excelente Bueno Insuficiente Deficiente/ no
+
+entrega/ no
+
+cumple
+
+Criterio 4: Aspectos formales del informe
+
+12 puntos máximos
+
+El informe cumple con todos los aspectos formales solicitados:
+
+estructura completa según el apartado Aspectos Formales, formato de fuente e interlineado indicados, extensión requerida, citas y referencias en APA, ortografía y redacción académica adecuadas, nombre de archivo según el ejemplo entregado y entrega del modelo SIMIO y de la planilla de cálculos.
+
+El informe incumple uno o dos aspectos formales menores, sin afectar la comprensión del trabajo.
+
+El informe incumple varios aspectos formales, dificultando la lectura o comprensión del trabajo, u omite el archivo del modelo SIMIO o la planilla de cálculos.
+
+No entrega el informe, o este no cumple con los aspectos formales mínimos que permitan su revisión.
+
+12 puntos 8 puntos 4 puntos 0 puntos
