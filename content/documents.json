@@ -500,5 +500,70 @@
       1000,
       1415
     ]
+  },
+  {
+    "slug": "s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc",
+    "title": "Tarea S6 de Finanzas para la Toma de Decisiones (IACC): escenarios de riesgo, UF, IPC y dashboard en Excel – caso Control Pyme 360",
+    "description": "Tarea S6 (Unidad 2) de Finanzas para la Toma de Decisiones IACC: riesgos, variables críticas, escenarios con UF e IPC y dashboard en Excel del servicio Control Pyme 360. PDF de 7 páginas.",
+    "tags": [
+      "Riesgo e incertidumbre",
+      "Escenarios financieros",
+      "UF e IPC",
+      "Dashboard en Excel",
+      "Liquidez"
+    ],
+    "institution": "iacc",
+    "course": "Finanzas para la Toma de Decisiones",
+    "type": "Tarea",
+    "pages": 7,
+    "week": 6,
+    "date": "2026-12-05",
+    "pdf": "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-4.jpg",
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-5.jpg",
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-6.jpg",
+      "/assets/documents/s6-tarea-escenarios-de-riesgo-control-pyme-360-finanzas-para-la-toma-de-decisiones-iacc/pagina-7.jpg"
+    ]
+  },
+  {
+    "slug": "s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc",
+    "title": "Tarea S6 de Control de Gestión (IACC): control presupuestario, desviaciones e indicadores de desempeño – caso Industrias Metalúrgicas Andes",
+    "description": "Tarea S6 (Unidad 2) de Control de Gestión IACC: modelo presupuestario, desviaciones, auditoría interna e indicadores de desempeño de Industrias Metalúrgicas Andes S.A. PDF de 6 páginas.",
+    "tags": [
+      "Control presupuestario",
+      "Análisis de desviaciones",
+      "Auditoría interna",
+      "Indicadores de desempeño",
+      "Estados financieros"
+    ],
+    "institution": "iacc",
+    "course": "Control de Gestión",
+    "type": "Tarea",
+    "pages": 6,
+    "week": 6,
+    "date": "2026-12-05",
+    "pdf": "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-4.jpg",
+      "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-5.jpg",
+      "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-6.jpg"
+    ]
   }
 ]

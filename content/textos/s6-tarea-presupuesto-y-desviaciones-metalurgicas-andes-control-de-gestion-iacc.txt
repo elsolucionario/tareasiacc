@@ -1,0 +1,221 @@
+## Página 1
+
+TAREA UNIDAD 2 | CONTROL DE GESTIÓN
+
+IACC | 2026
+
+PAG. 1
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la Unidad 2. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta unidad.
+
+Antes de comenzar, considera lo siguiente:
+
+• Esta evaluación se desarrolla en equipos de tres integrantes, bajo la modalidad de Trabajo Colaborativo.
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores se deben señalar en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+Tarea
+
+UNIDAD 2
+
+CONTROL DE GESTIÓN
+
+## Página 2
+
+TAREA UNIDAD 2 | CONTROL DE GESTIÓN
+
+IACC | 2026
+
+PAG. 2
+
+• Te sugerimos que utilices las Normas APA para referenciar. Puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas a tu docente en el Foro de Interacción de la semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea2) en formato PDF.
+
+Desarrollo de la actividad
+
+Caso: Industrias Metalúrgicas Andes S.A. busca fortalecer su sistema de control de gestión
+
+Industrias Metalúrgicas Andes S.A. es una empresa chilena dedicada a la fabricación de estructuras metálicas para los sectores de la construcción, minería y energía.
+
+Fundada hace más de veinte años, la organización se ha posicionado como uno de los principales proveedores nacionales, abasteciendo proyectos de infraestructura en distintas regiones del país.
+
+Durante el último ejercicio, la empresa se adjudicó nuevos contratos que ampliaron de manera importante su volumen de producción. Este crecimiento exigió incorporar turnos adicionales, aumentar la dotación de personal de operación y comprometer mayores volúmenes de acero y materiales importados, cuyos precios experimentaron alzas relevantes en el mercado.
+
+La planificación financiera de la organización se sustenta en un presupuesto anual elaborado por la Gerencia de Finanzas a partir de los resultados del año anterior. Este presupuesto se aprueba una sola vez al inicio del período y no contempla la participación de las jefaturas de Producción, Logística ni Calidad, por lo que las áreas operativas desconocen los montos asignados a sus procesos y los criterios utilizados para determinarlos.
+
+La comparación entre lo presupuestado y lo efectivamente ejecutado se realiza únicamente al cierre del ejercicio. La empresa no calcula las desviaciones por ítem ni
+
+## Página 3
+
+TAREA UNIDAD 2 | CONTROL DE GESTIÓN
+
+IACC | 2026
+
+PAG. 3
+
+distingue entre variaciones favorables y desfavorables, de modo que los mayores costos de producción y los gastos de administración por sobre lo proyectado se detectan cuando ya no es posible aplicar medidas correctivas. Los estados financieros se preparan principalmente para efectos tributarios y no son utilizados como fuente de análisis para la toma de decisiones.
+
+La organización tampoco cuenta con una unidad de auditoría interna consolidada.
+
+Una revisión encargada a un consultor externo evidenció diferencias entre los consumos de materiales registrados en bodega y los informados por planta, compras de urgencia efectuadas sin cotización previa con sobreprecios cercanos al 15 % y un aumento del 22 % en el gasto por horas extraordinarias, sin autorización formal ni respaldo presupuestario.
+
+A lo anterior se suma la ausencia de indicadores de desempeño formalizados. Cada área elabora sus propios reportes en planillas independientes, con criterios de cálculo distintos, lo que impide comparar resultados, medir la eficiencia de los procesos y monitorear la calidad de la producción. Durante el período, un 6 % de las piezas fabricadas fue rechazado en la inspección final y varios despachos se entregaron fuera de plazo, sin que existiera un registro sistemático que permitiera cuantificar el impacto económico de estas situaciones.
+
+Frente a este escenario, la Gerencia General decidió implementar un sistema de control de gestión sustentado en el modelo presupuestario, que permita planificar los recursos, analizar periódicamente las desviaciones, incorporar el análisis de los estados financieros y las auditorías internas como herramientas de control, y definir indicadores de desempeño que orienten las decisiones hacia el cumplimiento de los objetivos estratégicos.
+
+Como parte del seguimiento financiero del período, la organización elaboró el siguiente informe presupuestario, que deberás utilizar para responder las preguntas de esta evaluación.
+
+Ítem Presupuestado (M$) Real (M$)
+
+Ingresos por ventas
+
+1.200.000
+
+1.062.000
+
+Costos de producción
+
+720.000
+
+789.000
+
+Gastos de administración 180.000
+
+201.000
+
+Gastos de ventas
+
+96.000
+
+104.000
+
+Resultado operacional
+
+204.000
+
+-32.000
+
+Tabla 1. Presupuesto y ejecución del segundo semestre de Industrias Metalúrgicas Andes S.A.
+
+Fuente: elaboración propia
+
+## Página 4
+
+TAREA UNIDAD 2 | CONTROL DE GESTIÓN
+
+IACC | 2026
+
+PAG. 4
+
+A continuación, responde las siguientes preguntas:
+
+Pregunta 1
+
+A partir del caso presentado, identifica el sistema de control de gestión que resultaría más apropiado para Industrias Metalúrgicas Andes S.A. y explica sus aspectos generales considerando el modelo basado en el presupuesto.
+
+En tu respuesta debes:
+
+• identificar y describir el tipo de sistema de control de gestión que la organización debería implementar;
+
+• explicar en qué consiste el modelo de control basado en el presupuesto y cuáles son sus principales componentes;
+
+• señalar de qué manera este modelo permitiría planificar, coordinar y monitorear el desempeño de la organización.
+
+Pregunta 2
+
+Considerando la información financiera presentada en la Tabla 1, emplea las siguientes herramientas de control de gestión para analizar la situación de Industrias Metalúrgicas Andes S.A.: el análisis de estados financieros y las auditorías internas.
+
+En tu desarrollo debes:
+
+• explicar en qué consiste el análisis de estados financieros y por qué es una herramienta de control de gestión;
+
+• describir el rol de las auditorías internas en el fortalecimiento del control de gestión;
+
+• indicar cómo estas herramientas apoyan la toma de decisiones en la organización del caso.
+
+Pregunta 3
+
+A partir de los datos de la Tabla 1, realiza el análisis de las desviaciones entre los valores presupuestados y los valores reales de Industrias Metalúrgicas Andes S.A.
+
+Para ello debes:
+
+• calcular la desviación de cada ítem (diferencia entre el valor real y el presupuestado) e indicar si es favorable o desfavorable;
+
+• identificar los ítems que presentan las desviaciones más significativas;
+
+• explicar al menos dos posibles causas de dichas desviaciones a partir de la información del caso.
+
+## Página 5
+
+TAREA UNIDAD 2 | CONTROL DE GESTIÓN
+
+IACC | 2026
+
+PAG. 5
+
+Recuerda utilizar números arábigos y presentar tus cálculos de manera ordenada.
+
+Pregunta 4
+
+Examina los indicadores de desempeño de Industrias Metalúrgicas Andes S.A. a partir de los resultados de la evaluación y propone acciones de mejora.
+
+En tu respuesta debes:
+
+• seleccionar al menos tres indicadores de desempeño relevantes para la organización del caso;
+
+• interpretar qué revela cada indicador sobre la gestión de la organización;
+
+• proponer, para cada indicador, una acción correctiva o de mejora orientada al cumplimiento de los objetivos estratégicos.
+
+Referencias bibliográficas:
+
+Utiliza la bibliografía correspondiente a la asignatura para fundamentar tus respuestas.
+
+• Santa, L., Fajardo, C., Ramírez, D., Jiménez, R., Serna, J., Álvarez, H., Betancur, H., Gómez, L., Vaca, A., Gracia, E., Andrade, Y., Giraldo, L. y Gómez, J. (2019). Infor- mación contable para la gestión y el control. Ediciones de la U.
+
+https://elibro.net/es/lc/iacc/titulos/127076
+
+• Aguado, F. y Navarro, J. (2022). Todo administración local: gestión presupues- taria y control interno.
+
+Wolters Kluwer.
+
+https://elibro.net/es/lc/iacc/titulos/226968
+
+• Soler, R., Oñate, A. y Naranjo, E. (2017). Experiencias en la aplicación del sistema de gestión de Balanced Scorecard.
+
+Editorial Universo Sur.
+
+https://elibro.net/es/lc/iacc/titulos/171674
+
+## Página 6
+
+TAREA UNIDAD 2 | CONTROL DE GESTIÓN
+
+IACC | 2026
+
+PAG. 6
+
+Indicadores de Evaluación
+
+• Identifica los sistemas de control de gestión en una organización.
+
+• Explica los aspectos generales de un sistema de control de gestión considerando el modelo basado en el presupuesto.
+
+• Emplea herramientas de control de gestión considerando el análisis de estados financieros y auditorías internas.
+
+• Realiza el análisis de las desviaciones y los datos reales mediante el resultado de los presupuestos y estados financieros.
+
+• Examina los indicadores de desempeño a partir de los resultados de la evaluación.

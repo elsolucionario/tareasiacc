@@ -1,4 +1,6 @@
 """Sustituye la marca de agua de Biblioteca Lindey (+51) por la de El Solucionario (+56).
+Si un PDF no trae ninguna marca (por ejemplo, el enunciado original de IACC), le pone la de
+El Solucionario con el mismo estilo. Los PDF que ya tienen la marca nueva no se tocan.
 
 La marca antigua está en una capa propia de cada página (un flujo de contenido
 que solo contiene el texto "LINDEY", el número peruano y el pie de página). Este
@@ -130,6 +132,62 @@ def remark(pdf_path: Path, title: str) -> int:
     return changed
 
 
+def has_mark(pdf: fitz.Document) -> bool:
+    """El PDF ya trae una marca: la de El Solucionario o la antigua de Lindey."""
+    for page in pdf:
+        if MAIN in page.get_text():
+            return True
+        if any(all(marker in pdf.xref_stream(x) for marker in OLD_MARKERS) for x in page.get_contents()):
+            return True
+    return False
+
+
+def stamp(pdf_path: Path, title: str) -> int:
+    """PDF sin ninguna marca (por ejemplo, el enunciado original de IACC): dibuja encima la marca de
+    El Solucionario con el mismo estilo que los demás (diagonal, opacidad y pie con enlace a WhatsApp).
+    El contenido original no se modifica; la marca queda en una capa nueva sobre cada página."""
+    changed = 0
+    with fitz.open(pdf_path) as pdf:
+        if has_mark(pdf):
+            return 0
+        angle = 52.3
+        c, s = math.cos(math.radians(angle)), math.sin(math.radians(angle))
+        navy, blue = (0.043, 0.114, 0.29), (0.102, 0.392, 0.659)
+        message = f"Hola, vi el PDF «{title}» en tareasiacc.com y quiero apoyo."
+        for page in pdf:
+            if page.rotation:
+                print(f"  Aviso: página {page.number + 1} girada; se deja sin marca")
+                continue
+            width, height = page.rect.width, page.rect.height
+            cx, cy = width / 2, height / 2
+            main_size = 0.5 * math.hypot(width, height) / fitz.get_text_length(MAIN, fontname="hebo", fontsize=1)
+            sub_size = main_size * 0.3
+
+            def origin(text_w: float, offset: float) -> fitz.Point:
+                # Centrado en la página, girado 52,3° hacia arriba; offset aleja el texto hacia abajo del centro.
+                return fitz.Point(cx - text_w / 2 * c + offset * s, cy + text_w / 2 * s + offset * c)
+
+            for text, size, offset, opacity in (
+                (MAIN, main_size, 0.05 * main_size, float(MAIN_OPACITY)),
+                (SUB, sub_size, 0.05 * main_size + sub_size * 1.9, float(SUB_OPACITY)),
+            ):
+                point = origin(fitz.get_text_length(text, fontname="hebo", fontsize=size), offset)
+                page.insert_text(point, text, fontsize=size, fontname="hebo", color=navy,
+                                 fill_opacity=opacity, morph=(point, fitz.Matrix(angle)))
+            foot_w = fitz.get_text_length(FOOTER, fontname="helv", fontsize=6.8)
+            fx = (width - foot_w) / 2
+            page.insert_text(fitz.Point(fx, height - 9), FOOTER, fontsize=6.8, fontname="helv", color=blue)
+            page.insert_link({"kind": fitz.LINK_URI, "from": fitz.Rect(fx, height - 16.8, fx + foot_w, height - 6),
+                              "uri": f"https://wa.me/{WHATSAPP}?text={quote(message)}"})
+            changed += 1
+        if changed:
+            temp = pdf_path.with_suffix(".tmp.pdf")
+            pdf.save(temp, garbage=3, deflate=True)
+    if changed:
+        temp.replace(pdf_path)
+    return changed
+
+
 def main() -> int:
     titles = {d["slug"]: d["title"] for d in json.loads(INVENTORY.read_text(encoding="utf-8"))}
     BACKUP_DIR.mkdir(parents=True, exist_ok=True)
@@ -141,7 +199,8 @@ def main() -> int:
         backup = BACKUP_DIR / f"{folder.name}.pdf"
         if not backup.exists():
             shutil.copy2(pdf_path, backup)
-        changed = remark(pdf_path, titles.get(folder.name, folder.name))
+        title = titles.get(folder.name, folder.name)
+        changed = remark(pdf_path, title) or stamp(pdf_path, title)
         if changed:
             for image in [*folder.glob("pagina-*.jpg"), *folder.glob("mini-*.jpg"), folder / "portada.jpg"]:
                 image.unlink(missing_ok=True)

@@ -94,7 +94,7 @@ La sección **Alumnos satisfechos** (inicio, Servicios, Tesis y la página `/ref
 3. Completa el borrador igual que un PDF (`title`, `description`, `institution`, `course`, `type`, `week`, `date`) y borra `"borrador": true`. El texto del enunciado se lee con OCR y queda en `content/textos/<slug>.txt`: revísalo y corrige lo que haga falta (Google lo indexa).
 4. `npm run build`, `npm run check` y sube los cambios.
 
-Si el PDF trae la marca antigua de Biblioteca Lindey (+51), `npm run pdf:marca` la reemplaza por la de El Solucionario (+56) y guarda el original en `referencias/pdf-originales/` (esa carpeta no se sube a GitHub). Luego ejecuta `npm run pdf`.
+Si el PDF trae la marca antigua de Biblioteca Lindey (+51), `npm run pdf:marca` la reemplaza por la de El Solucionario (+56) y guarda el original en `referencias/pdf-originales/` (esa carpeta no se sube a GitHub). Si el PDF no trae ninguna marca (por ejemplo, el enunciado original de IACC), `npm run pdf:marca` le pone la de El Solucionario con el mismo estilo (diagonal y pie con enlace a WhatsApp con el nombre del documento); conviene completar antes el título en `content/documents.json` para que el mensaje de WhatsApp lo incluya. Luego ejecuta `npm run pdf`.
 
 `scripts/import-chile.mjs` es de la primera versión: importaba desde solucionariouni.com y **sobrescribe** el inventario. Ya no se usa.
 

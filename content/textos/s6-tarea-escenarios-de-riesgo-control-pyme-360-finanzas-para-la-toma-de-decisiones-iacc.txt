@@ -1,0 +1,341 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la Unidad 2. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para la Unidad 2:
+
+Revisar escenarios de riesgo e incertidumbre mediante análisis prospectivo y herramientas de apoyo a la decisión en contextos financieros cambiantes.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en la sección Referencias bibliográficas, ubicada al final de la
+
+Tarea
+
+UNIDAD 2
+
+FINANZAS PARA LA TOMA DE DECISIONES
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea2) en formato PDF.
+
+Desarrollo de la actividad
+
+Caso: Revisión financiera del servicio Control Pyme 360 en FinanGestión Pro SpA
+
+FinanGestión Pro SpA es una empresa chilena de servicios financieros orientada a pequeñas y medianas empresas. Su actividad principal consiste en apoyar a sus clientes en la organización de información financiera, revisión de flujo de caja, control de cuentas por cobrar, preparación de reportes gerenciales y análisis de capacidad de pago.
+
+Actualmente, la empresa atiende a 88 clientes activos, principalmente comercios, empresas familiares, negocios de servicios y pymes que necesitan información financiera más clara para tomar decisiones. Durante los últimos meses, varios clientes han solicitado reportes más frecuentes, indicadores simples, alertas sobre liquidez y visualizaciones que les permitan revisar sus resultados mensuales.
+
+Frente a esta necesidad, la gerencia está evaluando el lanzamiento de un nuevo servicio llamado Control Pyme 360, que permitirá entregar a los clientes un reporte mensual con indicadores financieros, gráficos y un dashboard básico elaborado en Excel.
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+El objetivo de la gerencia no es comparar dos proyectos de inversión, sino revisar si conviene lanzar el servicio bajo distintos escenarios de riesgo e incertidumbre. Para ello, se deben analizar los riesgos financieros, las variables críticas, los resultados proyectados y la forma en que la información podría presentarse en un reporte o dashboard.
+
+FinanGestión Pro SpA cuenta actualmente con una caja disponible de $42.000.000.
+
+Sin embargo, la gerencia ha definido que debe mantener una reserva mínima de liquidez de $16.000.000 para cubrir remuneraciones, arriendo, pagos a proveedores, licencias de software y otros gastos administrativos.
+
+Para desarrollar el análisis, se deberá utilizar el valor de la UF vigente al día de elaboración de la tarea y la variación mensual del IPC más reciente publicada por el INE.
+
+En la siguiente tabla, deja los valores que utilizarás y que debes buscar para el desarrollo de tu tarea.
+
+Tabla 1. Datos económicos actualizados para el análisis que debes realizar Fuente: elaboración propia
+
+Antecedentes del servicio Control Pyme 360
+
+Para implementar el servicio, FinanGestión Pro SpA debe preparar plantillas, reportes, indicadores, bases de datos y dashboards básicos en Excel. Además, debe capacitar al equipo que recopilará, ordenará y revisará la información financiera enviada por los clientes.
+
+Los antecedentes definidos por la gerencia son los siguientes:
+
+• Habilitación inicial de plantillas, reportes, seguridad y estructura de trabajo: 280 UF.
+
+DATO REQUERIDO FUENTE OFICIAL VALOR UTILIZADO (ANOTA AQUÍ EL VALOR A UTILIZAR QUE BUSCASTE) Valor de la UF del día de elaboración de la tarea
+
+Servicio de Impuestos Internos, sección Valores y fechas > UF
+
+IPC mensual más reciente publicado
+
+Instituto Nacional de Estadísticas, sección Estadísticas > Precios e inflación > Índice de Precios al Consumidor
+
+## Página 4
+
+PAG. 4
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+• Capacitación inicial del equipo financiero y administrativo: $3.200.000.
+
+• Costo operacional mensual base del servicio: $7.200.000.
+
+• El costo operacional mensual debe reajustarse con el IPC mensual más reciente consultado.
+
+• Soporte tecnológico mensual y respaldo de información: $1.100.000.
+
+• Cuota mensual estimada por financiamiento parcial de la habilitación inicial:
+
+$1.050.000.
+
+• Precio mensual promedio del servicio por cliente: $380.000.
+
+• Número mínimo de clientes esperado para que el servicio sea sostenible: 28 clientes.
+
+• Tiempo estimado para dejar operativo el servicio: 3 meses.
+
+La gerencia reconoce que existen riesgos relevantes. Algunos clientes podrían no contratar el servicio durante los primeros meses, otros podrían enviar información incompleta o desordenada, y el aumento de costos podría afectar la holgura financiera. Además, al tratarse de información financiera de clientes, la empresa debe resguardar la confidencialidad y la calidad de los datos utilizados en los reportes.
+
+Adicionalmente, la gerencia busca que el crecimiento del servicio sea coherente con prácticas responsables. Por ello, considera relevante revisar antecedentes no financieros asociados a los proveedores tecnológicos utilizados, como continuidad del servicio, protección de información, prácticas de gobernanza y compromisos de sostenibilidad. También reconoce que el servicio puede generar un impacto social positivo al facilitar que pequeñas y medianas empresas comprendan mejor su información financiera y tomen decisiones más informadas.
+
+Escenarios proyectados
+
+Para revisar la decisión, el área de administración y finanzas preparó tres escenarios posibles para el lanzamiento del servicio.
+
+Escenario Clientes esperados
+
+Precio mensual por
+
+cliente
+
+Ingresos mensuales esperados
+
+Lectura inicial
+
+Pesimista 24 $380.000 $9.120.000
+
+La contratación queda bajo el mínimo esperado de clientes.
+
+Base 32 $380.000 $12.160.000 La contratación supera el mínimo
+
+## Página 5
+
+PAG. 5
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+Tabla 2. Escenarios proyectados para el servicio Control Pyme 360 Fuente: elaboración propia.
+
+Fórmulas para desarrollar el análisis Para completar la simulación financiera, utiliza las siguientes fórmulas:
+
+• Ingresos mensuales esperados = Clientes esperados x Precio mensual por cliente.
+
+• Costo operacional reajustado = Costo operacional mensual base x (1 + IPC mensual consultado).
+
+• Margen mensual antes de financiamiento = Ingresos mensuales esperados - costo operacional reajustado - soporte tecnológico mensual.
+
+• Margen mensual después de financiamiento = Margen mensual antes de financiamiento - cuota mensual estimada.
+
+• Liquidez disponible después de habilitación = Caja disponible - habilitación inicial expresada en pesos - capacitación inicial.
+
+Recuerda que la habilitación inicial está expresada en UF, por lo que primero debes convertirla a pesos utilizando el valor de la UF consultado.
+
+Insumo sugerido para trabajar en Excel Para apoyar el análisis, puedes construir una tabla en Excel con la siguiente estructura:
+
+Tabla 3. Plantilla para simulación financiera en Excel Fuente: elaboración propia.
+
+Puedes utilizar las siguientes fórmulas en Excel, considerando que la primera fila de datos corresponde al escenario pesimista:
+
+esperado y permite evaluar continuidad.
+
+Optimista 40 $380.000 $15.200.000
+
+La contratación muestra buena aceptación del servicio.
+
+Escenar
+
+io
+
+Clientes esperad
+
+os
+
+Precio mensual
+
+por cliente
+
+Ingresos mensual
+
+es esperad
+
+os
+
+Costo operacion
+
+al base
+
+IPC mensual consulta
+
+do
+
+Costo operacio
+
+nal reajustad
+
+Soporte tecnológi
+
+co
+
+Cuota financiamie
+
+nto
+
+Margen antes de financiamie
+
+nto
+
+Margen después de financiamie
+
+nto
+
+Estado financier
+
+Pesimis ta 24 $380.0 00
+
+Complet ar en Excel
+
+$7.200.0 00
+
+Complet ar
+
+Completa r en Excel
+
+$1.100.00 0 $1.050.000 Completar en Excel
+
+Completar en Excel
+
+Complet ar
+
+Base 32 $380.0 00
+
+Complet ar en Excel
+
+$7.200.0 00
+
+Complet ar
+
+Completa r en Excel
+
+$1.100.00 0 $1.050.000 Completar en Excel
+
+Completar en Excel
+
+Complet ar
+
+Optimis ta 40 $380.0 00
+
+Complet ar en Excel
+
+$7.200.0 00
+
+Complet ar
+
+Completa r en Excel
+
+$1.100.00 0 $1.050.000 Completar en Excel
+
+Completar en Excel
+
+Complet ar
+
+## Página 6
+
+PAG. 6
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+• Ingresos mensuales esperados: =B2*C2
+
+• Costo operacional reajustado: =E2*(1+F2)
+
+• Margen antes de financiamiento: =D2-G2-H2
+
+• Margen después de financiamiento: =J2-I2
+
+• Estado financiero:
+
+=SI(K2>=2500000;"Favorable";SI(K2>=0;"Moderado";"Ajustado")) Para los otros escenarios, copia las fórmulas hacia abajo.
+
+Herramientas de apoyo sugeridas Para presentar la información a la gerencia, puedes utilizar una tabla resumen o un dashboard simple en Excel. El reporte puede incluir:
+
+• Tarjetas KPI con clientes esperados, ingresos mensuales y margen después de financiamiento.
+
+• Gráfico de columnas para comparar ingresos por escenario.
+
+• Gráfico de columnas para comparar margen después de financiamiento por escenario.
+
+• Formato condicional para clasificar el estado financiero como favorable, moderado o ajustado.
+
+• Comentario breve con la acción sugerida según los resultados.
+
+A continuación, responde las siguientes preguntas
+
+1. Identifica los principales riesgos financieros presentes en el caso de FinanGestión Pro SpA, mencionando al menos cuatro riesgos y explicando cómo podrían afectar el lanzamiento del servicio Control Pyme 360.
+
+2. Distingue las variables críticas que debe revisar FinanGestión Pro SpA antes de decidir el lanzamiento del servicio, incorporando UF, IPC, clientes esperados, ingresos mensuales, costo operacional reajustado, soporte tecnológico, cuota mensual, liquidez disponible, calidad de datos y antecedentes no financieros relacionados con sostenibilidad y gobernanza de los proveedores tecnológicos.
+
+3. Interpreta los resultados de la simulación financiera del servicio Control Pyme 360, considerando los escenarios, pesimista, base y optimista, el margen mensual antes de financiamiento y el margen mensual después de financiamiento.
+
+4. Presenta una propuesta de reporte o dashboard financiero en Excel para apoyar la decisión de la gerencia, indicando al menos cuatro indicadores, dos
+
+## Página 7
+
+PAG. 7
+
+TAREA UNIDAD 2 | FINANZAS PARA LA TOMA DE DECISIONES
+
+IACC | 2026
+
+visualizaciones o gráficos y la utilidad de cada elemento para interpretar la información.
+
+5. Selecciona el curso de acción financiero más conveniente para FinanGestión Pro SpA: lanzamiento completo, lanzamiento gradual con resguardos o postergación temporal. Justifica tu decisión con base en riesgos, variables críticas, escenarios, UF, IPC, liquidez disponible, resultados analíticos del caso y antecedentes relevantes de sostenibilidad y gobernanza.
+
+Indicadores de Evaluación
+
+• Identifica riesgos financieros presentes en escenarios organizacionales.
+
+• Distingue variables críticas en contextos de incertidumbre financiera.
+
+• Interpreta resultados de análisis prospectivo y simulación financiera.
+
+• Presenta información financiera por medio de reportes, paneles o visualizaciones usando distintas herramientas.
+
+• Selecciona alternativas financieras a partir de escenarios, datos y resultados analíticos.
