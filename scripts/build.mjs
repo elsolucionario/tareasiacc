@@ -39,7 +39,7 @@ const tasks = docs.filter(d => d.category === 'tarea');
 const hasImages = docs.some(d => d.format === 'imagen');
 const formatsText = hasImages ? 'en PDF e imágenes' : 'en PDF';
 const version = async file => createHash('md5').update(await readFile(path.join(root, 'public', file))).digest('hex').slice(0, 8);
-const assetVersion = { css: await version('styles.css'), js: await version('app.js') };
+const assetVersion = { css: await version('styles.css'), js: await version('app.js'), icon: await version('favicon-192.png') };
 
 // ---------- utilidades ----------
 const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
@@ -200,9 +200,10 @@ function layout({ title, description, route, body, active = '', image = '/assets
 <meta property="og:image" content="${abs(image)}">${imageSize ? `<meta property="og:image:width" content="${imageSize[0]}"><meta property="og:image:height" content="${imageSize[1]}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1f4b">
-${s.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(s.googleSiteVerification)}">\n` : ''}<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+${s.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(s.googleSiteVerification)}">\n` : ''}<link rel="icon" href="/favicon.ico?v=${assetVersion.icon}" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon-48.png?v=${assetVersion.icon}" sizes="48x48" type="image/png">
+<link rel="icon" href="/favicon-192.png?v=${assetVersion.icon}" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=${assetVersion.icon}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
