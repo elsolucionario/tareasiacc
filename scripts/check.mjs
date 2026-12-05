@@ -81,7 +81,7 @@ for (const doc of docs) {
     figureCount++;
   }
 }
-for (const route of ['examenes', 'tareas', 'biblioteca', 'servicios', 'tesis', 'contacto']) assert.ok(await exists(path.join(dist, route, 'index.html')), `Falta /${route}/`);
+for (const route of ['examenes', 'tareas', 'biblioteca', 'servicios', 'tesis', 'clases', 'contacto']) assert.ok(await exists(path.join(dist, route, 'index.html')), `Falta /${route}/`);
 for (const id of ['cl', 'pe', 'mx', 'es', 'ec', 'uy', 'ar']) assert.ok(await exists(path.join(dist, 'assets/flags', `${id}.svg`)), `Bandera ${id}`);
 assert.ok(await exists(path.join(dist, 'CNAME')), 'Falta CNAME para GitHub Pages');
 // Referencias (capturas de alumnos): cada una publicada, visible en /referencias/ y sin el original con datos personales.

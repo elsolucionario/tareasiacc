@@ -22,9 +22,9 @@ export const countries = [
   { id: 'ar', name: 'Argentina' },
 ];
 export const services = [
-  { icon: 'pen', name: 'Tareas', text: 'Apoyo en tus trabajos y actividades semanales.' },
-  { icon: 'clipboard', name: 'Exámenes', text: 'Preparación y resolución en tiempo real.' },
-  { icon: 'screen', name: 'Clases virtuales', text: 'Acompañamiento en clases y contenidos.' },
+  { icon: 'pen', name: 'Tareas', text: 'Apoyo en tus trabajos y actividades semanales.', href: '/tareas/' },
+  { icon: 'clipboard', name: 'Exámenes', text: 'Preparación y resolución en tiempo real.', href: '/examenes/' },
+  { icon: 'screen', name: 'Clases virtuales', text: 'Acompañamiento en clases y contenidos.', href: '/clases/' },
   { icon: 'headset', name: 'Asesoría online', text: 'Atención personalizada, rápida y confiable.' },
 ];
 export const faqs = [
@@ -72,6 +72,26 @@ export const thesis = {
     ['¿Cómo aseguran que sea original?', 'Cada trabajo es 0% IA: lo hace un especialista desde cero, 100% original y personalizado según tu pauta. Antes de entregarlo lo revisamos con Turnitin.'],
     ['¿Qué normas de referencias usan?', 'APA 7 por defecto, o la norma que exija tu institución. Las citas y la lista de referencias quedan revisadas.'],
     ['¿Cuánto demora?', 'Depende del tipo de trabajo y de tu fecha de entrega. Acordamos un plan por capítulos para que llegues a tiempo a cada revisión.'],
+  ],
+};
+// Clases virtuales: página /clases/ (también se enlaza desde Servicios, las universidades y el pie de página).
+export const classes = {
+  types: [
+    { icon: 'screen', name: 'Clases de reforzamiento', text: 'Repasamos los contenidos de tu ramo, a tu ritmo, hasta que los entiendas.' },
+    { icon: 'clipboard', name: 'Preparación de exámenes', text: 'Controles, evaluaciones sumativas y exámenes: practicamos con ejercicios como los de tu pauta.' },
+    { icon: 'pen', name: 'Apoyo con tus tareas', text: 'Te explicamos paso a paso cómo resolver tus tareas semanales y trabajos.' },
+    { icon: 'cap', name: 'Tesis y proyecto de título', text: 'Sesiones para avanzar en tu tesis, seminario o proyecto de título y preparar la defensa.' },
+  ],
+  steps: [
+    ['Cuéntanos qué necesitas', 'Por WhatsApp: institución, ramo, tema y para cuándo lo necesitas.'],
+    ['Coordinamos el horario', 'Agendamos contigo el día, la hora y la modalidad de la clase.'],
+    ['Clase personalizada en línea', 'Trabajamos sobre tu ramo y tus dudas, con ejemplos y ejercicios de tu pauta.'],
+    ['Seguimos contigo', 'Coordinamos las próximas clases según tus evaluaciones y fechas de entrega.'],
+  ],
+  faqs: [
+    ['¿Las clases son en línea?', 'Sí, son 100% virtuales. Coordinamos contigo por WhatsApp el horario y la modalidad, estés en Chile o en otro país de Latinoamérica.'],
+    ['¿Para qué instituciones son?', 'Para estudiantes de IACC, UNAB, INACAP, IPLACEX, UDLA, ICCE, UCSC y otras universidades e institutos de Chile.'],
+    ['¿Cómo agendo una clase?', 'Escríbenos por WhatsApp al +56 9 8492 6335 con tu ramo, tu institución y el tema. Te proponemos horarios y confirmamos la clase.'],
   ],
 };
 export const institutions = [

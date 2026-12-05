@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile, cp, rm, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
-import { settings as s, institutions, areas, courses, countries, services, faqs, guarantees, thesis, slugify } from '../content/catalog.mjs';
+import { settings as s, institutions, areas, courses, countries, services, faqs, guarantees, thesis, classes, slugify } from '../content/catalog.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const output = path.join(root, 'dist');
@@ -172,6 +172,7 @@ const refAlt = r => `Captura de WhatsApp de un alumno satisfecho${r.institution 
 const refCard = r => `<figure class="ref-card"><button type="button" class="ref-shot" data-lightbox="${r.image}" data-alt="${esc(refAlt(r))}" aria-label="Ampliar captura"><img src="${r.image}" width="${r.width}" height="${r.height}" alt="${esc(refAlt(r))}" loading="lazy" decoding="async"${Number.isFinite(r.enfoque) ? ` style="object-position: 50% ${r.enfoque}%"` : ''}></button><figcaption><span class="ref-badge">${icon('check', 14)} Alumno real · WhatsApp</span>${r.caption ? `<q>${esc(r.caption)}</q>` : ''}${r.institution || r.course ? `<span class="ref-meta">${[r.institution && instName(r.institution), r.course].filter(Boolean).map(esc).join(' · ')}</span>` : ''}</figcaption></figure>`;
 const refsSection = (cls = '') => references.length ? `<section class="section refs${cls}" aria-label="Referencias de alumnos satisfechos"><div class="container"><div class="heading-row">${heading('Referencias', 'Alumnos <em>satisfechos.</em>', 'Capturas reales de WhatsApp de estudiantes que confiaron en nosotros. Ocultamos sus nombres y números para cuidar su privacidad.')}<a class="link-arrow" href="/referencias/">Ver todas ${icon('right', 16)}</a></div><div class="rail ref-rail" data-rail data-autoplay tabindex="0">${references.map(refCard).join('')}</div></div></section>` : '';
 const thesisMsg = 'Hola, necesito apoyo con mi tesis / seminario / proyecto de título. Mi carrera e institución es: ';
+const classesMsg = 'Hola, quiero agendar una clase virtual. Mi ramo e institución es: ';
 const thesisBanner = () => `<section class="thesis-banner" aria-label="Tesis, seminario y proyecto de título"><div class="thesis-art" aria-hidden="true">${icon('cap', 46)}</div><div class="thesis-copy"><p class="eyebrow">Tesis · Seminario · Proyecto de título</p><h2>¿Estás en tu tesis o proyecto de título?</h2><p>Te acompañamos de principio a fin: tema, marco teórico, metodología, análisis, referencias en normas APA y defensa.</p>${guaranteeRow(' is-pills is-dark')}</div><div class="thesis-actions">${button('Cotizar mi tesis', wa(thesisMsg))}${button('Ver cómo trabajamos', '/tesis/', 'ghost', 'right')}</div></section>`;
 const cta = ({ eyebrow = 'Reservas anticipadas', title = 'Reserva tus tareas semanales con nosotros.', text = 'Cuéntanos tu institución, ramo y fecha de entrega. Te respondemos por WhatsApp de forma confiable y segura.', label = 'Reservar por WhatsApp', message } = {}) => `<section class="cta-band"><div class="cta-copy"><p class="eyebrow">${esc(eyebrow)}</p><h2>${esc(title)}</h2><p>${esc(text)}</p></div><div class="cta-actions">${button(label, wa(message))}<a class="cta-phone" href="${esc(wa(message))}" ${ext}>${s.phone}</a><span class="cta-note"><span class="live-dot" aria-hidden="true"></span> Estamos ayudando justo ahora</span></div></section>`;
 const shareCard = (url, title) => `<div class="share-card"><p class="share-title">${icon('share', 18)} Compártelo con tus amigos</p><div class="share-row"><a class="share-pill is-wa" href="https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}" ${ext}>${waIcon(18)}<span>WhatsApp</span></a><a class="share-pill is-fb" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" ${ext}>${icon('facebook', 17)}<span>Facebook</span></a><a class="share-pill is-tg" href="https://t.me/share/url?url=${encodeURIComponent(url)}&amp;text=${encodeURIComponent(title)}" ${ext}>${icon('telegram', 17)}<span>Telegram</span></a><button class="share-pill is-copy" type="button" data-copy="${url}">${icon('link', 17)}<span>Copiar enlace</span></button></div></div>`;
@@ -223,7 +224,7 @@ ${brand('')}
 <div class="footer-top"><div class="footer-brand">${brand(' brand-light')}<p>Exámenes, tareas y asesoría académica para estudiantes de IACC, UNAB, IPLACEX, INACAP, ICCE, UDLA y más. Todos los ramos, con reservas anticipadas.</p><div class="footer-flags">${countries.map(c => `<span title="${c.name}">${flag(c.id, 22)}</span>`).join('')}</div></div>
 <div><h2>Material</h2><a href="/examenes/">Exámenes</a><a href="/tareas/">Tareas</a><a href="/biblioteca/">Toda la biblioteca</a><a href="/instituciones/">Instituciones</a>${institutions.filter(i => docs.some(d => d.institution === i.id)).map(i => `<a href="/instituciones/${i.id}/">Material ${i.name}</a>`).join('')}</div>
 <div><h2>Ramos con material</h2>${docsByCourse.map(c => `<a href="/ramos/${c.id}/">${esc(c.name)}</a>`).join('')}<a href="/ramos/">Ver los ${courses.length} ramos</a></div>
-<div><h2>El Solucionario</h2><a href="/tesis/">Tesis, seminario y proyecto de título</a><a href="/servicios/">Servicios y preguntas frecuentes</a>${references.length ? '<a href="/referencias/">Referencias de alumnos</a>' : ''}<a href="${esc(wa())}" ${ext}>WhatsApp ${s.phone}</a><a href="https://wa.me/${s.whatsapp}" ${ext}>wa.me/${s.whatsapp}</a><a href="${s.facebook}" ${ext}>Facebook · El Solucionario</a><a href="${s.facebookPage}" ${ext}>Facebook · Tareas y Exámenes</a><a href="/contacto/">Reservar una asesoría</a></div></div>
+<div><h2>El Solucionario</h2><a href="/tesis/">Tesis, seminario y proyecto de título</a><a href="/clases/">Clases virtuales y particulares</a><a href="/servicios/">Servicios y preguntas frecuentes</a>${references.length ? '<a href="/referencias/">Referencias de alumnos</a>' : ''}<a href="${esc(wa())}" ${ext}>WhatsApp ${s.phone}</a><a href="https://wa.me/${s.whatsapp}" ${ext}>wa.me/${s.whatsapp}</a><a href="${s.facebook}" ${ext}>Facebook · El Solucionario</a><a href="${s.facebookPage}" ${ext}>Facebook · Tareas y Exámenes</a><a href="/contacto/">Reservar una asesoría</a></div></div>
 <div class="footer-bottom"><span>© ${new Date().getFullYear()} El Solucionario · tareasiacc.com</span><span>Servicio independiente de asesoría académica. No está afiliado a IACC ni a las demás instituciones mencionadas.</span></div>
 </div></footer>
 ${waFloat
@@ -287,8 +288,8 @@ const homeRails = [
 ].filter((html, i) => [exams, tasks.filter(d => d.format === 'pdf'), tasks.filter(d => d.format === 'imagen')][i].length);
 
 await emit('/', {
-  title: 'Tareas y exámenes IACC resueltos | El Solucionario',
-  description: `Exámenes y tareas de IACC, UNAB, UDLA y más ${formatsText}, gratis. Reserva tus tareas semanales en ${courses.length} ramos por WhatsApp ${s.phone}.`,
+  title: 'Tareas y exámenes IACC, UNAB, INACAP y UDLA | El Solucionario',
+  description: `Tareas semanales, exámenes, clases virtuales y tesis para IACC, UNAB, INACAP, UDLA e IPLACEX. Biblioteca ${formatsText} gratis y reservas por WhatsApp ${s.phone}.`,
   active: 'home',
   ld: [
     { '@context': 'https://schema.org', '@graph': [organization, { '@type': 'WebSite', '@id': `${s.domain}/#sitio`, url: `${s.domain}/`, name: 'Tareas IACC', inLanguage: 'es-CL', publisher: { '@id': `${s.domain}/#organizacion` }, potentialAction: { '@type': 'SearchAction', target: `${s.domain}/biblioteca/?q={search_term_string}`, 'query-input': 'required name=search_term_string' } }] },
@@ -476,7 +477,7 @@ ${figuresHtml}
     active: 'services',
     ld: [crumbs.ld, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
     body: `${pageHero(crumbs, 'Servicios · El Solucionario', 'Apoyo académico <em>de principio a fin.</em>', 'Tareas semanales, exámenes, clases virtuales y asesoría online para estudiantes de Chile y Latinoamérica.', `<div class="btn-row">${button('Reservar mi semana', wa(reserveMsg))}${button(`Ver los ${courses.length} ramos`, '/ramos/', 'ghost', 'book')}</div>`)}
-<section class="section"><div class="container"><div class="services">${services.map(sv => `<article class="service"><span class="icon-badge">${icon(sv.icon, 26)}</span><h2>${esc(sv.name)}</h2><p>${esc(sv.text)}</p></article>`).join('')}</div>
+<section class="section"><div class="container"><div class="services">${services.map(sv => `<article class="service"><span class="icon-badge">${icon(sv.icon, 26)}</span><h2>${sv.href ? `<a href="${sv.href}">${esc(sv.name)}</a>` : esc(sv.name)}</h2><p>${esc(sv.text)}</p></article>`).join('')}</div>
 ${thesisBanner()}
 <ul class="promises">${[['calendar', 'Reservas anticipadas'], ['clipboard', 'Reserva tus tareas semanales con nosotros'], ['shield', 'Pídelo de manera confiable y segura'], ['bell', 'Estamos ayudando justo ahora']].map(([ic, t]) => `<li>${icon(ic, 20)}<span>${t}</span></li>`).join('')}</ul></div></section>
 <section class="section weekly"><div class="container weekly-grid">
@@ -514,6 +515,33 @@ ${refsSection()}
 ${refsSection(' tinted')}
 <section class="section" id="preguntas"><div class="container faq-grid">${heading('Preguntas frecuentes', 'Sobre tesis y <em>proyectos de título.</em>', 'Si tienes otra duda, escríbenos por WhatsApp.')}<div class="faq-list">${thesis.faqs.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
 <div class="container">${cta({ eyebrow: 'Tesis y titulación', title: 'Cotiza tu tesis o proyecto de título.', text: 'Cuéntanos tu carrera, institución, tema y fecha de entrega. Te respondemos por WhatsApp.', label: 'Cotizar por WhatsApp', message: thesisMsg })}</div>`,
+  });
+}
+
+// ---------- clases virtuales ----------
+{
+  const crumbs = breadcrumbs([['Clases virtuales']]);
+  const faqList = [
+    ...classes.faqs.slice(0, 1),
+    ['¿De qué ramos hacen clases?', `De los ${courses.length} ramos de nuestro catálogo: ${areas.map(a => a.name.toLowerCase()).join(', ')}. Si tu ramo no aparece, escríbenos igual.`],
+    ...classes.faqs.slice(1),
+  ];
+  const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqList.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+  const serviceLd = { '@context': 'https://schema.org', '@type': 'Service', name: 'Clases virtuales y particulares online', serviceType: 'Clases particulares en línea', url: abs('/clases/'), description: `Clases virtuales personalizadas para estudiantes de IACC, UNAB, INACAP, IPLACEX, UDLA y más: reforzamiento, preparación de exámenes, apoyo con tareas y tesis en ${courses.length} ramos.`, provider: { '@id': `${s.domain}/#organizacion` }, areaServed: countries.map(c => c.name), availableChannel: { '@type': 'ServiceChannel', serviceUrl: `https://wa.me/${s.whatsapp}`, servicePhone: s.phone } };
+  await emit('/clases/', {
+    title: 'Clases virtuales y particulares online en Chile',
+    description: `Clases virtuales personalizadas para IACC, UNAB, INACAP, IPLACEX, UDLA y más: reforzamiento, exámenes, tareas y tesis en ${courses.length} ramos. Agenda por WhatsApp ${s.phone}.`,
+    active: 'services',
+    waFloat: { message: classesMsg, cover: '/assets/brand/logo-buho.webp', kicker: 'Clases virtuales', label: '¡Agenda tu clase!' },
+    ld: [crumbs.ld, serviceLd, faqLd],
+    body: `${pageHero(crumbs, 'Clases virtuales · Chile y Latinoamérica', 'Clases virtuales y particulares, <em>a tu ritmo.</em>', 'Clases online personalizadas para entender tus ramos, preparar controles y exámenes y ponerte al día con tus tareas. Para estudiantes de IACC, UNAB, INACAP, IPLACEX, UDLA y más.', `<div class="btn-row">${button('Agendar mi clase', wa(classesMsg))}${button('Cómo funciona', '#proceso', 'ghost', 'right')}</div>`)}
+<section class="section"><div class="container"><div class="services">${classes.types.map(t => `<article class="service"><span class="icon-badge">${icon(t.icon, 26)}</span><h2>${esc(t.name)}</h2><p>${esc(t.text)}</p></article>`).join('')}</div></div></section>
+<section class="section tinted"><div class="container"><div class="heading-row">${heading('Ramos', 'Clases en <em>todas las áreas.</em>', `Elige tu área y revisa los ${courses.length} ramos del catálogo.`)}<a class="link-arrow" href="/ramos/">Ver los ${courses.length} ramos ${icon('right', 16)}</a></div>
+<div class="area-grid">${areas.map(a => `<a class="area-card" href="/ramos/?area=${a.id}"><span class="icon-badge">${icon(a.icon, 24)}</span><h3>${a.name}</h3><p>${a.description}</p><span class="area-count">${courses.filter(c => c.area === a.id).length} ramos</span></a>`).join('')}</div></div></section>
+<section class="section" id="proceso"><div class="container">${heading('Cómo funciona', 'Agenda tu clase <em>en minutos.</em>', 'Todo se coordina por WhatsApp.')}<ol class="steps steps-grid">${classes.steps.map(([title, text], i) => `<li><span class="step-num">${pad2(i + 1)}</span><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></li>`).join('')}</ol></div></section>
+${refsSection(' tinted')}
+<section class="section" id="preguntas"><div class="container faq-grid">${heading('Preguntas frecuentes', 'Sobre las <em>clases virtuales.</em>', 'Si tienes otra duda, escríbenos por WhatsApp.')}<div class="faq-list">${faqList.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
+<div class="container">${cta({ eyebrow: 'Clases virtuales', title: 'Agenda tu clase virtual.', text: 'Cuéntanos tu ramo, institución y tema. Te proponemos horarios por WhatsApp.', label: 'Agendar por WhatsApp', message: classesMsg })}</div>`,
   });
 }
 
@@ -586,16 +614,35 @@ for (const i of institutions) {
   const crumbs = breadcrumbs([['Universidades', '/instituciones/'], [i.name]]);
   const weeksBlock = weeks.length > 1 ? `<section class="section compact"><div class="container iacc-feature"><div class="iacc-copy">${heading(`Especialistas en ${i.name}`, 'Una semana a la vez. <em>Un ramo a la vez.</em>', `Encuentra el material de ${i.name} por semana o agenda el apoyo para la semana que viene.`)}<div class="btn-row">${button('Agendar mi semana', wa(`Hola, estudio en ${i.name} y quiero agendar el solucionario de mi tarea semanal.`))}</div></div>
 <div class="weeks"><p class="weeks-label">Semanas con material publicado</p><div class="week-grid">${weeks.map(w => `<a href="/biblioteca/?institucion=${i.id}&amp;semana=${w}"><small>Semana</small><strong>${pad2(w)}</strong><span>${countLabel(related.filter(d => d.week === w).length)}</span></a>`).join('')}</div><p class="weeks-note">${countLabel(related.length)} de ${i.name} en la biblioteca</p></div></div></section>` : '';
+  // Qué hacemos y preguntas frecuentes de cada institución (contenido propio de la página, no solo el listado).
+  const offer = [
+    `<strong>Tareas semanales</strong> y trabajos de ${esc(i.name)}`,
+    '<strong>Controles, evaluaciones sumativas y exámenes</strong>',
+    '<strong>Foros, informes y casos</strong> según tu pauta',
+    `<a href="/clases/"><strong>Clases virtuales</strong></a> de reforzamiento`,
+    `<a href="/tesis/"><strong>Tesis, seminario y proyecto de título</strong></a>`,
+    `<a href="/ramos/"><strong>${courses.length} ramos</strong></a> de minería, industria, datos, finanzas y más`,
+  ];
+  const instFaqs = [
+    [`¿Hacen tareas y exámenes de ${i.name}?`, `Sí. Acompañamos a estudiantes de ${i.full} con tareas semanales, controles, evaluaciones sumativas, exámenes y clases virtuales en ${courses.length} ramos. Escríbenos tu ramo y la fecha de entrega por WhatsApp.`],
+    [`¿Cómo pido el solucionario de mi tarea ${i.name}?`, `Envíanos por WhatsApp (${s.phone}) tu ramo, la semana o unidad, el enunciado y la fecha de entrega. Trabajamos con reservas anticipadas para que llegues a tiempo.`],
+    ['¿El trabajo es original?', `Sí. Cada trabajo es 0% IA: lo hace un especialista desde cero, 100% original y personalizado según la pauta de ${i.name}, y lo revisamos con Turnitin antes de entregarlo.`],
+    [`¿También apoyan tesis o proyecto de título en ${i.name}?`, 'Sí. Acompañamos tesis, seminarios y proyectos de título de principio a fin, con avances por capítulo y referencias en normas APA.'],
+  ];
+  const instFaqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: instFaqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+  const helpBlock = `<section class="section tinted"><div class="container faq-grid"><div>${heading(`Estudiantes de ${i.name}`, `Qué hacemos <em>por ti.</em>`, `Apoyo académico para ${i.full}, coordinado por WhatsApp.`)}<ul class="check-list inst-offer">${offer.map(x => `<li>${icon('check', 18)} <span>${x}</span></li>`).join('')}</ul></div>
+<div class="faq-list">${instFaqs.map(([q, a], n) => `<details${n === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>`;
   await emit(`/instituciones/${i.id}/`, {
-    title: related.length ? `Tareas y exámenes ${i.name} resueltos` : `Solucionarios y asesoría para ${i.name}`,
+    title: related.length ? `Tareas y exámenes ${i.name} resueltos` : `Tareas y exámenes ${i.name}: solucionarios y asesoría`,
     description: related.length
       ? `${countLabel(related.length)} de ${i.full}: exámenes y tareas ${formatsText}. Revisa el enunciado, descárgalo y pide tu solucionario por WhatsApp ${s.phone}.`
-      : `Tareas, exámenes y asesoría académica para estudiantes de ${i.full}. Reserva tu solucionario por WhatsApp ${s.phone}.`,
+      : `Tareas semanales, exámenes, clases virtuales y tesis para estudiantes de ${i.full}: 0% IA, 100% original. Reserva por WhatsApp ${s.phone}.`,
     active: 'institutions',
-    ld: [crumbs.ld, ...(related.length ? [{ ...itemList(related), name: `Material ${i.name}` }] : [])],
-    body: `${pageHero(crumbs, i.featured ? 'Nuestra especialidad' : 'Estudiantes de Chile', `Tareas y exámenes <em>${i.name}</em>`, `${i.full}. ${related.length ? 'Revisa el material publicado o agenda el apoyo para tu próxima entrega.' : 'Agenda el apoyo para tus ramos y entregas semanales.'}`, `<div class="btn-row">${button(`Pedir apoyo ${i.name}`, wa(`Hola, estudio en ${i.name} y quiero pedir mi solucionario. Mi ramo es: `))}</div>`)}
+    ld: [crumbs.ld, ...(related.length ? [{ ...itemList(related), name: `Material ${i.name}` }] : []), instFaqLd],
+    body: `${pageHero(crumbs, i.featured ? 'Nuestra especialidad' : 'Estudiantes de Chile', `Tareas y exámenes <em>${i.name}</em>`, `Tareas semanales, controles, exámenes y clases virtuales para estudiantes de ${i.full}. ${related.length ? 'Revisa el material publicado o agenda el apoyo para tu próxima entrega.' : 'Agenda el apoyo para tus ramos y entregas semanales.'}`, `<div class="btn-row">${button(`Pedir apoyo ${i.name}`, wa(`Hola, estudio en ${i.name} y quiero pedir mi solucionario. Mi ramo es: `))}</div>`)}
 <div class="container section compact">${related.length ? `${heading('Material publicado', `${countLabel(related.length)} de ${i.name}`, 'Ordenados del más reciente al más antiguo.')}<div class="doc-grid">${related.map(card).join('')}</div>` : empty(`Por ahora puedes escribirnos para pedir apoyo en tus ramos de ${i.name}.`)}</div>
 ${weeksBlock}
+${helpBlock}
 <div class="container">${cta()}</div>`,
   }, related[0]?.date || today);
 }

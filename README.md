@@ -17,6 +17,8 @@ Exámenes y tareas resueltos (en PDF y en imagen) y asesoría académica de **El
 - El PDF también tiene URL propia e indexable: `/pdf/<slug>.pdf`.
 - **Servicios** (`/servicios/`): servicios, reservas de tareas semanales, áreas, galería y preguntas frecuentes.
 - **Tesis** (`/tesis/`): tesis, seminario y proyecto de título (tipos de trabajo, qué incluye, referencias en normas APA, cómo trabajamos y preguntas frecuentes). Se anuncia también en el menú, en el inicio (debajo de Exámenes), en Servicios, en cada ficha y en el pie de página.
+- **Clases** (`/clases/`): clases virtuales y particulares online (tipos de clase, áreas, cómo agendar y preguntas frecuentes). Textos en `classes` de `content/catalog.mjs`. Se enlaza desde Servicios, cada universidad y el pie de página.
+- **Universidades** (`/instituciones/<id>/`): cada una tiene su material, sus semanas y un bloque propio "Qué hacemos por ti" con preguntas frecuentes de esa institución (para búsquedas como "tareas INACAP").
 - **Garantías** (0% IA, 100% original y personalizado, revisado con Turnitin): junto al botón de WhatsApp de cada ficha, en la barra lateral, en el inicio, en los listados y en la página de tesis.
 - **Universidades** (`/instituciones/`) y una página por universidad o instituto (`/instituciones/<id>/`, con sus exámenes y tareas y las semanas con material), páginas por **ramo** (58), contacto que arma el mensaje de WhatsApp, `sitemap.xml` con imágenes y `robots.txt`.
 
