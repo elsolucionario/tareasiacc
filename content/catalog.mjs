@@ -10,6 +10,10 @@ export const settings = {
   googleSiteVerification: '',
   // Google Analytics 4 (opcional): por ejemplo 'G-XXXXXXXXXX'. Vacío = sin analítica.
   googleAnalyticsId: '',
+  // Vistas de cada PDF: contador gratuito y sin cuenta (el mismo que usa solucionariouni.com).
+  // Vacío = sin contador. Desde localhost se usa el espacio "<espacio>-prueba" para no sumar vistas falsas.
+  viewsApi: 'https://abacus.jasoncameron.dev',
+  viewsNamespace: 'tareasiacc-biblioteca',
 };
 // Países que se muestran con su bandera. Cada uno abre WhatsApp con un mensaje indicando el país.
 export const countries = [

@@ -462,6 +462,79 @@
     new ResizeObserver(() => sidebar.style.setProperty('--sb-h', `${sidebar.offsetHeight}px`)).observe(sidebar);
   }
 
+  // Vistas de cada PDF: la ficha suma 1 por sesión; las tarjetas solo leen el número (y no muestran "0 vistas").
+  // Contador gratuito abacus.jasoncameron.dev: permite 30 consultas cada 10 s por persona, así que se piden de a
+  // pocas, solo las de tarjetas que están a la vista, y se guardan 10 minutos. En localhost se usa un espacio de prueba.
+  const viewsApi = document.body.dataset.viewsApi;
+  const isLocal = /^(localhost|127\.|10\.|192\.168\.|\[::1\])/.test(location.hostname);
+  const viewsNs = document.body.dataset.viewsNs && `${document.body.dataset.viewsNs}${isLocal ? '-prueba' : ''}`;
+  if (viewsApi && viewsNs && window.fetch) {
+    const known = {};
+    const pending = {};
+    const queue = [];
+    let sent = [];
+    const cache = (key, n) => {
+      try {
+        const slot = `vistas:${viewsNs}:${key}`;
+        if (n === undefined) {
+          const saved = JSON.parse(localStorage.getItem(slot));
+          return saved && Date.now() - saved.t < 600000 ? saved.n : null;
+        }
+        localStorage.setItem(slot, JSON.stringify({ n, t: Date.now() }));
+      } catch { /* sin almacenamiento */ }
+      return null;
+    };
+    const dispatch = () => {
+      const now = Date.now();
+      sent = sent.filter(t => now - t < 10000);
+      while (queue.length && sent.length < 24) { sent.push(now); queue.shift()(); }
+      if (queue.length) setTimeout(dispatch, 10050 - (now - sent[0]));
+    };
+    const ask = (action, key) => new Promise(done => {
+      queue.push(() => fetch(`${viewsApi}/${action}/${viewsNs}/${key}`)
+        .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : null)
+        .then(data => { const n = Number(data?.value); done(data && Number.isFinite(n) ? n : null); }, () => done(null)));
+      dispatch();
+    });
+    const paint = (key, n) => {
+      known[key] = n;
+      document.querySelectorAll(`[data-views="${key}"]`).forEach(el => {
+        el.querySelector('.views-n').textContent = n.toLocaleString('es-CL');
+        el.querySelector('.views-txt').textContent = n === 1 ? 'vista' : 'vistas';
+        el.hidden = n < 1;
+      });
+    };
+    const read = key => {
+      if (key in known) return;
+      const saved = cache(key);
+      if (saved !== null) { paint(key, saved); return; }
+      pending[key] ||= ask('get', key).then(n => { if (n !== null) { paint(key, n); cache(key, n); } });
+    };
+    const count = key => {
+      const mark = `visto:${viewsNs}:${key}`;
+      try { if (sessionStorage.getItem(mark)) { read(key); return; } } catch { /* sigue */ }
+      pending[key] = ask('hit', key).then(n => {
+        if (n === null) return;
+        paint(key, n);
+        cache(key, n);
+        try { sessionStorage.setItem(mark, '1'); } catch { /* sin almacenamiento */ }
+      });
+    };
+    document.querySelectorAll('[data-views][data-count]').forEach(el => count(el.dataset.views));
+    const toRead = [...document.querySelectorAll('[data-views]:not([data-count])')];
+    if ('IntersectionObserver' in window) {
+      // Se vigila la tarjeta (el contador está oculto hasta tener número, y lo oculto nunca "se ve").
+      const watcher = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        watcher.unobserve(entry.target);
+        read(entry.target.querySelector('[data-views]').dataset.views);
+      }), { rootMargin: '200px' });
+      toRead.forEach(el => watcher.observe(el.closest('.doc-card') || el.parentNode));
+    } else {
+      toRead.forEach(el => read(el.dataset.views));
+    }
+  }
+
   // Ficha: al abrirla, el visor del PDF (o la imagen) queda como vista principal; arriba siguen el título y los datos.
   // No se mueve al volver atrás ni si el enlace trae un #ancla.
   const stage = document.querySelector('[data-reader], .image-stage');

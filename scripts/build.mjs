@@ -69,7 +69,8 @@ const json = data => `<script type="application/ld+json">${JSON.stringify(data).
 const abs = route => `${s.domain}${route}`;
 
 const icons = {
-  book: '<path d="M12 6C8 3 4 4 2 5v15c3-2 7-2 10 0 3-2 7-2 10 0V5c-3-1-7-2-10 1Z"/><path d="M12 6v14"/>',
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+  book:'<path d="M12 6C8 3 4 4 2 5v15c3-2 7-2 10 0 3-2 7-2 10 0V5c-3-1-7-2-10 1Z"/><path d="M12 6v14"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
   chat: '<path d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.7A9 9 0 1 1 21 11.5Z"/><path d="M8.5 8.2c0 3.6 3.7 7.3 7.3 7.3l.9-1.8-2.6-1-.9.9c-1.1-.5-2.3-1.7-2.8-2.8l.9-.9-1-2.6Z"/>',
   mountain: '<path d="m2 20 7-15 5 8 3-5 5 12H2Z"/><path d="m6 12 3 2 3-4"/>',
@@ -150,10 +151,15 @@ const uniRow = () => `<div class="unis"><p class="countries-label">Busca por uni
 const countryRow = (label = 'Atendemos estudiantes de') => `<div class="countries"><p class="countries-label">${esc(label)}</p><div class="country-marquee"><ul class="country-list">${countries.map(c => `<li>${countryLink(c)}</li>`).join('')}${countries.map(c => `<li class="is-copy" aria-hidden="true">${countryLink(c, true)}</li>`).join('')}</ul></div></div>`;
 
 // ---------- piezas ----------
+// Vistas: clave de cada documento en el contador (máximo 64 caracteres; si el slug es más largo, se acorta con un hash).
+const viewKey = d => d.slug.length <= 64 ? d.slug : `${d.slug.slice(0, 55).replace(/-+$/, '')}-${createHash('md5').update(d.slug).digest('hex').slice(0, 8)}`;
+const viewsLabel = `<span class="views-n"></span> <span class="views-txt">vistas</span>`;
+const cardViews = d => s.viewsApi ? `<span class="doc-views" data-views="${viewKey(d)}" hidden>${icon('eye', 16)} ${viewsLabel}</span>` : '';
+const docViews = d => s.viewsApi ? `<li class="views-chip" data-views="${viewKey(d)}" data-count hidden><span class="chip">${icon('eye', 16)} ${viewsLabel}</span></li>` : '';
 function card(d) {
   return `<article class="doc-card" data-document data-institution="${d.institution}" data-week="${d.week || ''}" data-course="${courseOf(d)?.id || ''}" data-category="${d.category}" data-format="${d.format}" data-search="${searchable(`${d.title} ${d.course} ${instName(d.institution)} ${d.type} ${category[d.category].one} ${d.format} semana ${d.week || ''} ${(d.tags || []).join(' ')}`)}">
 <a class="doc-thumb" href="/biblioteca/${d.slug}/" tabindex="-1"><img src="${d.cover}" alt="${d.format === 'pdf' ? 'PDF' : 'Imagen'}: ${esc(d.title)}" width="540" height="699" loading="lazy"><span class="doc-format is-${d.format}">${icon(d.format === 'pdf' ? 'file' : 'image', 14)} ${formatLabel(d)}</span></a>
-<div class="doc-body"><div class="doc-meta"><span class="pill pill-${d.institution}">${instName(d.institution)}</span><span>${esc(docLabel(d))}</span></div><h3><a href="/biblioteca/${d.slug}/">${esc(shortTitle(d))}</a></h3><p class="doc-course">${esc(d.course)}</p></div></article>`;
+<div class="doc-body"><div class="doc-meta"><span class="pill pill-${d.institution}">${instName(d.institution)}</span><span>${esc(docLabel(d))}</span></div><h3><a href="/biblioteca/${d.slug}/">${esc(shortTitle(d))}</a></h3><p class="doc-course">${esc(d.course)}</p>${cardViews(d)}</div></article>`;
 }
 const rail = (title, list, href = '', count = list.length, eyebrow = '', auto = false) => `<section class="rail-block" aria-label="${esc(title)}"><div class="rail-head"><div>${eyebrow ? `<p class="eyebrow">${esc(eyebrow)}</p>` : ''}<h2>${href ? `<a href="${href}">${esc(title)}</a>` : esc(title)} <span class="count">${count}</span></h2></div><div class="rail-actions">${href ? `<a class="link-arrow" href="${href}">Ver todos ${icon('right', 16)}</a>` : ''}${auto ? '' : `<button class="round-btn" data-rail-prev aria-label="Desplazar a la izquierda">${icon('left', 18)}</button><button class="round-btn" data-rail-next aria-label="Desplazar a la derecha">${icon('right', 18)}</button>`}</div></div><div class="rail" data-rail${auto ? ' data-autoplay' : ''} tabindex="0">${list.map(card).join('')}</div></section>`;
 const empty = text => `<div class="empty-state"><span class="icon-badge">${icon('book', 26)}</span><h3>Aún no hay documentos publicados aquí</h3><p>${esc(text)}</p>${button('Consultar por WhatsApp')}</div>`;
@@ -212,7 +218,7 @@ ${s.googleSiteVerification ? `<meta name="google-site-verification" content="${e
 <script src="/app.js?v=${assetVersion.js}" defer></script>
 ${ld.map(json).join('\n')}
 ${ga}</head>
-<body>
+<body${s.viewsApi ? ` data-views-api="${s.viewsApi}" data-views-ns="${s.viewsNamespace}"` : ''}>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header"><div class="container header-inner">
 ${brand('')}
@@ -441,7 +447,7 @@ for (const d of docs) {
     ld: [crumbs.ld, docLd, ...figuresLd, { '@context': 'https://schema.org', ...organization }],
     body: `<div class="doc-page"><div class="container">${crumbs.html}
 <header class="doc-header"><p class="eyebrow">${esc(d.type)} · ${esc(d.course)}</p><h1>${esc(d.title)}</h1><p class="doc-lead">${esc(d.description)}</p>
-<ul class="chips"><li><a class="chip chip-strong" href="${cat.href}">${cat.name}</a></li>${course ? `<li><a class="chip" href="/ramos/${course.id}/">${esc(course.name)}</a></li>` : ''}<li><a class="chip" href="/instituciones/${d.institution}/">${instName(d.institution)} · ${esc(instFull(d.institution))}</a></li>${d.week ? `<li><span class="chip">Semana ${d.week}</span></li>` : ''}<li><span class="chip">${isPdf ? `PDF · ${d.pages} páginas · ${fmtSize(d.pdfSize)}` : 'Imagen'}</span></li>${figs.length ? `<li><a class="chip" href="#figuras">${figs.length === 1 ? '1 figura' : `${figs.length} figuras`}</a></li>` : ''}${(d.tags || []).map(t => `<li><span class="chip chip-soft">${esc(t)}</span></li>`).join('')}</ul></header></div>
+<ul class="chips"><li><a class="chip chip-strong" href="${cat.href}">${cat.name}</a></li>${docViews(d)}${course ? `<li><a class="chip" href="/ramos/${course.id}/">${esc(course.name)}</a></li>` : ''}<li><a class="chip" href="/instituciones/${d.institution}/">${instName(d.institution)} · ${esc(instFull(d.institution))}</a></li>${d.week ? `<li><span class="chip">Semana ${d.week}</span></li>` : ''}<li><span class="chip">${isPdf ? `PDF · ${d.pages} páginas · ${fmtSize(d.pdfSize)}` : 'Imagen'}</span></li>${figs.length ? `<li><a class="chip" href="#figuras">${figs.length === 1 ? '1 figura' : `${figs.length} figuras`}</a></li>` : ''}${(d.tags || []).map(t => `<li><span class="chip chip-soft">${esc(t)}</span></li>`).join('')}</ul></header></div>
 ${viewer}
 <div class="container doc-attention"><aside class="attention" aria-label="Atención por WhatsApp"><div class="attention-copy"><p class="attention-tag">${flag('cl', 22)} Atención en Chile y Latinoamérica</p><p class="attention-title">¿Necesitas el solucionario de ${cat.the}?</p>${guaranteeRow(' is-pills is-dark')}<p class="attention-note">Reservas anticipadas y entregas semanales · IACC, UNAB, IPLACEX, INACAP, UDLA y más</p>${references.length ? `<a class="attention-refs" href="/referencias/">Ver referencias de alumnos satisfechos ${icon('right', 15)}</a>` : ''}</div><div class="attention-actions"><a class="attention-cta" href="${esc(wa(askMessage))}" ${ext}><span class="attention-wa" aria-hidden="true">${waIcon(30)}</span><span class="attention-cta-text"><small>Respuesta rápida por WhatsApp</small><strong>¡Pide tu solucionario!</strong><span>${s.phone}</span></span>${icon('right', 22)}</a><p class="attention-flags"><span>Atendemos</span>${countries.map(c => `<span title="${c.name}">${flag(c.id, 22)}</span>`).join('')}</p></div></aside></div>
 <div class="container doc-layout"><div class="doc-main">

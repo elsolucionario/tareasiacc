@@ -12,6 +12,7 @@ const docs = JSON.parse(await readFile(path.join(root, 'content/documents.json')
 const figures = JSON.parse(await readFile(path.join(root, 'content/figuras.json'), 'utf8').catch(() => '{}'));
 const references = JSON.parse(await readFile(path.join(root, 'content/referencias.json'), 'utf8').catch(() => '[]')).filter(r => r.image && !r.borrador);
 let figureCount = 0;
+const viewKeys = new Set();
 const exists = async file => Boolean((await stat(file).catch(() => null))?.isFile());
 
 assert.equal(new Set(courses.map(c => c.id)).size, courses.length, 'Los ramos deben ser únicos');
@@ -80,7 +81,14 @@ for (const doc of docs) {
     assert.ok(sitemap.includes(`${settings.domain}${figure.src}`), `Figura fuera del sitemap: ${figure.src}`);
     figureCount++;
   }
+  // Contador de vistas: la ficha suma la visita con una clave válida para el servicio (3 a 64 caracteres).
+  if (settings.viewsApi) {
+    const key = page.match(/data-views="([^"]+)" data-count/)?.[1];
+    assert.ok(key && /^[A-Za-z0-9_.-]{3,64}$/.test(key), `Contador de vistas: ${doc.slug}`);
+    viewKeys.add(key);
+  }
 }
+if (settings.viewsApi) assert.equal(viewKeys.size, docs.length, 'Hay claves de vistas repetidas');
 for (const route of ['examenes', 'tareas', 'biblioteca', 'servicios', 'tesis', 'clases', 'contacto']) assert.ok(await exists(path.join(dist, route, 'index.html')), `Falta /${route}/`);
 for (const id of ['cl', 'pe', 'mx', 'es', 'ec', 'uy', 'ar']) assert.ok(await exists(path.join(dist, 'assets/flags', `${id}.svg`)), `Bandera ${id}`);
 assert.ok(await exists(path.join(dist, 'CNAME')), 'Falta CNAME para GitHub Pages');

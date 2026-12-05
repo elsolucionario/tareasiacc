@@ -234,6 +234,9 @@ button:disabled { cursor: default; opacity: .35; }
 .doc-body h3 a::after { content: ''; position: absolute; inset: 0; }
 .doc-card { position: relative; }
 .doc-course { margin: auto 0 0; font-size: .82rem; color: var(--blue-600); font-weight: 700; }
+.doc-views { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; margin-top: 8px; font-size: .84rem; font-weight: 600; color: var(--muted); }
+.doc-views svg, .views-chip svg { color: var(--blue-600); flex: none; }
+.views-chip .chip { gap: 6px; }
 
 /* ---------- secciones de inicio ---------- */
 .section-heading { max-width: 720px; margin-bottom: 36px; }
