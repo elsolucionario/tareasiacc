@@ -565,5 +565,34 @@
       "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-5.jpg",
       "/assets/documents/s6-tarea-presupuesto-y-desviaciones-metalurgicas-andes-control-de-gestion-iacc/pagina-6.jpg"
     ]
+  },
+  {
+    "slug": "s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab",
+    "title": "Sumativa 5 ACIND215 Modelos Predictivos: análisis descriptivo de la demanda de autos usados con Python",
+    "description": "Sumativa 5 (semana 9) de Modelos Predictivos (ACIND215, UNAB): análisis descriptivo en Python de la demanda de autos usados, con tablas, estadísticos y gráficos. PDF de 3 páginas.",
+    "tags": [
+      "Python",
+      "Análisis descriptivo",
+      "Estadística descriptiva",
+      "Jupyter",
+      "Autos usados"
+    ],
+    "institution": "unab",
+    "course": "Modelos Predictivos",
+    "type": "Evaluación sumativa",
+    "pages": 3,
+    "week": 9,
+    "date": "2026-12-06",
+    "pdf": "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/documento.pdf",
+    "cover": "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/pagina-1.jpg",
+      "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/pagina-2.jpg",
+      "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/pagina-3.jpg"
+    ]
   }
 ]

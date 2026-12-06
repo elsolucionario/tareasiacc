@@ -1,0 +1,71 @@
+## Página 1
+
+ACIND215
+
+Sumativa 5: Análisis descriptivo
+
+## Página 2
+
+Sumativa 5: Análisis descriptivo 2
+
+ANÁLISIS DESCRIPTIVO
+
+Utilice el conjunto de datos preprocesado previamente (Evaluación Sumativa 2:
+
+Preprocesamiento) para realizar un análisis descriptivo de los datos de la empresa automotora.
+
+Tiene que usar el archivo Excel generado en la Sumativa 2 para poder cumplir con el siguiente objetivo planteado en el caso trimestral:
+
+• Analizar demanda: Con el fin de entender la demanda de autos usados es
+
+necesario analizar qué tipos de autos, marcas, modelos y otras características de los vehículos generan más ventas. Para entender el comportamiento de los clientes es necesario analizar características como la ciudad en que viven qué medios de pago eligen, etc.
+
+DESARROLLO
+
+Utilice lenguaje Python, para realizar los siguientes puntos:
+
+1. Explore los datos, identificando filas, columnas, tipos de datos.
+
+2. Identifique las categorías de las variables cualitativas.
+
+3. Realice tablas de resumen cruzando variables cualitativas y cuantitativas.
+
+4. Calcule estadísticos de las variables cuantitativas.
+
+5. Construya gráficos para apoyar su análisis.
+
+6. Realice un análisis estadístico, interpretando los resultados de cada estadístico,
+
+tabla y gráfico.
+
+7. Saque conclusiones útiles para el negocio, incluyendo los resultados de su análisis
+
+y descubrimientos relevantes.
+
+8. Indique al menos 3 referencias bibliográficas utilizadas en su trabajo, en norma
+
+APA (puede incluir la documentación de las librerías de Python).
+
+## Página 3
+
+Sumativa 5: Análisis descriptivo 3
+
+CÓDIGO
+
+Utilice como base el código presente en el archivo 4_Guia_Analisis_Descriptivo.ipynb para realizar su entrega.
+
+Debe adaptar el código al archivo Excel preprocesado en la Sumativa 2. La entrega NO es solo código, debe agregar bloques de texto para interpretar los resultados de todos los estadísticos, gráficos y tablas.
+
+ENTREGABLE
+
+Entregue su trabajo en un Notebook de Python en formato .ipynb.
+
+La evaluación es de carácter grupal, con un máximo de 5 integrantes por grupo.
+
+El nombre del archivo se debe ajustar al siguiente ejemplo: acin215_NRC_grupo1.ipynb, y no debe incluir tildes, símbolos, letra “ñ”, un solo guion medio o bajo, y no superar los 20 caracteres.
+
+Deben indicar su NRC, numero de grupo y los integrantes.
+
+NOTA
+
+Revise los criterios de evaluación presentes en la rúbrica para desarrollar el entregable.
