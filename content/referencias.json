@@ -33,5 +33,26 @@
       0,
       50
     ]
+  },
+  {
+    "id": "referencia-002",
+    "source": "trabajo-estadistica-aplicada-s8-iacc.webp",
+    "image": "/assets/referencias/referencia-002.webp",
+    "width": 1200,
+    "height": 546,
+    "institution": "iacc",
+    "course": "Estadística Aplicada",
+    "caption": "",
+    "date": "2026-12-07",
+    "ocultar": [],
+    "tipo": "trabajo",
+    "titulo": "Tarea S8 de Estadística Aplicada IACC resuelta: técnicas de conteo, probabilidad, binomial y normal",
+    "descripcion": "Trabajo personalizado y 100% único de la Tarea Semana 8 (Unidad 3) de Estadística Aplicada IACC, caso AcuaSur: combinaciones, permutaciones, probabilidad condicional, distribución binomial y normal, con fórmulas de Excel e interpretación de cada resultado.",
+    "ficha": "s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc",
+    "ancho": 1200,
+    "enfoque": [
+      0,
+      50
+    ]
   }
 ]

@@ -626,6 +626,10 @@ a.chip-strong:hover { background: var(--navy-700); }
 .ref-badge { display: inline-flex; align-items: center; gap: 6px; width: fit-content; padding: 4px 10px; border-radius: 999px; background: var(--green-soft); color: var(--green-600); font-size: .74rem; font-weight: 800; }
 .ref-card q { font-family: var(--display); font-size: .96rem; font-weight: 700; line-height: 1.35; color: var(--navy-900); }
 .ref-meta { color: var(--muted); font-size: .84rem; font-weight: 600; }
+.ref-badge.is-work { background: var(--navy-50, #eef2fb); color: var(--navy-700); }
+.ref-title { font-family: var(--display); font-size: .96rem; font-weight: 700; line-height: 1.35; color: var(--navy-900); }
+.ref-desc { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+.ref-link { display: inline-flex; align-items: center; gap: 4px; width: fit-content; color: var(--green-600); font-size: .86rem; font-weight: 800; }
 .ref-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 32px 24px; }
 .ref-grid .ref-shot img { height: 480px; }
 

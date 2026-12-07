@@ -208,11 +208,13 @@ def main() -> int:
             (round(x0 * image.width / 100), round(y0 * image.height / 100), round(x1 * image.width / 100), round(y1 * image.height / 100))
             for x0, y0, x1, y1 in entry.get("ocultar", [])
         ]
-        automatic = personal_data(image)
+        # Trabajos realizados (documentos, no chats): sin tapado automático, el OCR confunde cifras con teléfonos.
+        automatic = [] if entry.get("tipo") == "trabajo" else personal_data(image)
         for box in boxes + automatic:
             hide(image, box)
-        if image.width > MAX_WIDTH:
-            image = image.resize((MAX_WIDTH, round(image.height * MAX_WIDTH / image.width)), Image.Resampling.LANCZOS)
+        max_width = int(entry.get("ancho") or MAX_WIDTH)  # "ancho": más resolución para trabajos realizados
+        if image.width > max_width:
+            image = image.resize((max_width, round(image.height * max_width / image.width)), Image.Resampling.LANCZOS)
         image = add_credit(add_watermark(image))
         image.save(output, "WEBP", quality=82, method=6)
         if draft:
