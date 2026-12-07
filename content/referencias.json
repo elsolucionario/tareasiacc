@@ -35,6 +35,48 @@
     ]
   },
   {
+    "id": "referencia-004",
+    "source": "trabajo-estadistica-aplicada-s6-infostat-resultados-iacc.webp",
+    "image": "/assets/referencias/referencia-004.webp",
+    "width": 1200,
+    "height": 775,
+    "institution": "iacc",
+    "course": "Estadística Aplicada",
+    "caption": "",
+    "date": "2026-12-07",
+    "ocultar": [],
+    "tipo": "trabajo",
+    "ficha": "s6-tarea-asimetria-curtosis-correlacion-regresion-infostat-estadistica-aplicada-iacc",
+    "ancho": 1200,
+    "enfoque": [
+      0,
+      50
+    ],
+    "titulo": "Tarea S6 de Estadística Aplicada IACC resuelta en Infostat: asimetría, curtosis, correlación y regresión lineal",
+    "descripcion": "Trabajo personalizado y 100% único de la Tarea Semana 6 (Unidad 2) de Estadística Aplicada IACC, resuelta en Infostat: tabla de contingencia, coeficiente de asimetría de Fisher, curtosis, covarianza, correlación de Pearson y regresión lineal con la vibración de las bombas de AcuaSur."
+  },
+  {
+    "id": "referencia-003",
+    "source": "trabajo-estadistica-aplicada-s6-infostat-capturas-iacc.webp",
+    "image": "/assets/referencias/referencia-003.webp",
+    "width": 1200,
+    "height": 775,
+    "institution": "iacc",
+    "course": "Estadística Aplicada",
+    "caption": "",
+    "date": "2026-12-07",
+    "ocultar": [],
+    "tipo": "trabajo",
+    "ficha": "s6-tarea-asimetria-curtosis-correlacion-regresion-infostat-estadistica-aplicada-iacc",
+    "ancho": 1200,
+    "enfoque": [
+      0,
+      50
+    ],
+    "titulo": "Infostat paso a paso: capturas del desarrollo de la Tarea S6 de Estadística Aplicada IACC",
+    "descripcion": "Capturas de Infostat de cada proceso de la Tarea Semana 6 de Estadística Aplicada IACC: ingreso de datos, medidas resumen, tablas de contingencia, coeficientes de correlación y análisis de regresión lineal, tal como pide la pauta para evidenciar el uso del programa."
+  },
+  {
     "id": "referencia-002",
     "source": "trabajo-estadistica-aplicada-s8-iacc.webp",
     "image": "/assets/referencias/referencia-002.webp",
