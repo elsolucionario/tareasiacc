@@ -1,0 +1,261 @@
+## Página 1
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+PAG. 1
+
+Tarea
+
+UNIDAD 3
+
+ESTADÍSTICA APLICADA
+
+## Página 2
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Recuerda que las respuestas que impliquen cálculos deben venir acompañadas del archivo Excel correspondiente, ya que presentar los resultados dentro de cuadros de texto en la plantilla no permite comprobar la aplicabilidad de las fórmulas matemáticas utilizadas. Por ello, debes adjuntar el archivo Excel en el que cada celda evidencie la fórmula aplicada para obtener los resultados solicitados.
+
+• Ten presente que, para evidenciar el uso de Infostat en el desarrollo de la tarea, debes incorporar en el lugar correspondiente de tu informe las capturas de pantalla de cada proceso ejecutado en el software (ingreso de datos, selección de variables, generación de tablas, gráficos y resultados de las funciones estadísticas), esto permite comprobar que el procesamiento de los datos se realizó efectivamente con la herramienta indicada.
+
+• Esta evaluación corresponde al nivel 2 de uso de inteligencia artificial. Puedes utilizar herramientas de IA generativa para comprender conceptos de probabilidad, resolver dudas sobre el uso de fórmulas o de Infostat y revisar la redacción de tu informe, ya que pueden apoyar la elaboración de tu entrega sin reemplazar tu aprendizaje. Sin embargo, no debes utilizarlas para calcular las probabilidades, elegir la técnica de conteo o el modelo probabilístico ni formular las conclusiones del caso, debido a que estas permiten evidenciar los aprendizajes y habilidades alcanzados. Al final de tu entrega, indica qué herramienta utilizaste y con qué propósito. Si decides no utilizar IA generativa, también debes señalarlo. Ninguna de las dos opciones afectará tu evaluación.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea3) en formato PDF.
+
+Desarrollo de la actividad
+
+PAG. 2
+
+## Página 3
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Caso: fallas, repuestos y cuadrillas en AcuaSur
+
+AcuaSur prepara su plan anual de mantenimiento para los once centros de cultivo de la Región de Los Lagos. Después de analizar tiempos de reparación y vibración de bombas, la jefatura necesita ahora decisiones que dependen de probabilidades:
+
+cómo organizar las cuadrillas, qué fallas se concentran en el turno de noche y si conviene seguir comprando repuestos al mismo proveedor.
+
+Primero, cada jornada de inspección preventiva se asigna a una cuadrilla de tres personas elegidas entre las nueve disponibles del turno, y la jefatura está evaluando que una de ellas sea jefa de cuadrilla y el resto ayudantes. Además, la cuadrilla debe recorrer cinco centros de cultivo en una misma jornada y hay que definir el orden de la ruta. Segundo, la Tabla 1 resume las 286 fallas correctivas del semestre según tipo y turno. Tercero, el proveedor de rodamientos para bombas de alimentación garantiza que solo el 4 % de las unidades viene defectuoso; en el último lote de 25 unidades, el equipo técnico encontró tres defectuosas.
+
+Por último, la vida útil del motor de aireador se distribuye de forma aproximadamente simétrica, con una media de 8.000 horas y una desviación estándar de 900 horas, según los registros históricos de más de 200 unidades. La jefatura quiere saber qué proporción de esos componentes falla antes de las 6.500 horas de garantía. Te encargan, en tu rol dentro del área de mantenimiento, un informe que resuelva estas cuatro situaciones con técnicas de conteo, propiedades de la probabilidad y los modelos binomial y normal, usando fórmulas, planilla de cálculo o Infostat.
+
+Con el plan anual por aprobar, ¿cuáles de estas decisiones se pueden tomar con los datos disponibles y cuáles requieren más información?
+
+Tipo de falla Turno día Turno noche Total Costo promedio por falla (miles de $)
+
+Eléctrica 48 71 119 420
+
+Mecánica 52 38 90 380
+
+Hidráulica 16 36 52 510
+
+Instrumentación 14 11 25 290
+
+Total 130 156 286
+
+Tabla 1. Fallas correctivas del semestre en AcuaSur según tipo y turno
+
+Fuente: elaboración propia
+
+A continuación, desarrolla las siguientes actividades:
+
+1. Utiliza técnicas de conteo para resolver las decisiones de organización del trabajo del
+
+caso.
+
+PAG. 3
+
+## Página 4
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+a) Calcula cuántas cuadrillas distintas de tres personas pueden formarse con las
+
+nueve disponibles, si todas cumplen la misma función.
+
+b) Calcula cuántas cuadrillas distintas pueden formarse si una de las tres
+
+personas es jefa de cuadrilla y el resto son ayudantes.
+
+c) Calcula cuántas rutas distintas existen para recorrer los cinco centros de
+
+cultivo en una jornada.
+
+d) Indica qué técnica de conteo usaste en cada cálculo y muestra la fórmula
+
+aplicada.
+
+Procedimiento sugerido: Para las cuadrillas sin roles diferenciados, usa la fórmula de combinaciones en Excel: =COMBINAT(total_disponible; tamaño_grupo). Para las cuadrillas con jefatura, multiplica las formas de elegir a la persona con el rol diferenciado por las combinaciones de quienes ocupan el resto de los puestos:
+
+=personas_disponibles*COMBINAT(personas_restantes; puestos_restantes). Para la ruta entre los centros de cultivo, usa la fórmula de permutaciones o el factorial de la cantidad de lugares a visitar: =FACT(cantidad_de_lugares). En cada caso, identifica si el orden importa y si hay elementos que se repiten, para justificar por qué corresponde combinación o permutación.
+
+2. Compara los resultados obtenidos con las distintas técnicas de conteo, analizando
+
+sus diferencias según las condiciones del caso.
+
+a) Compara el número de cuadrillas sin roles con el número de cuadrillas con
+
+jefatura y explica qué condición del caso produce la diferencia.
+
+b) Calcula cuántas asignaciones existirían si cada una de las tres personas tuviera
+
+un rol distinto y compara ese resultado con los dos anteriores.
+
+c) Determina qué técnica corresponde usar si la jefatura decide que las funciones
+
+de la cuadrilla sean intercambiables durante la jornada, y justifica.
+
+Procedimiento sugerido: Retoma los resultados de la pregunta 1 y compáralos directamente, sin volver a calcularlos. Para el cálculo adicional de asignaciones con roles totalmente distintos entre sí, usa la fórmula de variaciones (permutación parcial):
+
+=PERMUTACIONES(total_disponible; tamaño_grupo). Organiza los resultados en una tabla y analiza cómo cambia la cifra a medida que se agrega diferenciación de roles u orden entre los integrantes.
+
+3. Calcula probabilidades de eventos a partir de la Tabla 1, utilizando las propiedades
+
+de la probabilidad.
+
+a) Calcula la probabilidad de que una falla elegida al azar sea de tipo eléctrica.
+
+PAG. 4
+
+## Página 5
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+b) Calcula la probabilidad de que una falla sea de tipo eléctrica o haya ocurrido en
+
+el turno de noche, aplicando la regla de la suma.
+
+c) Calcula la probabilidad de que una falla no sea de tipo mecánica, aplicando la
+
+regla del complemento.
+
+d) Indica qué propiedad de la probabilidad aplicaste en cada cálculo.
+
+Procedimiento sugerido: A partir de la tabla de fallas del caso, calcula cada probabilidad dividiendo el valor de la celda correspondiente por el total general de fallas. Para la probabilidad de unión de dos eventos, aplica la regla de la suma general (suma de ambas probabilidades menos la probabilidad de su intersección), evitando contar dos veces los casos que cumplen ambas condiciones. Para la probabilidad del complemento, resta de 1 la probabilidad del evento contrario.
+
+4. Establece la relación entre el tipo de falla y el turno examinando sus probabilidades
+
+condicionales.
+
+a) Calcula la probabilidad de que una falla sea de tipo hidráulica dado que ocurrió
+
+en el turno de noche, y dado que ocurrió en el turno de día.
+
+b) Compara ambas probabilidades condicionales con la probabilidad total de
+
+una falla de tipo hidráulica.
+
+c) Determina si los eventos falla de tipo hidráulica y turno de noche son
+
+independientes, justificando con los valores obtenidos.
+
+d) Propón una acción de mantenimiento que se derive de la relación encontrada.
+
+Procedimiento sugerido: Calcula cada probabilidad condicional dividiendo la frecuencia conjunta (tipo de falla y turno específico) por el total de la columna o fila que representa la condición dada. Calcula también la probabilidad marginal (total) del tipo de falla en estudio, sin condicionar por turno. Compara los valores obtenidos: si la probabilidad condicional difiere de la probabilidad marginal en alguno de los turnos, los eventos no son independientes.
+
+5. Determina la solución al problema del lote de rodamientos para bombas de
+
+alimentación a partir de la distribución binomial, usando fórmulas o herramientas digitales.
+
+a) Identifica los parámetros n y p del modelo y justifica por qué el número de
+
+unidades defectuosas del lote cumple las condiciones de un experimento binomial.
+
+PAG. 5
+
+## Página 6
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+b) Calcula la probabilidad de que el lote no traiga ninguna unidad defectuosa y el
+
+número esperado de unidades defectuosas.
+
+c) Calcula la probabilidad de encontrar tres o más unidades defectuosas si la
+
+garantía del proveedor fuera cierta.
+
+d) Usando como referencia que un resultado con probabilidad menor al 5 % se
+
+considera poco frecuente bajo el supuesto del proveedor, determina si el resultado observado (tres unidades defectuosas) entrega evidencia suficiente para cuestionar la garantía del 4 %, o si es más prudente seguir monitoreando los próximos lotes antes de tomar una decisión.
+
+Procedimiento sugerido: Identifica n (tamaño del lote) y p (probabilidad de defecto garantizada) a partir de los datos del caso. En Excel, usa =DISTR.BINOM.N(valor; n; p; 0) para una probabilidad puntual, y multiplica n por p para obtener el valor esperado. Para la probabilidad de "tres o más", calcula el complemento de la probabilidad acumulada hasta dos: =1-DISTR.BINOM.N(2; n; p; 1) (el último parámetro en 1 indica acumulado).
+
+Compara el resultado con el umbral de referencia del 5 % indicado en la pregunta 5d) para fundamentar tu conclusión.
+
+6. Examina la pertinencia de los modelos normal y binomial, distinguiendo las
+
+características de los datos y las condiciones del caso.
+
+a) Indica qué modelo corresponde al número de rodamientos para bombas de
+
+alimentación defectuosos y cuál a la vida útil del motor de aireador, justificando con el tipo de variable y sus características.
+
+b) Calcula con el modelo normal la proporción de motores de aireador que fallan
+
+antes de 6.500 horas, mostrando el valor z.
+
+c) Explica por qué no sería pertinente aproximar con el modelo normal el número
+
+de defectuosos en un lote de 25 unidades.
+
+d) Formula una recomendación a la jefatura a partir de ambos resultados.
+
+Procedimiento sugerido: Para identificar qué modelo corresponde a cada variable, revisa si es discreta y contable (número de unidades defectuosas binomial) o → continua y medible (vida útil de un componente normal). Para la proporción de → componentes que fallan antes de cierto límite, calcula primero el valor z de forma manual: z = (límite − media) / desviación estándar, y luego la probabilidad acumulada en Excel con =DISTR.NORM(límite; media; desviación_estándar; 1) (el parámetro 1 indica distribución acumulada). Para justificar si el modelo normal es adecuado para aproximar el lote, calcula n×p y compáralo con la referencia habitual de que debe ser mayor o igual a 5.
+
+PAG. 6
+
+## Página 7
+
+TAREA UNIDAD 3 | ESTADÍSTICA APLICADA
+
+IACC | 2026
+
+Indicadores de Evaluación
+
+• Utiliza técnicas de conteo, permutaciones, variaciones y combinaciones de probabilidad en contextos diversos.
+
+• Compara resultados obtenidos mediante distintas técnicas de conteo analizando sus diferencias en función de las condiciones dadas por el caso en estudio.
+
+• Calcula probabilidades de eventos utilizando las propiedades de la probabilidad en la resolución de casos.
+
+• Establece la relación entre eventos examinando sus probabilidades condicionales en casos.
+
+• Determina solución a problemas de probabilidad a partir de la distribución binominal y el uso de fórmulas o herramientas digitales en casos.
+
+• Examina la pertinencia de los modelos probabilísticos (normal y binominal) distinguiendo las características de los datos y las condiciones del caso.
+
+PAG. 7

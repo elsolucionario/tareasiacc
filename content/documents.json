@@ -594,5 +594,38 @@
       "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/pagina-2.jpg",
       "/assets/documents/s9-sumativa-5-analisis-descriptivo-autos-usados-python-modelos-predictivos-acind215-unab/pagina-3.jpg"
     ]
+  },
+  {
+    "slug": "s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc",
+    "title": "Tarea S8 de Estadística Aplicada (IACC): técnicas de conteo, probabilidad condicional, binomial y normal – caso fallas de AcuaSur",
+    "description": "Tarea S8 (Unidad 3, Set A) de Estadística Aplicada IACC: combinaciones, permutaciones, probabilidad condicional y modelos binomial y normal con las fallas de AcuaSur. PDF de 7 páginas.",
+    "tags": [
+      "Técnicas de conteo",
+      "Probabilidad condicional",
+      "Distribución binomial",
+      "Distribución normal",
+      "Infostat"
+    ],
+    "institution": "iacc",
+    "course": "Estadística Aplicada",
+    "type": "Tarea",
+    "pages": 7,
+    "week": 8,
+    "date": "2026-12-06",
+    "pdf": "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-3.jpg",
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-4.jpg",
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-5.jpg",
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-6.jpg",
+      "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-7.jpg"
+    ]
   }
 ]
