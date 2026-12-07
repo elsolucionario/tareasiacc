@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "referencia-001",
+    "source": "geotecnia-semana-3.webp",
+    "image": "/assets/referencias/referencia-001.webp",
+    "width": 720,
+    "height": 484,
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "caption": "Capo te sacaste un 9 de 9 en la semana 3",
+    "date": "2026-12-06",
+    "ocultar": [
+      [
+        0,
+        0,
+        20,
+        1.9
+      ],
+      [
+        86.0,
+        1.4,
+        89.8,
+        5.2
+      ],
+      [
+        86.0,
+        48.7,
+        89.8,
+        52.5
+      ]
+    ],
+    "enfoque": [
+      0,
+      50
+    ]
+  }
+]

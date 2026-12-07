@@ -81,11 +81,12 @@ La sección **Alumnos satisfechos** (inicio, Servicios, Tesis y la página `/ref
 2. Ejecuta `npm run referencias`. Cada captura nueva queda como borrador en `content/referencias.json` y se genera una copia en `referencias/revisar/` con:
    - los números de teléfono y correos tapados automáticamente (con OCR);
    - la barra superior del chat (nombre y foto del contacto) tapada, en capturas de pantalla completa;
+   - la marca de agua diagonal de El Solucionario (mismo texto y opacidad que la de los PDF), para que no se pueda copiar la captura sin la marca;
    - el crédito tareasiacc.com.
 3. Abre la imagen de `referencias/revisar/` y comprueba que no se vea ningún nombre, número ni foto. Si falta tapar algo, agrega un rectángulo en `ocultar` (`[x0, y0, x1, y1]` en % del ancho y alto; por ejemplo `[0, 0, 100, 11]` es la barra superior) y vuelve a ejecutar.
 4. Completa `institution`, `course` y, si quieres, `caption` (una frase **textual** del alumno, sin inventar), borra `"borrador": true` y ejecuta `npm run referencias` otra vez: la imagen pasa a `public/assets/referencias/` y se publica.
 
-`enfoque` (0 a 100) elige qué parte de la captura se ve en la miniatura: 0 = arriba, 100 = abajo.
+`enfoque` (0 a 100) elige qué parte de la captura se ve en la miniatura: 0 = arriba, 100 = abajo. En capturas horizontales (por ejemplo, WhatsApp Web) usa `[x, y]`: `[0, 50]` muestra el lado izquierdo, donde están los mensajes del alumno.
 
 ## Agregar un examen o tarea en imagen (foto o captura)
 

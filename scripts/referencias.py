@@ -6,8 +6,8 @@
    - cada captura nueva se agrega a content/referencias.json como borrador
      ("borrador": true = todavía no se publica);
    - se genera la imagen (máx. 720 px de ancho) con los números de teléfono y
-     correos tapados automáticamente (OCR), las zonas de "ocultar" tapadas y el
-     crédito tareasiacc.com. Los borradores quedan en referencias/revisar/ (no se
+     correos tapados automáticamente (OCR), las zonas de "ocultar" tapadas, la marca
+     de agua diagonal de El Solucionario y el crédito tareasiacc.com. Los borradores quedan en referencias/revisar/ (no se
      publican); las publicadas, en public/assets/referencias/.
 3. Abre la imagen de referencias/revisar/ y revisa que no se vea ningún nombre, número ni foto.
    Si falta tapar algo, agrégalo en "ocultar" y vuelve a ejecutar. Completa
@@ -18,11 +18,13 @@
 captura (0 a 100). En las capturas de pantalla completa se tapa por defecto la
 barra superior del chat (nombre y foto del contacto): [0, 0, 100, 11].
 "enfoque" (opcional): 0 a 100, qué parte de la captura se ve en la miniatura
-(0 = arriba, 50 = centro, 100 = abajo).
+(0 = arriba, 50 = centro, 100 = abajo). En capturas horizontales, [x, y] en %:
+[0, 50] muestra el lado izquierdo (los mensajes del alumno).
 
 Uso (requiere Pillow; Tesseract opcional):  python scripts/referencias.py
 """
 import json
+import math
 import re
 import sys
 import tempfile
@@ -44,6 +46,11 @@ HEADER_BOX = [0, 0, 100, 11]
 OWN_NUMBER = "984926335"
 CREDIT = "tareasiacc.com"
 NAVY = (11, 31, 75)
+# Marca de agua diagonal: mismos textos y opacidades que la de los PDF (scripts/remarcar_pdfs.py).
+WATERMARK = "EL SOLUCIONARIO"
+WATERMARK_SUB = "Tareas semanales · WhatsApp +56 9 8492 6335"
+WATERMARK_SPAN = 0.7  # largo del texto principal respecto de la diagonal de la captura
+MAIN_OPACITY, SUB_OPACITY = 0.22, 0.40
 NUMERIC = re.compile(r"[+(]?[\d()\-.]*\d[\d()\-.]*")
 EMAIL_LIKE = re.compile(r"@|(gmail|hotmail|outlook|yahoo|icloud|live)\b|\w\.(com|cl|net|org|edu|es)\b", re.I)
 OWN_SITE = re.compile(r"tareasiacc|solucionario", re.I)
@@ -123,6 +130,27 @@ def personal_data(image: Image.Image) -> list[tuple[int, int, int, int]]:
     return [(w["left"] - pad, w["top"] - pad, w["left"] + w["width"] + pad, w["top"] + w["height"] + pad) for w in found]
 
 
+def add_watermark(image: Image.Image) -> Image.Image:
+    """Marca de agua diagonal de El Solucionario (mismo estilo y opacidad que la de los PDF). Cruza el
+    centro de la captura siguiendo su diagonal, así no se puede recortar sin perder la conversación."""
+    width, height = image.size
+    diagonal = math.hypot(width, height)
+    main_font = font(max(18, round(100 * WATERMARK_SPAN * diagonal / font(100).getlength(WATERMARK))))
+    sub_font = font(max(10, round(main_font.size * 0.3)))
+    mx0, my0, mx1, my1 = main_font.getbbox(WATERMARK)
+    sx0, sy0, sx1, sy1 = sub_font.getbbox(WATERMARK_SUB)
+    gap = round((my1 - my0) * 0.4)
+    layer = Image.new("RGBA", (max(mx1 - mx0, sx1 - sx0) + 4, (my1 - my0) + gap + (sy1 - sy0) + 4), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    draw.text(((layer.width - (mx1 - mx0)) / 2 - mx0, 2 - my0), WATERMARK, font=main_font, fill=(*NAVY, round(255 * MAIN_OPACITY)))
+    draw.text(((layer.width - (sx1 - sx0)) / 2 - sx0, 2 + (my1 - my0) + gap - sy0), WATERMARK_SUB, font=sub_font,
+              fill=(*NAVY, round(255 * SUB_OPACITY)))
+    layer = layer.rotate(math.degrees(math.atan2(height, width)), resample=Image.Resampling.BICUBIC, expand=True)
+    overlay = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    overlay.paste(layer, ((width - layer.width) // 2, (height - layer.height) // 2))
+    return Image.alpha_composite(image.convert("RGBA"), overlay).convert("RGB")
+
+
 def add_credit(image: Image.Image) -> Image.Image:
     out = image.copy()
     draw = ImageDraw.Draw(out, "RGBA")
@@ -185,7 +213,7 @@ def main() -> int:
             hide(image, box)
         if image.width > MAX_WIDTH:
             image = image.resize((MAX_WIDTH, round(image.height * MAX_WIDTH / image.width)), Image.Resampling.LANCZOS)
-        image = add_credit(image)
+        image = add_credit(add_watermark(image))
         image.save(output, "WEBP", quality=82, method=6)
         if draft:
             entry.update(width=image.width, height=image.height)
