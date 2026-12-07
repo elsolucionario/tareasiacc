@@ -564,7 +564,10 @@ if (references.length) {
     active: 'refs',
     ld: [crumbs.ld],
     body: `${pageHero(crumbs, 'Referencias', 'Alumnos satisfechos, <em>capturas reales.</em>', `Conversaciones reales de WhatsApp${references.some(isWork) ? ' y trabajos realizados, personalizados y 100% únicos,' : ''} con estudiantes que confiaron en nosotros. Ocultamos sus nombres y números para cuidar su privacidad.`, `<div class="btn-row">${button('Pedir mi solucionario', wa(reserveMsg))}</div>${guaranteeRow(' is-pills is-dark')}`)}
-<section class="section"><div class="container"><div class="ref-grid">${references.map(refCard).join('')}</div></div></section>
+<section class="section"><div class="container rails">${[
+  ['Trabajos realizados', 'Personalizados y 100% únicos', references.filter(isWork)],
+  ['Conversaciones de WhatsApp', 'Alumnos satisfechos', references.filter(r => !isWork(r))],
+].filter(([, , list]) => list.length).map(([title, eyebrow, list]) => `<section class="rail-block" aria-label="${esc(title)}"><div class="rail-head"><div><p class="eyebrow">${esc(eyebrow)}</p><h2>${esc(title)} <span class="count">${list.length}</span></h2></div><div class="rail-actions"><button class="round-btn" data-rail-prev aria-label="Desplazar a la izquierda">${icon('left', 18)}</button><button class="round-btn" data-rail-next aria-label="Desplazar a la derecha">${icon('right', 18)}</button></div></div><div class="rail ref-rail" data-rail${list.length >= 3 ? ' data-autoplay' : ''} tabindex="0">${list.map(refCard).join('')}</div></section>`).join('')}</div></section>
 <div class="container">${cta()}</div>`,
   });
 }
