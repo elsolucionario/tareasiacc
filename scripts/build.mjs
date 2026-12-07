@@ -440,7 +440,7 @@ for (const d of docs) {
     ? `<a class="btn btn-navy" href="${d.pdfUrl}" download="${d.slug}.pdf">${icon('download', 18)}<span>Descargar PDF (${fmtSize(d.pdfSize)})</span></a><a class="btn btn-light" href="${d.pdfUrl}" ${ext}>${icon('external', 18)}<span>Abrir en otra pestaña</span></a>`
     : `<button class="btn btn-light" type="button" data-lightbox="${d.image}" data-alt="${esc(d.title)}">${icon('expand', 18)}<span>Ver imagen completa</span></button><a class="btn btn-navy" href="${d.image}" download="${d.slug}.webp">${icon('download', 18)}<span>Descargar imagen</span></a>`;
   await emit(`/biblioteca/${d.slug}/`, {
-    title: `${d.title} (${isPdf ? 'PDF' : 'imagen'})`,
+    title: `${d.title}${d.title.toUpperCase().includes(instName(d.institution).toUpperCase()) ? '' : ` – ${instName(d.institution)}`} (${isPdf ? 'PDF' : 'imagen'})`,
     description: d.description,
     active: d.category === 'examen' ? 'exams' : 'tasks',
     image: d.cover,
@@ -641,14 +641,15 @@ for (const i of institutions) {
   const instFaqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: instFaqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   const helpBlock = `<section class="section tinted"><div class="container faq-grid"><div>${heading(`Estudiantes de ${i.name}`, `Qué hacemos <em>por ti.</em>`, `Apoyo académico para ${i.full}, coordinado por WhatsApp.`)}<ul class="check-list inst-offer">${offer.map(x => `<li>${icon('check', 18)} <span>${x}</span></li>`).join('')}</ul></div>
 <div class="faq-list">${instFaqs.map(([q, a], n) => `<details${n === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>`;
+  const kinds = related.some(d => /sumativa/i.test(`${d.type} ${d.title}`)) ? 'Tareas, sumativas y exámenes' : 'Tareas y exámenes';
   await emit(`/instituciones/${i.id}/`, {
-    title: related.length ? `Tareas y exámenes ${i.name} resueltos` : `Tareas y exámenes ${i.name}: solucionarios y asesoría`,
+    title: related.length ? `${kinds} ${i.name} resueltos` : `Tareas y exámenes ${i.name}: solucionarios y asesoría`,
     description: related.length
-      ? `${countLabel(related.length)} de ${i.full}: exámenes y tareas ${formatsText}. Revisa el enunciado, descárgalo y pide tu solucionario por WhatsApp ${s.phone}.`
+      ? `${countLabel(related.length)} de ${i.full}: ${kinds.toLowerCase()} ${formatsText}. Revisa el enunciado, descárgalo y pide tu solucionario por WhatsApp ${s.phone}.`
       : `Tareas semanales, exámenes, clases virtuales y tesis para estudiantes de ${i.full}: 0% IA, 100% original. Reserva por WhatsApp ${s.phone}.`,
     active: 'institutions',
     ld: [crumbs.ld, ...(related.length ? [{ ...itemList(related), name: `Material ${i.name}` }] : []), instFaqLd],
-    body: `${pageHero(crumbs, i.featured ? 'Nuestra especialidad' : 'Estudiantes de Chile', `Tareas y exámenes <em>${i.name}</em>`, `Tareas semanales, controles, exámenes y clases virtuales para estudiantes de ${i.full}. ${related.length ? 'Revisa el material publicado o agenda el apoyo para tu próxima entrega.' : 'Agenda el apoyo para tus ramos y entregas semanales.'}`, `<div class="btn-row">${button(`Pedir apoyo ${i.name}`, wa(`Hola, estudio en ${i.name} y quiero pedir mi solucionario. Mi ramo es: `))}</div>`)}
+    body: `${pageHero(crumbs, i.featured ? 'Nuestra especialidad' : 'Estudiantes de Chile', `${kinds} <em>${i.name}</em>`, `Tareas semanales, controles, exámenes y clases virtuales para estudiantes de ${i.full}. ${related.length ? 'Revisa el material publicado o agenda el apoyo para tu próxima entrega.' : 'Agenda el apoyo para tus ramos y entregas semanales.'}`, `<div class="btn-row">${button(`Pedir apoyo ${i.name}`, wa(`Hola, estudio en ${i.name} y quiero pedir mi solucionario. Mi ramo es: `))}</div>`)}
 <div class="container section compact">${related.length ? `${heading('Material publicado', `${countLabel(related.length)} de ${i.name}`, 'Ordenados del más reciente al más antiguo.')}<div class="doc-grid">${related.map(card).join('')}</div>` : empty(`Por ahora puedes escribirnos para pedir apoyo en tus ramos de ${i.name}.`)}</div>
 ${weeksBlock}
 ${helpBlock}
