@@ -802,5 +802,182 @@
       "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/pagina-3.jpg",
       "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/pagina-4.jpg"
     ]
+  },
+  {
+    "slug": "s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc",
+    "title": "Tarea S1 de Carguío y Transporte (IACC): aspectos generales y selección de la flota de carguío y transporte – caso Mina Layla",
+    "description": "Tarea S1 de Carguío y Transporte IACC: elegir la flota de la Mina Layla entre pala hidráulica, pala eléctrica, excavadora, camión autónomo, tren y cinta transportadora. PDF de 5 páginas.",
+    "tags": [
+      "Sistemas de carguío",
+      "Sistemas de transporte",
+      "Pala hidráulica",
+      "Camión autónomo",
+      "Cinta transportadora"
+    ],
+    "institution": "iacc",
+    "course": "Carguío y Transporte",
+    "type": "Tarea",
+    "pages": 5,
+    "week": 1,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/documento.pdf",
+    "cover": "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/pagina-1.jpg",
+      "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/pagina-2.jpg",
+      "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/pagina-3.jpg",
+      "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/pagina-4.jpg",
+      "/assets/documents/s1-tarea-seleccion-de-flota-pala-camion-autonomo-carguio-y-transporte-iacc/pagina-5.jpg"
+    ]
+  },
+  {
+    "slug": "s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc",
+    "title": "Tarea S4 de Carguío y Transporte (IACC): criterios de selección de equipos y dimensionamiento de flota – caso mina La Estrella",
+    "description": "Tarea S4 de Carguío y Transporte IACC: criterios de selección de excavadoras y camiones para pasar de 400 000 a 700 000 t/año en la mina de oro La Estrella. PDF de 4 páginas.",
+    "tags": [
+      "Selección de equipos",
+      "Dimensionamiento de flota",
+      "Disponibilidad operativa",
+      "Excavadoras y camiones"
+    ],
+    "institution": "iacc",
+    "course": "Carguío y Transporte",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 4,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc/documento.pdf",
+    "cover": "/assets/documents/s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc/pagina-1.jpg",
+      "/assets/documents/s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc/pagina-2.jpg",
+      "/assets/documents/s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc/pagina-3.jpg",
+      "/assets/documents/s4-tarea-criterios-de-seleccion-equipos-carguio-y-transporte-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc",
+    "title": "Tarea S5 de Carguío y Transporte (IACC): productividad de cargadores LHD y camiones subterráneos – caso mina Cerro Plateado",
+    "description": "Tarea S5 de Carguío y Transporte IACC: productividad y tiempos de ciclo de cargadores de bajo perfil y camiones articulados en la mina subterránea Cerro Plateado. PDF de 4 páginas.",
+    "tags": [
+      "Productividad",
+      "Tiempo de ciclo",
+      "Cargador de bajo perfil",
+      "Camión articulado",
+      "Room and Pillar"
+    ],
+    "institution": "iacc",
+    "course": "Carguío y Transporte",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 5,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc/documento.pdf",
+    "cover": "/assets/documents/s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc/pagina-1.jpg",
+      "/assets/documents/s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc/pagina-2.jpg",
+      "/assets/documents/s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc/pagina-3.jpg",
+      "/assets/documents/s5-tarea-productividad-cargador-frontal-camion-subterraneo-carguio-y-transporte-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc",
+    "title": "Tarea S6 de Carguío y Transporte (IACC): índices operacionales, disponibilidad, utilización y aprovechamiento – caso Oro Brillante S.A.",
+    "description": "Tarea S6 de Carguío y Transporte IACC: índices mecánicos, disponibilidad, utilización, factor operacional y aprovechamiento de la flota de Oro Brillante S.A. PDF de 4 páginas.",
+    "tags": [
+      "Índices operacionales",
+      "Disponibilidad mecánica",
+      "Utilización",
+      "Factor operacional",
+      "Aprovechamiento"
+    ],
+    "institution": "iacc",
+    "course": "Carguío y Transporte",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 6,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-indices-operacionales-disponibilidad-utilizacion-carguio-y-transporte-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc",
+    "title": "Tarea S7 de Carguío y Transporte (IACC): seguridad, riesgos por mantenimiento deficiente y ergonomía – caso mina de cobre en Antofagasta",
+    "description": "Tarea S7 de Carguío y Transporte IACC: riesgos y medidas de control por mantenimiento deficiente del cargador frontal y lesiones por mala ergonomía en una mina de cobre. PDF de 4 páginas.",
+    "tags": [
+      "Seguridad minera",
+      "Identificación de riesgos",
+      "Medidas de control",
+      "Ergonomía"
+    ],
+    "institution": "iacc",
+    "course": "Carguío y Transporte",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 7,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc/documento.pdf",
+    "cover": "/assets/documents/s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc/pagina-1.jpg",
+      "/assets/documents/s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc/pagina-2.jpg",
+      "/assets/documents/s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc/pagina-3.jpg",
+      "/assets/documents/s7-tarea-seguridad-riesgos-y-ergonomia-carguio-y-transporte-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc",
+    "title": "Tarea S8 de Carguío y Transporte (IACC): impacto ambiental, polvo en suspensión y Ley 19.300 – caso mina Ecomina",
+    "description": "Tarea S8 de Carguío y Transporte IACC: impactos ambientales del carguío y transporte, tipo de contaminación y medidas de mitigación según la Ley 19.300 en la mina Ecomina. PDF de 3 páginas.",
+    "tags": [
+      "Impacto ambiental",
+      "Ley 19.300",
+      "Material particulado",
+      "Mitigación ambiental"
+    ],
+    "institution": "iacc",
+    "course": "Carguío y Transporte",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 8,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/pagina-3.jpg"
+    ]
   }
 ]

@@ -1,0 +1,309 @@
+## Página 1
+
+Carguío y Transporte Semana 1
+
+TAREA
+
+## Página 2
+
+Carguío y Transporte
+
+Nombre: Aspectos generales de los sistemas de carguío y transporte
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1).
+
+## Página 3
+
+Carguío y Transporte
+
+2. Desarrollo de la actividad
+
+Situación
+
+La empresa minera Inter Mining dará inicio a sus operaciones en Chile en su proyecto Mina Layla. Se te contacta para asumir el cargo de jefe de carguío y transporte en la mina, y tu primera tarea será la de elaborar un informe sobre la evaluación de implementación del sistema de carguío y transporte, para lo cual se te entregan tres opciones de equipos para que selecciones los que serán parte de la flota de la mina:
+
+Equipos 1 2 3
+
+Carguío Pala hidráulica
+
+• Capacidad de carga:
+
+130 toneladas
+
+• Alcance máximo: 18
+
+metros
+
+• Sistema de control
+
+avanzado para
+
+precisión en el
+
+carguío
+
+• Tecnología anti-
+
+desgaste para mayor
+
+durabilidad
+
+• Sistema de
+
+monitoreo en tiempo
+
+real
+
+Pala eléctrica
+
+• Capacidad de carga:
+
+120 toneladas
+
+• Tecnología OptiShift
+
+para mayor eficiencia
+
+de combustible
+
+• Sistema de pesaje
+
+integrado para carguío
+
+preciso
+
+• Cabina ergonómica y
+
+con alta visibilidad
+
+• Mantenimiento
+
+simplificado
+
+Excavadora de cadena
+
+• Capacidad de carga: 110
+
+toneladas
+
+• Brazo de longitud ajustable
+
+para flexibilidad operativa
+
+• Tecnología de control
+
+inteligente para
+
+movimientos precisos
+
+• Sistema de seguridad
+
+avanzado para protección
+
+del operador
+
+• Sistema de gestión de
+
+energía para eficiencia en
+
+consumo
+
+Transporte Camión de minería autónomo
+
+• Capacidad de carga:
+
+320 toneladas
+
+• Sistema autónomo
+
+para operación sin
+
+operador a bordo
+
+• Tecnología de
+
+navegación avanzada
+
+para rutas eficientes
+
+• Monitoreo en tiempo
+
+real y mantenimiento
+
+predictivo
+
+Tren con locomotoras eléctricas
+
+• Capacidad de carga:
+
+680 toneladas
+
+• Propulsión eléctrica
+
+para bajas emisiones y
+
+menor consumo
+
+• Sistema de frenado
+
+regenerativo para
+
+eficiencia energética
+
+• Operación en rieles
+
+especializados para
+
+distancias largas
+
+Cinta transportadora móvil
+
+automatizada
+
+• Capacidad de transporte: 3
+
+500 toneladas por hora
+
+• Movilidad para adaptarse
+
+a diferentes puntos de
+
+carga
+
+• Sistema de control
+
+automático para ajuste de
+
+velocidad
+
+## Página 4
+
+Carguío y Transporte
+
+• Eficiencia energética
+
+con modo de
+
+recuperación de
+
+energía
+
+• Tiempo de ciclo de
+
+transporte (TCt): 18
+
+minutos
+
+• Tiempo de giro y
+
+posicionamiento de
+
+los equipos de
+
+transporte y descarga
+
+(TMt): 4 minutos
+
+• Tiempo de
+
+posicionamiento en
+
+el punto de carguío
+
+(TPc): 2.5 minutos
+
+• Tiempo de transporte
+
+(TVt): 11 minutos
+
+• Flexibilidad en
+
+configuración de
+
+vagones
+
+• Tiempo de ciclo de
+
+transporte (TCt): 24
+
+minutos
+
+• Tiempo de
+
+posicionamiento en el
+
+punto de carguío (TPc):
+
+3.5 minutos
+
+• Tiempo de transporte
+
+(TVt): 13 minutos
+
+• Diseño robusto para
+
+manejar diferentes
+
+condiciones ambientales
+
+• Bajo costo de
+
+mantenimiento y
+
+operación
+
+Ten en cuenta que la mina requiere una producción de 120.000 ton/mes.
+
+A continuación, realiza las siguientes instrucciones para el desarrollo de tu proyecto:
+
+1. Explica cuál de los equipos de carguío presentados consideras más adecuado para la
+
+operación minera y por qué. Fundamenta a partir de sus características y los criterios que utilizaste para su elección.
+
+2. Argumenta la elección del equipo de transporte óptimo para el caso, considerando el equipo
+
+de carguío seleccionado y los tiempos de ciclo existentes.
+
+3. Elabora un plan de operación de carguío y transporte para cumplir con los requisitos de la
+
+faena. Justifica indicando los beneficios que este traerá a la explotación.
+
+## Página 5
+
+Carguío y Transporte
+
+Indicadores de Evaluación
+
+Distingue los aspectos generales de carguío, considerando las características, tipos y criterios de requerimientos de equipos, con la finalidad de reconocer su aplicación en las operaciones mineras.
+
+Diferencia los aspectos generales de transporte, considerando las características, tipos, ciclos y criterios de determinación de equipos, con el propósito de identificar su utilidad en los procesos mineros.
+
+Asocia los sistemas de carguío y transporte en la actualidad con la automatización en los equipos, con la finalidad de determinar sus funciones en el proceso productivo de la minería.

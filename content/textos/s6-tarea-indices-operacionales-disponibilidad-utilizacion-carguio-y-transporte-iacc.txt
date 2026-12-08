@@ -1,0 +1,93 @@
+## Página 1
+
+Carguío y Transporte Semana 6
+
+TAREA
+
+## Página 2
+
+Carguío y Transporte
+
+Nombre: Índices operacionales en carguío y transporte
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea6).
+
+## Página 3
+
+Carguío y Transporte
+
+2. Desarrollo de la actividad
+
+Situación
+
+En una mina de oro situada en las montañas de los Andes, la empresa Oro Brillante S.A. se enfrenta a una serie de desafíos operativos y financieros. La mina, que opera las 24 horas del día, los 7 días de la semana, utiliza una flota de equipos de carguío y transporte para extraer y transportar el mineral de oro desde la mina hasta la planta de procesamiento, ubicada a 30 kilómetros de distancia.
+
+Los índices mecánicos son motivo de preocupación para la gerencia de la mina. Durante el último mes, la flota de equipos experimentó un total de 250 horas de inactividad debido a problemas mecánicos y mantenimiento no programado. Durante este mismo período, se completaron 2 800 horas de operación efectiva. Además, el costo promedio de mantenimiento por hora de inactividad es de US$600.
+
+En cuanto a los índices de insumos, se estima que la mina consume un promedio de 40 000 litros de combustible al mes para operar los equipos de carguío y transporte. El rendimiento de los lubricantes utilizados en los equipos es de 350 horas de operación por cada cambio de lubricante. Sin embargo, se observa un desgaste prematuro de los componentes mecánicos debido a la falta de lubricación adecuada, lo que aumenta los costos de mantenimiento y reduce la vida útil de los equipos.
+
+Para los índices de disponibilidad se registra que la flota de equipos estuvo disponible para operar durante un total de 3 200 horas el mes pasado. En cuanto a los índices de utilización, se observa que los equipos estuvieron operativos durante 2 900 horas el mes pasado. En relación con el factor operacional, se calcula que los equipos lograron un factor operacional del 80% durante el mes pasado. Finalmente, en cuanto al aprovechamiento, se estima que los equipos tuvieron un aprovechamiento del 65% durante el mes pasado.
+
+Por otro lado, los índices de resultados indican que la producción mensual de la mina fue de 80 000 onzas de oro. Sin embargo, este valor está por debajo del objetivo mensual de producción de 100 000 onzas. La gerencia sospecha que la baja producción podría estar relacionada con problemas en el proceso de extracción, pero aún no se han identificado las causas exactas.
+
+Dada la gravedad de la situación, la gerencia decide tomar medidas proactivas para abordar los desafíos identificados. Es entonces cuando contactan a un especialista en gestión de operaciones mineras para ocupar un nuevo cargo recién creado: el Director de Eficiencia Operativa y Rentabilidad Minera.
+
+La falta de información precisa sobre el rendimiento de los equipos y los procesos de producción, dificulta la toma de decisiones estratégicas. La gerencia reconoce la urgencia de abordar estos desafíos y confía en que el nuevo Director de Eficiencia Operativa y Rentabilidad Minera podrá liderar los esfuerzos para mejorar la eficiencia operativa y la rentabilidad de la operación minera en el largo plazo.
+
+## Página 4
+
+Carguío y Transporte
+
+A continuación, responde las siguientes preguntas:
+
+1. ¿Cuál debería ser la disponibilidad física de los equipos de carguío y transporte para alcanzar
+
+una producción mensual de 100 000 onzas de oro? Justifica tu respuesta y demuestra cómo esta disponibilidad física puede contribuir al logro del objetivo productivo establecido por la empresa.
+
+2. Mediante los índices de utilización, aprovechamiento, factor operacional y rendimiento,
+
+determina el tiempo efectivo de trabajo de los equipos de carguío y transporte en la mina Oro Brillante S.A. Fundamenta demostrando cómo estos resultados influirán en la productividad de la empresa.
+
+3. Calcula la productividad actual de la mina Oro Brillante S.A. utilizando los índices de insumos
+
+y mineros, así como los índices de resultados presentados en el caso.
+
+4. Propón una estrategia para mejorar la productividad en un 15% en un horizonte de 2 años,
+
+mediante un análisis detallado de los indicadores. Explica cómo estas estrategias serán implementadas y cómo contribuirían al aumento de la productividad en las operaciones mineras de la empresa.
+
+Indicadores de Evaluación
+
+Identifica los índices mecánicos y de mantenimiento, a partir de su disponibilidad física para determinar la productividad de los equipos.
+
+Usa los índices de utilización, considerando el aprovechamiento, factor operacional y rendimiento, con el propósito de establecer el tiempo efectivo de trabajo de los equipos.
+
+Emplea los índices de insumos y mineros, considerando los de resultados, para estimar la productividad de las operaciones.

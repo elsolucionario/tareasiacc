@@ -1,0 +1,89 @@
+## Página 1
+
+Carguío y Transporte Semana 5
+
+TAREA
+
+## Página 2
+
+Carguío y Transporte
+
+Nombre: Productividad de los sistemas de carguío y transporte
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea5).
+
+## Página 3
+
+Carguío y Transporte
+
+2. Desarrollo de la actividad
+
+Situación
+
+En la mina Cerro Plateado, ubicada en la región de Antofagasta, a una altitud promedio de 2 000 metros sobre el nivel del mar, se han descubierto prometedores yacimientos de minerales como oro, plata y plomo. La geología de la zona se caracteriza por la presencia de formaciones sedimentarias de origen marino, con estructuras geológicas favorables para la mineralización. Las condiciones climáticas incluyen una temporada de lluvias de diciembre a febrero, seguida de un clima seco durante el resto del año. La mina Cerro Plateado emplea el método subterráneo de Room and Pillar para la extracción de minerales.
+
+La mineralogía de la mina comprende vetas de minerales de sulfuro y cuarzo, con una ley promedio de 3,5 g/t de oro, 250 g/t de plata y 2,0% de plomo. Basado en estudios geológicos y pruebas de exploración, se estima que la producción anual alcance las 300 000 toneladas de mineral extraído, con un promedio diario de 820 toneladas durante los 365 días del año.
+
+Después de un detallado proceso de evaluación y análisis de mercado, se han seleccionado los siguientes equipos para su adquisición:
+
+Se adquirirán cuatro cargadores frontales de bajo perfil, con una capacidad de carga de 25 toneladas cada uno. Estos cargadores están diseñados específicamente para operaciones subterráneas y pueden alcanzar una velocidad máxima de traslado cargado de 15 km/h. El tiempo de carga es de 3 minutos, el tiempo de transporte es de 6 minutos y el tiempo de descarga es de 2 minutos.
+
+Se adquirirán seis camiones articulados subterráneos, con una capacidad de 30 toneladas cada uno.
+
+Estos están diseñados para operaciones en espacios reducidos y cuentan con una velocidad máxima de traslado de 20 km/h. El tiempo de carga es de 4 minutos y el tiempo de descarga es de 2 minutos.
+
+Como ingeniero de planificación, se te encomienda la misión de evaluar técnica y operativamente la implementación de los equipos seleccionados en la mina Cerro Plateado.
+
+A continuación, responde las siguientes preguntas para el desarrollo de tu proyecto:
+
+1. ¿Cuál sería la productividad mensual esperada en la mina Cerro Plateado con la introducción
+
+de los equipos de carguío y transporte seleccionados? Por favor, justifica tu respuesta utilizando datos cuantitativos.
+
+2. ¿Cuáles son los tiempos de ciclo para cada tipo de equipo de transporte en la mina Cerro
+
+Plateado? Calcula la producción diaria posible con la configuración actual de equipos. ¿Es suficiente para alcanzar las metas de 820 toneladas diarias? En caso contrario, sugiere una nueva configuración de equipos y justifica tu elección.
+
+3. Basándote en las características de los sistemas de carguío y transporte actuales en la mina
+
+Cerro Plateado, propón un sistema de carguío completo con la configuración final de equipos seleccionados. Fundamenta tu propuesta utilizando ejemplos reales de casos exitosos y explica cómo esta configuración mejoraría las operaciones en la mina Cerro Plateado.
+
+## Página 4
+
+Carguío y Transporte
+
+Indicadores de Evaluación
+
+Relaciona la productividad del sistema de carguío con el de transporte para establecer metas productivas.
+
+Diferencia el ciclo de equipos de transporte, considerando los factores de carga, transporte, descarga, de espera y maniobras, con la finalidad de calcular tiempos de operación.
+
+Examina las características de los sistemas de carguío y transporte actuales con los tipos de minas, considerando los despachos y ejemplos reales, con el objetivo de gestionar las operaciones de carguío y transporte.

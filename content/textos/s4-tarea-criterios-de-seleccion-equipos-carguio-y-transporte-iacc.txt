@@ -1,0 +1,87 @@
+## Página 1
+
+Carguío y Transporte Semana 4
+
+TAREA
+
+## Página 2
+
+Carguío y Transporte
+
+Nombre: Criterios de selección de carguío y transporte
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea4).
+
+## Página 3
+
+Carguío y Transporte
+
+2. Desarrollo de la actividad
+
+Situación
+
+En la mina de oro a cielo abierto La Estrella, situada en la Región de Antofagasta, Chile, la producción anual de mineral alcanza las 700 000 toneladas métricas. Sin embargo, debido a la obsolescencia de los equipos de carguío y transporte, la empresa solo logra extraer y transportar un promedio de 400 000 toneladas métricas por año. Esto resulta en una pérdida potencial de ingresos de aproximadamente $70 millones de dólares anuales, considerando el precio actual del oro en el mercado internacional.
+
+Los equipos de carguío, principalmente excavadoras de balde, tienen una antigüedad promedio de 15 años y muestran un alto índice de fallas mecánicas. La tasa de disponibilidad operativa de estos equipos es del 65%, lo que significa que están fuera de servicio el 35% del tiempo programado para la extracción de mineral. Esto afecta negativamente la productividad de la mina y su capacidad para cumplir con los objetivos de producción.
+
+Además, los camiones de transporte utilizados tienen una capacidad de carga limitada y una velocidad máxima reducida debido a su antigüedad. Esto resulta en tiempos de ciclo más largos y una menor eficiencia en la entrega del material a la planta de procesamiento. La eficiencia de carga de estos camiones es del 75%, lo que significa que el 25% del material extraído se queda en la mina debido a la falta de capacidad de los equipos de carguío.
+
+En la actualidad, la mina cuenta con cuatro excavadoras de balde en operación, cada una con una capacidad de carga de 30 000 toneladas métricas por día, y 12 camiones de transporte, cada uno con una capacidad de carga de 250 toneladas métricas por viaje. Sin embargo, se estima que, para alcanzar la producción anual objetivo de 700 000 toneladas métricas, se necesitaría aumentar la flota a al menos seis excavadoras de balde y 20 camiones de transporte, considerando una eficiencia operativa del 80% para los nuevos equipos.
+
+La mina opera con un sistema de tres turnos de ocho horas al día, lo que significa que los equipos de carguío y transporte deben estar disponibles y en funcionamiento durante un total de 24 horas al día para maximizar la producción y cumplir con los objetivos establecidos. Sin embargo, debido a las limitaciones en la disponibilidad de los equipos actuales, se está operando por debajo de su capacidad óptima, lo que afecta directamente la rentabilidad y la competitividad de la mina en el mercado.
+
+A continuación, responde las siguientes preguntas:
+
+1. ¿Qué criterios utilizarías para determinar la cantidad y tipo de equipos de carguío y
+
+transporte necesarios para cumplir con los requerimientos de producción de la mina, considerando el rendimiento y el ritmo de producción requeridos? Fundamenta tu respuesta.
+
+2. ¿Cuántos equipos de carguío y transporte propondrías para satisfacer las metas productivas
+
+de la mina, tomando en cuenta los datos operativos proporcionados y la necesidad de cumplir con los objetivos de producción? Fundamenta tu respuesta según tus cálculos.
+
+3. Considerando los datos específicos de la operación minera y los criterios de diseño
+
+mencionados, ¿qué características de diseño deben tener los equipos de carguío y transporte
+
+## Página 4
+
+Carguío y Transporte
+
+para optimizar su desempeño y eficiencia en términos de tamaño, criterios de servicio y económicos? Fundamenta tu respuesta.
+
+Indicadores de Evaluación
+
+Usa los criterios de selección de equipos de carguío y transporte, a partir del rendimiento y el ritmo de producción, con el objetivo de cumplir con los requerimientos productivos.
+
+Determina el número de utilidades para alcanzar el objetivo, con el propósito de dar cumplimiento a las metas productivas.
+
+Establece el diseño de los equipos de carguío y transporte, considerando el tamaño, criterios de servicio y económicos, con el propósito de seleccionar equipos óptimos para la operación minera.
