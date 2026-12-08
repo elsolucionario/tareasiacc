@@ -301,10 +301,15 @@ const courseTabs = () => {
   if (!iaccByCourse.length) return '';
   const total = iaccByCourse.reduce((n, c) => n + c.list.length, 0);
   const id = c => c.course?.id || slugify(c.name);
-  return `<section class="course-tabs-block" data-course-tabs aria-label="Tareas IACC por ramo">
+  const main = iaccByCourse.filter(c => c.list.length > 1);
+  const few = iaccByCourse.filter(c => c.list.length === 1);
+  const fewList = few.flatMap(c => c.list);
+  const anchor = c => (c.list.length > 1 ? `ramo-${id(c)}` : 'ramo-mas-ramos-iacc');
+  return `<section class="course-tabs-block" aria-label="Tareas IACC por ramo">
 <div class="rail-head"><div><p class="eyebrow">IACC · ordenadas por ramo y semana</p><h2>Tareas IACC por ramo <span class="count">${total}</span></h2></div><div class="rail-actions"><a class="link-arrow" href="/instituciones/iacc/">Ver todo IACC ${icon('right', 16)}</a></div></div>
-<div class="course-tabs" role="tablist" aria-label="Elige tu ramo">${iaccByCourse.map((c, i) => `<button type="button" role="tab" id="tab-${id(c)}" aria-controls="ramo-${id(c)}" aria-selected="${i === 0}" data-course-tab${i ? ' tabindex="-1"' : ''}>${esc(c.name)} <span>${c.list.length}</span></button>`).join('')}</div>
-${iaccByCourse.map((c, i) => `<div class="course-panel" role="tabpanel" id="ramo-${id(c)}" aria-labelledby="tab-${id(c)}" data-course-panel${i ? ' hidden' : ''}>${rail(c.name, c.list, c.course ? `/ramos/${c.course.id}/` : '', c.list.length, [weekRange(c.list), c.list.length === 1 ? '1 documento' : `${c.list.length} documentos`].filter(Boolean).join(' · '))}</div>`).join('')}
+<nav class="course-tabs" aria-label="Ir al ramo">${iaccByCourse.map(c => `<a href="#${anchor(c)}">${esc(c.name)} <span>${c.list.length}</span></a>`).join('')}</nav>
+${main.map(c => `<div class="course-panel" id="ramo-${id(c)}">${rail(c.name, c.list, c.course ? `/ramos/${c.course.id}/` : '', c.list.length, [weekRange(c.list), `${c.list.length} documentos`].filter(Boolean).join(' · '))}</div>`).join('')}
+${fewList.length ? `<div class="course-panel" id="ramo-mas-ramos-iacc">${rail('Más ramos IACC', fewList, '/instituciones/iacc/', fewList.length, few.map(c => c.name).join(' · '))}</div>` : ''}
 </section>`;
 };
 const otherTasks = tasks.filter(d => d.institution !== 'iacc');
