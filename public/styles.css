@@ -794,7 +794,9 @@ a.chip-strong:hover { background: var(--navy-700); }
 }
 
 /* Portada: tareas IACC por ramo (pestañas) */
-.course-tabs-block { margin-bottom: 56px; }
+.inst-block { margin-bottom: 64px; scroll-margin-top: 90px; }
+.inst-head { padding-bottom: 14px; border-bottom: 2px solid var(--line-cool); margin-bottom: 26px; }
+.inst-head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
 .course-panel { scroll-margin-top: 90px; }
 .course-panel + .course-panel { margin-top: 44px; }
 .course-panel .rail-block { margin-bottom: 0; }

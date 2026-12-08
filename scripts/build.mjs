@@ -291,31 +291,31 @@ ${guaranteeRow(' is-pills is-dark hero-guarantees')}
 <div class="hero-visual">${coverflow(docs)}</div>
 </div></section>`;
 
-// Material IACC ordenado por ramo (pestañas) y, dentro de cada ramo, por semana.
+// Portada: un bloque por institución (IACC, UDLA, UNAB y las demás) y, dentro, un carrusel por ramo ordenado por semana.
 const byWeek = (a, b) => (a.week || 99) - (b.week || 99) || a.title.localeCompare(b.title, 'es');
-const iaccByCourse = [...new Set(docs.filter(d => d.institution === 'iacc').map(d => d.course))]
-  .map(name => ({ name, course: courses.find(c => c.id === slugify(name)), list: docs.filter(d => d.institution === 'iacc' && d.course === name).sort(byWeek) }))
-  .sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name, 'es'));
 const weekRange = list => { const w = list.map(d => d.week).filter(Boolean); return w.length ? (Math.min(...w) === Math.max(...w) ? `Semana ${w[0]}` : `Semanas ${Math.min(...w)} a ${Math.max(...w)}`) : ''; };
-const courseTabs = () => {
-  if (!iaccByCourse.length) return '';
-  const total = iaccByCourse.reduce((n, c) => n + c.list.length, 0);
-  const id = c => c.course?.id || slugify(c.name);
-  const main = iaccByCourse.filter(c => c.list.length > 1);
-  const few = iaccByCourse.filter(c => c.list.length === 1);
-  const fewList = few.flatMap(c => c.list);
-  return `<section class="course-tabs-block" aria-label="Tareas IACC por ramo">
-<div class="rail-head"><div><p class="eyebrow">IACC · ordenadas por ramo y semana</p><h2>Tareas IACC por ramo <span class="count">${total}</span></h2></div><div class="rail-actions"><a class="link-arrow" href="/instituciones/iacc/">Ver todo IACC ${icon('right', 16)}</a></div></div>
-${main.map(c => `<div class="course-panel" id="ramo-${id(c)}">${rail(c.name, c.list, c.course ? `/ramos/${c.course.id}/` : '', c.list.length, [weekRange(c.list), `${c.list.length} documentos`].filter(Boolean).join(' · '), true)}</div>`).join('')}
-${fewList.length ? `<div class="course-panel" id="ramo-mas-ramos-iacc">${rail('Más ramos IACC', fewList, '/instituciones/iacc/', fewList.length, few.map(c => c.name).join(' · '), true)}</div>` : ''}
+const docCount = n => (n === 1 ? '1 documento' : `${n} documentos`);
+const homeInstOrder = ['iacc', 'udla', 'unab'];
+const homeInsts = instWithDocs
+  .map(i => ({ inst: i, list: docs.filter(d => d.institution === i.id) }))
+  .sort((a, b) => ((homeInstOrder.indexOf(a.inst.id) + 1) || 99) - ((homeInstOrder.indexOf(b.inst.id) + 1) || 99) || b.list.length - a.list.length);
+const instSection = ({ inst, list }) => {
+  const groups = [...new Set(list.map(d => d.course))]
+    .map(name => ({ name, course: courses.find(c => c.id === slugify(name)), list: list.filter(d => d.course === name).sort(byWeek) }))
+    .sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name, 'es'));
+  const main = groups.filter(g => g.list.length > 1);
+  const few = groups.filter(g => g.list.length === 1);
+  const fewList = few.flatMap(g => g.list);
+  const fewTitle = main.length ? `Más ramos ${inst.name}` : (few.length === 1 ? few[0].name : 'Ramos');
+  return `<section class="inst-block" id="${inst.id}" aria-label="${esc(inst.name)}">
+<div class="rail-head inst-head"><h2>${esc(inst.name)} <span class="count">${list.length}</span></h2><div class="rail-actions"><a class="link-arrow" href="/instituciones/${inst.id}/">Ver todo ${esc(inst.name)} ${icon('right', 16)}</a></div></div>
+${main.map(g => `<div class="course-panel">${rail(g.name, g.list, g.course ? `/ramos/${g.course.id}/` : '', g.list.length, [weekRange(g.list), docCount(g.list.length)].filter(Boolean).join(' · '), true)}</div>`).join('')}
+${fewList.length ? `<div class="course-panel">${rail(fewTitle, fewList, few.length === 1 && few[0].course ? `/ramos/${few[0].course.id}/` : `/instituciones/${inst.id}/`, fewList.length, main.length || few.length > 1 ? few.map(g => g.name).join(' · ') : docCount(1), true)}</div>` : ''}
 </section>`;
 };
-const otherTasks = tasks.filter(d => d.institution !== 'iacc');
 
 const homeRails = [
-  courseTabs(),
-  rail('Exámenes', exams, '/examenes/', exams.length, `Evaluaciones y pruebas · ${hasImages ? 'PDF e imágenes' : 'PDF'}`, true),
-  otherTasks.length ? rail('Trabajos de otras instituciones', otherTasks, '/tareas/', otherTasks.length, 'UNAB, UDLA, UCSC y más') : '',
+  ...homeInsts.map(instSection),
   tasks.some(d => d.format === 'imagen') && rail('Tareas en imágenes', tasks.filter(d => d.format === 'imagen'), '/tareas/?formato=imagen', tasks.filter(d => d.format === 'imagen').length, 'Ejercicios resueltos', true),
 ].filter(Boolean);
 
