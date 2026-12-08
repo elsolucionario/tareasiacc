@@ -979,5 +979,117 @@
       "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/pagina-2.jpg",
       "/assets/documents/s8-tarea-impacto-ambiental-polvo-ley-19300-carguio-y-transporte-iacc/pagina-3.jpg"
     ]
+  },
+  {
+    "slug": "s1-tarea-comportamiento-organizacional-comunicacion-industria-del-sur-iacc",
+    "title": "Tarea S1 de Comportamiento Organizacional y Liderazgo (IACC): comunicación entre producción y gestión – caso Industria del Sur",
+    "description": "Tarea S1 de Comportamiento Organizacional y Liderazgo IACC: mejorar la comunicación entre producción y gestión, la entrega y la calidad en Industria del Sur (Biobío). PDF de 3 páginas.",
+    "tags": [
+      "Comportamiento organizacional",
+      "Comunicación interna",
+      "Liderazgo",
+      "Procesos industriales"
+    ],
+    "institution": "iacc",
+    "course": "Comportamiento Organizacional y Liderazgo",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 1,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s1-tarea-comportamiento-organizacional-comunicacion-industria-del-sur-iacc/documento.pdf",
+    "cover": "/assets/documents/s1-tarea-comportamiento-organizacional-comunicacion-industria-del-sur-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s1-tarea-comportamiento-organizacional-comunicacion-industria-del-sur-iacc/pagina-1.jpg",
+      "/assets/documents/s1-tarea-comportamiento-organizacional-comunicacion-industria-del-sur-iacc/pagina-2.jpg",
+      "/assets/documents/s1-tarea-comportamiento-organizacional-comunicacion-industria-del-sur-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s2-tarea-cultura-organizacional-motivacion-laboral-innovatech-iacc",
+    "title": "Tarea S2 de Comportamiento Organizacional y Liderazgo (IACC): cultura organizacional, motivación y satisfacción laboral – caso Innovatech Solutions",
+    "description": "Tarea S2 de Comportamiento Organizacional y Liderazgo IACC: teorías de la motivación, satisfacción laboral, ausentismo y retención de talento en Innovatech Solutions. PDF de 3 páginas.",
+    "tags": [
+      "Cultura organizacional",
+      "Teorías de la motivación",
+      "Satisfacción laboral",
+      "Ausentismo"
+    ],
+    "institution": "iacc",
+    "course": "Comportamiento Organizacional y Liderazgo",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 2,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s2-tarea-cultura-organizacional-motivacion-laboral-innovatech-iacc/documento.pdf",
+    "cover": "/assets/documents/s2-tarea-cultura-organizacional-motivacion-laboral-innovatech-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s2-tarea-cultura-organizacional-motivacion-laboral-innovatech-iacc/pagina-1.jpg",
+      "/assets/documents/s2-tarea-cultura-organizacional-motivacion-laboral-innovatech-iacc/pagina-2.jpg",
+      "/assets/documents/s2-tarea-cultura-organizacional-motivacion-laboral-innovatech-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc",
+    "title": "Tarea S7 de Comportamiento Organizacional y Liderazgo (IACC): toma de decisiones y mejora continua ante accidentes laborales – caso Minera del Sol",
+    "description": "Tarea S7 de Comportamiento Organizacional y Liderazgo IACC: pasos para identificar el problema y herramientas de mejora continua para bajar los accidentes en Minera del Sol. PDF de 3 páginas.",
+    "tags": [
+      "Toma de decisiones",
+      "Mejora continua",
+      "Herramientas de calidad",
+      "Accidentes laborales"
+    ],
+    "institution": "iacc",
+    "course": "Comportamiento Organizacional y Liderazgo",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 7,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc/documento.pdf",
+    "cover": "/assets/documents/s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc/pagina-1.jpg",
+      "/assets/documents/s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc/pagina-2.jpg",
+      "/assets/documents/s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc",
+    "title": "Tarea S8 de Comportamiento Organizacional y Liderazgo (IACC): desarrollo del liderazgo y estrategias de optimización – caso Andes Minerales",
+    "description": "Tarea S8 de Comportamiento Organizacional y Liderazgo IACC: evaluar el liderazgo, reducir desperdicios, optimizar recursos y mejorar la comunicación en Andes Minerales. PDF de 3 páginas.",
+    "tags": [
+      "Desarrollo del liderazgo",
+      "Estrategias de optimización",
+      "Lean",
+      "Comunicación interna"
+    ],
+    "institution": "iacc",
+    "course": "Comportamiento Organizacional y Liderazgo",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 8,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/pagina-3.jpg"
+    ]
   }
 ]
