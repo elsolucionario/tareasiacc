@@ -291,11 +291,30 @@ ${guaranteeRow(' is-pills is-dark hero-guarantees')}
 <div class="hero-visual">${coverflow(docs)}</div>
 </div></section>`;
 
+// Material IACC ordenado por ramo (pestañas) y, dentro de cada ramo, por semana.
+const byWeek = (a, b) => (a.week || 99) - (b.week || 99) || a.title.localeCompare(b.title, 'es');
+const iaccByCourse = [...new Set(docs.filter(d => d.institution === 'iacc').map(d => d.course))]
+  .map(name => ({ name, course: courses.find(c => c.id === slugify(name)), list: docs.filter(d => d.institution === 'iacc' && d.course === name).sort(byWeek) }))
+  .sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name, 'es'));
+const weekRange = list => { const w = list.map(d => d.week).filter(Boolean); return w.length ? (Math.min(...w) === Math.max(...w) ? `Semana ${w[0]}` : `Semanas ${Math.min(...w)} a ${Math.max(...w)}`) : ''; };
+const courseTabs = () => {
+  if (!iaccByCourse.length) return '';
+  const total = iaccByCourse.reduce((n, c) => n + c.list.length, 0);
+  const id = c => c.course?.id || slugify(c.name);
+  return `<section class="course-tabs-block" data-course-tabs aria-label="Tareas IACC por ramo">
+<div class="rail-head"><div><p class="eyebrow">IACC · ordenadas por ramo y semana</p><h2>Tareas IACC por ramo <span class="count">${total}</span></h2></div><div class="rail-actions"><a class="link-arrow" href="/instituciones/iacc/">Ver todo IACC ${icon('right', 16)}</a></div></div>
+<div class="course-tabs" role="tablist" aria-label="Elige tu ramo">${iaccByCourse.map((c, i) => `<button type="button" role="tab" id="tab-${id(c)}" aria-controls="ramo-${id(c)}" aria-selected="${i === 0}" data-course-tab${i ? ' tabindex="-1"' : ''}>${esc(c.name)} <span>${c.list.length}</span></button>`).join('')}</div>
+${iaccByCourse.map((c, i) => `<div class="course-panel" role="tabpanel" id="ramo-${id(c)}" aria-labelledby="tab-${id(c)}" data-course-panel${i ? ' hidden' : ''}>${rail(c.name, c.list, c.course ? `/ramos/${c.course.id}/` : '', c.list.length, [weekRange(c.list), c.list.length === 1 ? '1 documento' : `${c.list.length} documentos`].filter(Boolean).join(' · '))}</div>`).join('')}
+</section>`;
+};
+const otherTasks = tasks.filter(d => d.institution !== 'iacc');
+
 const homeRails = [
+  courseTabs(),
   rail('Exámenes', exams, '/examenes/', exams.length, `Evaluaciones y pruebas · ${hasImages ? 'PDF e imágenes' : 'PDF'}`, true),
-  rail('Tareas en PDF', tasks.filter(d => d.format === 'pdf'), '/tareas/?formato=pdf', tasks.filter(d => d.format === 'pdf').length, 'Tareas semanales', true),
-  rail('Tareas en imágenes', tasks.filter(d => d.format === 'imagen'), '/tareas/?formato=imagen', tasks.filter(d => d.format === 'imagen').length, 'Ejercicios resueltos', true),
-].filter((html, i) => [exams, tasks.filter(d => d.format === 'pdf'), tasks.filter(d => d.format === 'imagen')][i].length);
+  otherTasks.length ? rail('Trabajos de otras instituciones', otherTasks, '/tareas/', otherTasks.length, 'UNAB, UDLA, UCSC y más') : '',
+  tasks.some(d => d.format === 'imagen') && rail('Tareas en imágenes', tasks.filter(d => d.format === 'imagen'), '/tareas/?formato=imagen', tasks.filter(d => d.format === 'imagen').length, 'Ejercicios resueltos', true),
+].filter(Boolean);
 
 await emit('/', {
   title: 'Tareas y exámenes IACC, UNAB, INACAP y UDLA | El Solucionario',

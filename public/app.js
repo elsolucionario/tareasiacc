@@ -119,6 +119,29 @@
     setPlaying(playing);
   });
 
+  // Portada: pestañas de ramos IACC (un carril visible a la vez).
+  document.querySelectorAll('[data-course-tabs]').forEach(block => {
+    const tabs = [...block.querySelectorAll('[data-course-tab]')];
+    const select = (tab, focus = false) => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+      tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      dispatchEvent(new Event('resize')); // recalcula las flechas del carril recién mostrado
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', e => {
+        const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (k) { e.preventDefault(); select(tabs[(i + k + tabs.length) % tabs.length], true); }
+      });
+    });
+  });
+
   // Carriles horizontales (tarjetas y galería). Los de la portada avanzan solos.
   const pauseSvg = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>';
   const playSvg = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="m7 4 13 8-13 8Z"/></svg>';

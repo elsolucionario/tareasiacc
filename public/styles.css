@@ -792,3 +792,14 @@ a.chip-strong:hover { background: var(--navy-700); }
 @media print {
   .navidad .hero::after, .navidad .page-hero::after { display: none; }
 }
+
+/* Portada: tareas IACC por ramo (pestañas) */
+.course-tabs-block { margin-bottom: 56px; }
+.course-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; margin: -4px 0 22px; scrollbar-width: thin; }
+.course-tabs button { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; border: 1.5px solid var(--line-cool); background: var(--paper); color: var(--ink); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; transition: border-color .18s, background .18s, color .18s; }
+.course-tabs button span { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--blue-soft); color: var(--navy-700); font-size: .76rem; font-weight: 700; }
+.course-tabs button:hover { border-color: var(--blue); }
+.course-tabs button[aria-selected="true"] { background: var(--navy-700); border-color: var(--navy-700); color: #fff; }
+.course-tabs button[aria-selected="true"] span { background: #fff; }
+.course-panel .rail-block { margin-bottom: 0; }
+.course-panel .rail-head h2 { font-size: clamp(1.15rem, 1.8vw, 1.45rem); }
