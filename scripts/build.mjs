@@ -509,6 +509,7 @@ ${refsSection()}
 // ---------- tesis, seminario y proyecto de título ----------
 {
   const crumbs = breadcrumbs([['Tesis y titulación']]);
+  const seminarDocs = docs.filter(d => d.course === 'Seminario de Título').sort((a, b) => (a.week || 0) - (b.week || 0));
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: thesis.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   const serviceLd = { '@context': 'https://schema.org', '@type': 'Service', name: 'Asesoría de tesis, seminario y proyecto de título', serviceType: 'Asesoría académica', url: abs('/tesis/'), description: 'Acompañamiento en tesis, seminario y proyecto de título: tema, marco teórico, metodología, análisis de datos, referencias en normas APA y defensa. 0% IA, 100% original y revisado con Turnitin.', provider: { '@id': `${s.domain}/#organizacion` }, areaServed: countries.map(c => c.name), availableChannel: { '@type': 'ServiceChannel', serviceUrl: `https://wa.me/${s.whatsapp}`, servicePhone: s.phone } };
   await emit('/tesis/', {
@@ -518,6 +519,7 @@ ${refsSection()}
     waFloat: { message: thesisMsg, cover: '/assets/brand/logo-buho.webp', kicker: 'Tesis y titulación', label: '¡Cotiza tu tesis!' },
     ld: [crumbs.ld, serviceLd, faqLd],
     body: `${pageHero(crumbs, 'Tesis · Seminario · Proyecto de título', 'Tu titulación, <em>de principio a fin.</em>', 'Te acompañamos en tu tesis, seminario o proyecto de título con un trabajo 0% IA, 100% original y personalizado, revisado con Turnitin.', `<div class="btn-row">${button('Cotizar mi tesis', wa(thesisMsg))}${button('Cómo trabajamos', '#proceso', 'ghost', 'right')}</div>${guaranteeRow(' is-pills is-dark')}`)}
+${seminarDocs.length ? `<section class="section" id="seminario-de-titulo"><div class="container">${heading('Seminario de Título IACC', 'Tareas del Seminario de Título, <em>semana a semana.</em>', 'Enunciados de Ingeniería Industrial: problema, preguntas, objetivos, marco teórico, metodología y recolección de datos. Pide tu informe 100% original.')}${rail('Seminario de Título', seminarDocs, '/ramos/seminario-de-titulo/', seminarDocs.length, 'IACC · Ingeniería Industrial')}</div></section>` : ''}
 <section class="section"><div class="container"><div class="services">${thesis.types.map(t => `<article class="service"><span class="icon-badge">${icon(t.icon, 26)}</span><h2>${esc(t.name)}</h2><p>${esc(t.text)}</p></article>`).join('')}</div></div></section>
 <section class="section tinted"><div class="container thesis-grid"><div>${heading('Qué incluye', 'Todo lo que necesitas <em>para titularte.</em>', 'Pide el trabajo completo o solo la parte que te falta.')}<ul class="check-list check-grid">${thesis.includes.map(x => `<li>${icon('check', 18)} <span>${esc(x)}</span></li>`).join('')}</ul></div>
 <aside class="guarantee-card"><p class="eyebrow">Nuestra garantía</p><h2>Original, personalizado y <em>sin IA.</em></h2>${guaranteeRow(' is-list')}${button('Cotizar por WhatsApp', wa(thesisMsg))}</aside></div></section>

@@ -1091,5 +1091,204 @@
       "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/pagina-2.jpg",
       "/assets/documents/s8-tarea-desarrollo-del-liderazgo-estrategias-de-optimizacion-andes-minerales-iacc/pagina-3.jpg"
     ]
+  },
+  {
+    "slug": "s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc",
+    "title": "Tarea S2 de Seminario de Título (IACC): problema de investigación y contexto empresarial – Ingeniería Industrial",
+    "description": "Tarea S2 de Seminario de Título IACC (Ingeniería Industrial): identificar el problema de investigación, el contexto de la empresa y su justificación. PDF de 4 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Problema de investigación",
+      "Ingeniería Industrial",
+      "Normas APA"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 2,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc/pagina-3.jpg",
+      "/assets/documents/s2-tarea-problema-de-investigacion-seminario-de-titulo-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s3-tarea-preguntas-de-investigacion-seminario-de-titulo-iacc",
+    "title": "Tarea S3 de Seminario de Título (IACC): pregunta general y preguntas específicas de investigación – Ingeniería Industrial",
+    "description": "Tarea S3 de Seminario de Título IACC: pregunta general y tres preguntas específicas de investigación, vinculadas a un ámbito de Ingeniería Industrial. PDF de 3 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Preguntas de investigación",
+      "Ingeniería Industrial",
+      "Normas APA"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 3,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s3-tarea-preguntas-de-investigacion-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s3-tarea-preguntas-de-investigacion-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s3-tarea-preguntas-de-investigacion-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s3-tarea-preguntas-de-investigacion-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s3-tarea-preguntas-de-investigacion-seminario-de-titulo-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc",
+    "title": "Tarea S4 de Seminario de Título (IACC): objetivo general, objetivos específicos y taxonomía de Bloom – Ingeniería Industrial",
+    "description": "Tarea S4 de Seminario de Título IACC: objetivo general y tres objetivos específicos, su factibilidad y clasificación en la taxonomía de Bloom. PDF de 4 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Objetivos de investigación",
+      "Taxonomía de Bloom",
+      "Ingeniería Industrial"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 4,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc/pagina-3.jpg",
+      "/assets/documents/s4-tarea-objetivos-de-investigacion-taxonomia-de-bloom-seminario-de-titulo-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s5-tarea-fundamentacion-teorica-marco-teorico-seminario-de-titulo-iacc",
+    "title": "Tarea S5 de Seminario de Título (IACC): fundamentación teórica y marco teórico – Ingeniería Industrial",
+    "description": "Tarea S5 de Seminario de Título IACC: informe de fundamentación teórica (marco teórico) del proyecto de Ingeniería Industrial, con fuentes en normas APA. PDF de 3 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Marco teórico",
+      "Fundamentación teórica",
+      "Normas APA"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 5,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s5-tarea-fundamentacion-teorica-marco-teorico-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s5-tarea-fundamentacion-teorica-marco-teorico-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s5-tarea-fundamentacion-teorica-marco-teorico-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s5-tarea-fundamentacion-teorica-marco-teorico-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s5-tarea-fundamentacion-teorica-marco-teorico-seminario-de-titulo-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s6-tarea-aspectos-metodologicos-metodologia-de-investigacion-seminario-de-titulo-iacc",
+    "title": "Tarea S6 de Seminario de Título (IACC): aspectos metodológicos, enfoque y diseño de investigación – Ingeniería Industrial",
+    "description": "Tarea S6 de Seminario de Título IACC: aspectos metodológicos, enfoque y diseño de la investigación alineados con el perfil del ingeniero industrial. PDF de 3 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Metodología de investigación",
+      "Diseño de investigación",
+      "Ingeniería Industrial"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 6,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s6-tarea-aspectos-metodologicos-metodologia-de-investigacion-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-aspectos-metodologicos-metodologia-de-investigacion-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-aspectos-metodologicos-metodologia-de-investigacion-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-aspectos-metodologicos-metodologia-de-investigacion-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-aspectos-metodologicos-metodologia-de-investigacion-seminario-de-titulo-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc",
+    "title": "Tarea S7 de Seminario de Título (IACC): estructura disciplinar y aporte de la investigación – Ingeniería Industrial",
+    "description": "Tarea S7 de Seminario de Título IACC: estructura disciplinar del informe y aporte de la investigación a la Ingeniería Industrial y al contexto laboral. PDF de 4 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Estructura disciplinar",
+      "Aporte disciplinar",
+      "Ingeniería Industrial"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 7,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc/pagina-3.jpg",
+      "/assets/documents/s7-tarea-estructura-disciplinar-aporte-ingenieria-industrial-seminario-de-titulo-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc",
+    "title": "Tarea S8 de Seminario de Título (IACC): técnicas e instrumentos de recolección de datos – Ingeniería Industrial",
+    "description": "Tarea S8 de Seminario de Título IACC: seleccionar, diseñar y aplicar técnicas e instrumentos de recolección de datos para el cierre del proyecto. PDF de 3 páginas.",
+    "tags": [
+      "Seminario de título",
+      "Recolección de datos",
+      "Instrumentos de investigación",
+      "Ingeniería Industrial"
+    ],
+    "institution": "iacc",
+    "course": "Seminario de Título",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 8,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/pagina-3.jpg"
+    ]
   }
 ]
