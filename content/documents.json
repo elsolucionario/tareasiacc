@@ -627,5 +627,180 @@
       "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-6.jpg",
       "/assets/documents/s8-tarea-set-a-conteo-probabilidad-binomial-normal-acuasur-estadistica-aplicada-iacc/pagina-7.jpg"
     ]
+  },
+  {
+    "slug": "s1-control-mecanica-de-rocas-densidad-porosidad-sienita-geotecnia-iacc",
+    "title": "Control S1 de Geotecnia (IACC): mecánica de rocas, densidad, porosidad y saturación de la sienita – caso mina Champs Elysees",
+    "description": "Control S1 de Geotecnia IACC: fundamentos de mecánica de rocas, densidad, porosidad, saturación y deformación elástica o plástica de la sienita en la mina Champs Elysees. PDF de 3 páginas.",
+    "tags": [
+      "Mecánica de rocas",
+      "Densidad y porosidad",
+      "Saturación",
+      "Deformación de rocas"
+    ],
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "type": "Control",
+    "pages": 3,
+    "week": 1,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s1-control-mecanica-de-rocas-densidad-porosidad-sienita-geotecnia-iacc/documento.pdf",
+    "cover": "/assets/documents/s1-control-mecanica-de-rocas-densidad-porosidad-sienita-geotecnia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s1-control-mecanica-de-rocas-densidad-porosidad-sienita-geotecnia-iacc/pagina-1.jpg",
+      "/assets/documents/s1-control-mecanica-de-rocas-densidad-porosidad-sienita-geotecnia-iacc/pagina-2.jpg",
+      "/assets/documents/s1-control-mecanica-de-rocas-densidad-porosidad-sienita-geotecnia-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s2-tarea-circulo-de-mohr-esfuerzos-cuarcita-geotecnia-iacc",
+    "title": "Tarea S2 de Geotecnia (IACC): círculo de Mohr, magnitud y orientación de esfuerzos en cuarcita – caso mina Las Gaviotas",
+    "description": "Tarea S2 de Geotecnia IACC: círculo de Mohr para calcular la magnitud y orientación de los esfuerzos y la fractura de una probeta de cuarcita en la mina Las Gaviotas. PDF de 3 páginas.",
+    "tags": [
+      "Círculo de Mohr",
+      "Esfuerzos principales",
+      "Ensayo de compresión",
+      "Mecánica de rocas"
+    ],
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 2,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s2-tarea-circulo-de-mohr-esfuerzos-cuarcita-geotecnia-iacc/documento.pdf",
+    "cover": "/assets/documents/s2-tarea-circulo-de-mohr-esfuerzos-cuarcita-geotecnia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s2-tarea-circulo-de-mohr-esfuerzos-cuarcita-geotecnia-iacc/pagina-1.jpg",
+      "/assets/documents/s2-tarea-circulo-de-mohr-esfuerzos-cuarcita-geotecnia-iacc/pagina-2.jpg",
+      "/assets/documents/s2-tarea-circulo-de-mohr-esfuerzos-cuarcita-geotecnia-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc",
+    "title": "Control S5 de Geotecnia (IACC): RMR, MRMR y GSI para caracterizar el macizo rocoso – caso mina Bartolito",
+    "description": "Control S5 de Geotecnia IACC: competencia de las rocas con RMR, MRMR, GSI y RQD para caracterizar el macizo de arenisca de los túneles de la mina Bartolito. PDF de 4 páginas.",
+    "tags": [
+      "RMR de Bieniawski",
+      "MRMR",
+      "GSI",
+      "RQD",
+      "Clasificación geomecánica"
+    ],
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "type": "Control",
+    "pages": 4,
+    "week": 5,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/documento.pdf",
+    "cover": "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/pagina-1.jpg",
+      "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/pagina-2.jpg",
+      "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/pagina-3.jpg",
+      "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc",
+    "title": "Tarea S6 de Geotecnia (IACC): RQD e índice Q de Barton para la construcción de un pique – caso Proyecto Minero Santa Mónica",
+    "description": "Tarea S6 de Geotecnia IACC: competencia de la roca con el índice RQD y el Q de Barton para la construcción de un pique de 75 m en el Proyecto Minero Santa Mónica. PDF de 4 páginas.",
+    "tags": [
+      "RQD",
+      "Q de Barton",
+      "Diaclasas",
+      "Estabilidad de piques"
+    ],
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 6,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc",
+    "title": "Tarea S7 de Geotecnia (IACC): factor de seguridad y estabilidad de talud con Hoek-Brown – caso rajo El Alquimí",
+    "description": "Tarea S7 de Geotecnia IACC: factor de seguridad, tipos de rotura y criterio de Hoek-Brown para la estabilidad de un talud de 52 m en el rajo El Alquimí. PDF de 5 páginas.",
+    "tags": [
+      "Factor de seguridad",
+      "Estabilidad de taludes",
+      "Hoek-Brown",
+      "Nivel freático"
+    ],
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "type": "Tarea",
+    "pages": 5,
+    "week": 7,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/documento.pdf",
+    "cover": "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/pagina-1.jpg",
+      "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/pagina-2.jpg",
+      "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/pagina-3.jpg",
+      "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/pagina-4.jpg",
+      "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/pagina-5.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc",
+    "title": "Tarea S8 de Geotecnia (IACC): estabilidad de talud en rajo abierto, intersección de estructuras y factor de seguridad – caso minera GBH",
+    "description": "Tarea S8 de Geotecnia IACC: casos de estabilidad en minería, calidad del macizo, intersección de dos estructuras (cuña), factor de seguridad y refuerzo del talud. PDF de 4 páginas.",
+    "tags": [
+      "Estabilidad de taludes",
+      "Falla en cuña",
+      "Proyección estereográfica",
+      "Factor de seguridad",
+      "Refuerzo de taludes"
+    ],
+    "institution": "iacc",
+    "course": "Geotecnia",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 8,
+    "date": "2026-12-07",
+    "pdf": "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/pagina-3.jpg",
+      "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/pagina-4.jpg"
+    ]
   }
 ]

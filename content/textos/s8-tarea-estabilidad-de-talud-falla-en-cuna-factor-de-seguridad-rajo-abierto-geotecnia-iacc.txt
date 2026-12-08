@@ -1,0 +1,91 @@
+## Página 1
+
+Geotecnia Semana 8
+
+TAREA
+
+## Página 2
+
+Geotecnia
+
+Nombre: Casos prácticos de estabilidad en operaciones mineras.
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea8).
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+La empresa minera internacional GBH te contacta para asumir el desafío de evaluar la construcción y explotación de una mina a rajo abierto en un sector montañoso del norte de Chile. La mina se encuentra en un sector muy rico mineralógicamente, pero existen dudas respecto de la estabilidad, ya que los testigos examinados dan a entender la presencia de estructuras al interior del talud principal donde se erigirá la mina. Estos testigos son de buena calidad, con un RQD de 80 a 87%, con una resistencia a la compresión de la roca de 15 a 60 Mpa.
+
+Imagen 1: Talud del sector a evaluar para la explotación del nuevo proyecto minero.
+
+Fuente: Shutterstock: 2085671482 Estas dos estructuras tienen un punto de intersección y presentan los siguientes parámetros:
+
+• L1: Buzamiento = 76°; Dirección de buzamiento = 257°; ángulo de fricción = 15°; cohesión = 5
+
+kPa.
+
+• L2: Buzamiento = 15°; Dirección de buzamiento = 180°; ángulo de fricción = 15°; cohesión = 5
+
+kPa.
+
+## Página 4
+
+Geotecnia
+
+Imagen 2: Representación estereográfica de las estructuras presentes en el talud.
+
+Fuente: Elaboración propia.
+
+A continuación, responde las siguientes preguntas:
+
+1. ¿Qué calidad de macizo rocoso presenta la unidad 1 del talud evaluado? Fundamenta en base
+
+a la caracterización geotécnica del sector.
+
+2. De acuerdo con el resultado del FS ¿Es posible realizar la construcción de la mina en el talud?
+
+Fundamenta de acuerdo al cálculo del FS.
+
+3. A partir del cálculo del FS ¿Qué reforzamiento recomiendas para mejorar la estabilidad?
+
+Fundamenta a partir del nuevo cálculo del FS.
+
+Indicadores de Evaluación
+
+Realiza la evaluación de estabilidad en las operaciones mineras considerando los esfuerzos actuantes y el factor de seguridad, con el objetivo de planificar el diseño de labores mineras.
+
+Efectúa el análisis de evaluación de taludes y bancos en mina a cielo abierto considerando el factor de seguridad, con la finalidad de establecer parámetros de seguridad en el diseño.
+
+Ejecuta el análisis de estabilidad en labores mineras subterráneas a partir del cálculo de factor de seguridad, con el objetivo de establecer parámetros de seguridad en el diseño.

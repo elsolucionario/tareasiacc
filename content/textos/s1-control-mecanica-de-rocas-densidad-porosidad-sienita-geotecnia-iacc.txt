@@ -1,0 +1,77 @@
+## Página 1
+
+Geotecnia Semana 1
+
+CONTROL
+
+## Página 2
+
+Geotecnia
+
+Nombre: Mecánica de Rocas
+
+1. Instrucciones del Control
+
+Estimado(a) estudiante:
+
+A continuación, se presenta una actividad de evaluación en la que, a partir de una situación contextualizada en el ámbito laboral, deberás resolver una problemática respondiendo las preguntas que se presenten, lo que tiene como propósito verificar los aprendizajes desarrollados durante la semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el
+
+docente la revisará usando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación de la semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los contenidos de
+
+la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final del control. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. específicamente en la colección CREDTI, el manual sobre las Normas APA.
+
+• Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• El control debe ser desarrollado en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Control1). En
+
+formato PDF
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+La mina Champs Elysees, se encuentra desarrollando un nuevo nivel de extracción para sus operaciones subterráneas. Como ingeniero de proyectos, eres encargado de evaluar las condiciones de la roca predominante del sector en el cual se construirá la labor de conexión, la cual se caracteriza por tener una alta presencia de sienita feldespatóidica, aparentemente seca.
+
+En el laboratorio de muestras, deberás planificar los ensayos que se llevarán a cabo para determinar los parámetros de resistencia de la roca, para lo cual comenzarás evaluando su comportamiento a partir de los 2,5 [Mpa].
+
+A continuación, responde las siguientes preguntas:
+
+1. A partir de los fundamentos de la mecánica de rocas, ¿qué información se puede interpolar
+
+sobre la densidad, porosidad y grado de saturación presentes en las unidades geológicas de este macizo rocoso específico?
+
+2. Considerando tu respuesta anterior, ¿qué impacto prevés que dichas propiedades tengan
+
+sobre su comportamiento mecánico? Fundamenta a partir de sus características físicas.
+
+3. De acuerdo con los ensayos realizados en las probetas de roca, ¿qué comportamiento
+
+tendrán? Proyecta si sufrirá una deformación elástica, plástica o una rotura diagramando la influencia de las cargas.
+
+Indicadores de Evaluación
+
+Distingue los fundamentos de mecánica de rocas considerando las características físicas, con el objetivo de identificar propiedades del macizo rocoso
+
+Reconoce las características físicas de las rocas considerando densidad, porosidad y saturación, con el propósito de identificar el comportamiento mecánico del macizo rocoso.
+
+Identificar el comportamiento de las rocas considerando ensayos de compresión uniaxial, triaxial y resistencia a la tracción, con la finalidad de proyectar deformación o rotura del macizo rocoso.

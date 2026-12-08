@@ -1,0 +1,85 @@
+## Página 1
+
+Geotecnia Semana 5
+
+CONTROL
+
+## Página 2
+
+Geotecnia
+
+Nombre: Competencia de las rocas I
+
+1. Instrucciones del Control
+
+Estimado(a) estudiante:
+
+A continuación, se presenta una actividad de evaluación en la que, a partir de una situación contextualizada en el ámbito laboral, deberás resolver una problemática respondiendo las preguntas que se presenten, lo que tiene como propósito verificar los aprendizajes desarrollados durante la semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el
+
+docente la revisará usando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación de la semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los contenidos de
+
+la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final del control. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. específicamente en la colección CREDTI, el manual sobre las Normas APA.
+
+• Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• El control debe ser desarrollado en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Control5). En
+
+formato PDF.
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+En el marco del proyecto mina “Bartolito”, se te encomienda la misión de evaluar el sector donde se emplazarán los túneles de acceso a la mina. En este sector se realizaron diferentes sondajes que en promedio tienen una calidad de 45 a 79% de RQD, y de 60% a 84% en los de mejor calidad. Como Ingeniero de Monitoreo Geotécnico, deberás realizar la caracterización del macizo, el cual se compone de una predominancia de roca arenisca, cuya resistencia a la compresión es de 98 a 490 [Mpa].
+
+Imagen 1: Macizo rocoso donde se realizarán los túneles de acceso para la mina "Bartolito".
+
+Fuente: elaboración propia
+
+La empresa revisó los informes previos de caracterizaciones anteriores sobre el sector, los cuales presentan una calidad de 65 a 81 respecto del sistema RMR y de 57 a 79 de acuerdo con el sistema MRMR.
+
+A continuación, responde las siguientes preguntas:
+
+1. ¿Cuáles son los parámetros que sostienen el valor de RMR? Fundamenta matemáticamente
+
+estos valores e incorpora la imagen del macizo indicando explícitamente sobre ella las discontinuidades presentes con ayuda de Paint o Power Point.
+
+2. De acuerdo con el valor de MRMR entregado ¿Cuáles son las condiciones del macizo que
+
+sustentan esta calidad?
+
+## Página 4
+
+Geotecnia
+
+3. ¿Cuál es el valor de GSI estimado en el sector de mina “Bartolito”? Fundamenta tu respuesta
+
+de acuerdo con la tabla de GSI y lo presentado en la imagen.
+
+Indicadores de Evaluación
+
+Ejecuta el cálculo de las competencias considerando RMR, con el objetivo de clasificar la roca a partir de sus características.
+
+Realiza el cálculo de las competencias considerando MRMR, con el propósito de clasificar el macizo rocoso considerando sus características.
+
+Estima el cálculo de la competencia de la roca considerando GSI, con la finalidad de evaluar parámetros geotécnicos que permitan el diseño de labores mineras.

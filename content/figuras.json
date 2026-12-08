@@ -1,4 +1,24 @@
 {
+  "s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc": [
+    {
+      "src": "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/figura-3-1.jpg",
+      "page": 3,
+      "width": 1071,
+      "height": 715,
+      "caption": "Imagen 1: Macizo rocoso donde se realizarán los túneles de acceso para la mina \"Bartolito\".",
+      "ocr": ""
+    }
+  ],
+  "s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc": [
+    {
+      "src": "/assets/documents/s6-tarea-rqd-q-de-barton-pique-minero-geotecnia-iacc/figura-3-1.jpg",
+      "page": 3,
+      "width": 977,
+      "height": 258,
+      "caption": "Imagen 1: Longitud de trozos de testigo entregado por Geología.",
+      "ocr": ""
+    }
+  ],
   "s6-tarea-simbologia-canerias-pid-interpretacion-de-planos": [
     {
       "src": "/assets/documents/s6-tarea-simbologia-canerias-pid-interpretacion-de-planos/figura-4-1.jpg",
@@ -33,6 +53,24 @@
       "ocr": ""
     }
   ],
+  "s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc": [
+    {
+      "src": "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/figura-3-1.jpg",
+      "page": 3,
+      "width": 1200,
+      "height": 801,
+      "caption": "Imagen 1: Rajo \"El Alquimí\", donde se aprecia el talud a explotar.",
+      "ocr": ""
+    },
+    {
+      "src": "/assets/documents/s7-tarea-factor-de-seguridad-estabilidad-de-talud-hoek-brown-geotecnia-iacc/figura-4-1.jpg",
+      "page": 4,
+      "width": 883,
+      "height": 541,
+      "caption": "Imagen 2: Perfil del talud \"El Alquimí\" con sus diferentes unidades.",
+      "ocr": ""
+    }
+  ],
   "s7-tarea-simbologia-electrica-edificacion-motores-interpretacion-de-planos": [
     {
       "src": "/assets/documents/s7-tarea-simbologia-electrica-edificacion-motores-interpretacion-de-planos/figura-5-1.jpg",
@@ -49,6 +87,24 @@
       "height": 399,
       "caption": "Figura 2. Ejemplos para usar la herramienta capa y grosor",
       "ocr": "Ejemplo ‘uente Cebolla Santoro PLANO TRABAJAR SALA"
+    }
+  ],
+  "s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc": [
+    {
+      "src": "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/figura-3-1.jpg",
+      "page": 3,
+      "width": 1200,
+      "height": 799,
+      "caption": "Imagen 1: Talud del sector a evaluar para la explotación del nuevo proyecto minero.",
+      "ocr": ""
+    },
+    {
+      "src": "/assets/documents/s8-tarea-estabilidad-de-talud-falla-en-cuna-factor-de-seguridad-rajo-abierto-geotecnia-iacc/figura-4-1.jpg",
+      "page": 4,
+      "width": 1138,
+      "height": 540,
+      "caption": "Imagen 2: Representación estereográfica de las estructuras presentes en el talud.",
+      "ocr": "Cara roca superior Superficie deslizamiento Ángulo fricción interna Inclinación reducida pendiente rocosa"
     }
   ],
   "s8-tarea-simbologia-arquitectonica-autocad-interpretacion-de-planos": [

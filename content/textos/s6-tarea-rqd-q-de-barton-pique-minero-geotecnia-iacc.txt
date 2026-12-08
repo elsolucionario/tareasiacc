@@ -1,0 +1,89 @@
+## Página 1
+
+Geotecnia Semana 6
+
+TAREA
+
+## Página 2
+
+Geotecnia
+
+Nombre: Competencia de las rocas
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea6).
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+La empresa GeoTex Ltda. te ha contratado como Ingeniero de Diseño para la explotación de la mina subterránea del Proyecto Minero Santa Mónica. El inicio de operaciones involucra la construcción de un pique de 75 metros, el cual conectará los niveles de extracción con la superficie.
+
+La información proporcionada desde el Área de Geología te indica que los testigos recuperados tienen en promedio las siguientes características:
+
+Imagen 1: Longitud de trozos de testigo entregado por Geología.
+
+Fuente: Elaboración propia (2023).
+
+El geólogo a cargo te indica que la roca debe tener una competencia media o superior, para poder llevar a cabo la construcción. Adicionalmente, te proporciona la siguiente información sobre el macizo rocoso en cuestión:
+
+• Tiene presencia de una a dos familias de diaclasas.
+
+• Presenta solamente una zona fracturada.
+
+• Existe contacto entre diaclasas, juntas selladas y ciertamente irregulares variando entre
+
+onduladas y lisas.
+
+• La presión del agua se encuentra entre 1,8 [kg/m2] y > 1 [kg/m2].
+
+A continuación, responde las siguientes preguntas:
+
+1. ¿Cuál es la competencia de la roca que se obtiene al aplicar el índice RQD?
+
+2. ¿Qué calidad tiene la roca en el sector, de acuerdo con el índice Q de Barton?
+
+3. ¿Qué recomendación puedes hacer en relación a la construcción del pique de la mina del
+
+Proyecto, en términos de estabilidad y seguridad, considerando la información obtenida a partir de los índices RQD y Q de Barton?
+
+## Página 4
+
+Geotecnia
+
+Indicadores de Evaluación
+
+Identifica las variables de la clasificación de RQD a partir del cálculo de competencia de los testigos, con el objetivo de evaluar sus características.
+
+Distingue las variables del índice Q de Barton a partir del cálculo de competencia de la roca, con la finalidad de elaborar el diseño de labores subterráneas.
+
+Realiza la evaluación del diseño de labores subterráneas a partir de testigos e índices de tunelería, con el propósito de analizar la competencia de las rocas.

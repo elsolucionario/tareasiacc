@@ -1,0 +1,73 @@
+## Página 1
+
+Geotecnia Semana 2
+
+TAREA
+
+## Página 2
+
+Geotecnia
+
+Nombre: Círculo de Mohr
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se plantean. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea2).
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+Eres contactado, por tu experiencia como Ingeniero de Desarrollo Geotécnico, para la evaluación del macizo rocoso presente en la mina Las Gaviotas, con el objetivo de desarrollar una nueva fase de expansión del rajo. De los estudios previos en el sector se ha determinado que la roca predominante es la Cuarcita, la cual tiene una resistencia a la compresión de 197 (MPa).
+
+A partir de ensayos de compresión, se desea determinar el comportamiento de la roca, para evaluar su fractura por lo que se realizarán diferentes pruebas con diversas magnitudes de esfuerzos actuantes.
+
+A continuación, responde las siguientes preguntas:
+
+1. Con base en la situación presentada, identifica los esfuerzos que se aplicarán en las probetas
+
+de roca evaluadas, a partir de la determinación de sus magnitudes empleando el Círculo de Mohr.
+
+2. Emplea el Círculo de Mohr para determinar la orientación de los esfuerzos actuantes en la
+
+situación problemática enfrentada.
+
+3. De acuerdo con la probeta de roca evaluada, ¿qué magnitud de esfuerzos es necesaria para
+
+provocar la fractura de la roca?
+
+Indicadores de Evaluación
+
+Distingue la descripción y elementos del Círculo de Mohr, con el objetivo de identificar los esfuerzos de comportamiento en distintos puntos de un cuerpo rocoso.
+
+Reconoce las aplicaciones del Círculo de Mohr a partir de sus elementos, con el propósito de determinar los esfuerzos en 2D y 3D de las rocas.
+
+Identifica el cálculo de esfuerzos y direcciones, con la finalidad de determinar el comportamiento de las rocas ante esfuerzos externos.

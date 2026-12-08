@@ -1,0 +1,91 @@
+## Página 1
+
+Geotecnia Semana 7
+
+TAREA
+
+## Página 2
+
+Geotecnia
+
+Nombre: Factor de seguridad
+
+1. Instrucciones de la Tarea
+
+Estimado(a) estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Esta actividad tiene un puntaje máximo de 9 puntos. Una vez que la entregues, el docente
+
+la revisará empleando la rúbrica disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta semana. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la semana y en otros textos, pero siempre debes identificar a los autores y citar las fuentes.
+
+• Debes agregar la bibliografía, en formato APA, al final de la tarea. Si necesitas recordar
+
+cómo se realiza, puedes buscar el Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea7).
+
+## Página 3
+
+Geotecnia
+
+2. Desarrollo de la actividad
+
+Para la explotación del rajo “El Alquimí” se completó la primera fase, por lo que se desea realizar la explotación del siguiente talud. Éste tiene una altura de 52 metros, con una inclinación de 28° y está conformado por cuatro unidades litológicas.
+
+Imagen 1: Rajo "El Alquimí", donde se aprecia el talud a explotar.
+
+Fuente: elaboración propia
+
+## Página 4
+
+Geotecnia
+
+En el siguiente perfil, se aprecia la distribución de las unidades que se encuentran en el talud:
+
+Imagen 2: Perfil del talud "El Alquimí" con sus diferentes unidades.
+
+Fuente: Elaboración propia.
+
+Arenisca Caliza Granito Basalto Es de destacar la existencia de un nivel freático entre las unidades ígneas, que tiene una influencia de un 53%.
+
+A continuación, responde las siguientes preguntas:
+
+1. De acuerdo con el cálculo del Factor de Seguridad ¿Es el sector estable para la explotación
+
+del talud? Justifica tu respuesta discriminando el tipo de rotura evaluada.
+
+2. La explotación del talud implicará un cambio en el estado tensional mediante una carga de
+
+40 a 80 [Mpa] ¿Se mantendrá estable el sector luego de esta construcción? Fundamenta a partir del factor de seguridad y las propiedades geomecánicas de cada unidad según el criterio de Hoek & Brown.
+
+3. ¿Qué características geotécnicas deberá tener el talud para mantenerse estable y ser
+
+explotado? Fundamenta a partir de las variables geométricas que influirán.
+
+## Página 5
+
+Geotecnia
+
+Indicadores de Evaluación
+
+Reconoce concepto de factor de seguridad considerando el esfuerzo máximo e inducido, con la finalidad de realizar el cálculo de estabilidad de macizo rocoso.
+
+Discrimina las roturas producidas por las estructuras geológicas, con el objetivo de evaluar el diseño de las labores mineras.
+
+Realiza el análisis de estabilidad de labores mineras a partir de las consideraciones, con el objetivo de planificar su diseño.
