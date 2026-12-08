@@ -304,12 +304,10 @@ const courseTabs = () => {
   const main = iaccByCourse.filter(c => c.list.length > 1);
   const few = iaccByCourse.filter(c => c.list.length === 1);
   const fewList = few.flatMap(c => c.list);
-  const anchor = c => (c.list.length > 1 ? `ramo-${id(c)}` : 'ramo-mas-ramos-iacc');
   return `<section class="course-tabs-block" aria-label="Tareas IACC por ramo">
 <div class="rail-head"><div><p class="eyebrow">IACC · ordenadas por ramo y semana</p><h2>Tareas IACC por ramo <span class="count">${total}</span></h2></div><div class="rail-actions"><a class="link-arrow" href="/instituciones/iacc/">Ver todo IACC ${icon('right', 16)}</a></div></div>
-<nav class="course-tabs" aria-label="Ir al ramo">${iaccByCourse.map(c => `<a href="#${anchor(c)}">${esc(c.name)} <span>${c.list.length}</span></a>`).join('')}</nav>
-${main.map(c => `<div class="course-panel" id="ramo-${id(c)}">${rail(c.name, c.list, c.course ? `/ramos/${c.course.id}/` : '', c.list.length, [weekRange(c.list), `${c.list.length} documentos`].filter(Boolean).join(' · '))}</div>`).join('')}
-${fewList.length ? `<div class="course-panel" id="ramo-mas-ramos-iacc">${rail('Más ramos IACC', fewList, '/instituciones/iacc/', fewList.length, few.map(c => c.name).join(' · '))}</div>` : ''}
+${main.map(c => `<div class="course-panel" id="ramo-${id(c)}">${rail(c.name, c.list, c.course ? `/ramos/${c.course.id}/` : '', c.list.length, [weekRange(c.list), `${c.list.length} documentos`].filter(Boolean).join(' · '), true)}</div>`).join('')}
+${fewList.length ? `<div class="course-panel" id="ramo-mas-ramos-iacc">${rail('Más ramos IACC', fewList, '/instituciones/iacc/', fewList.length, few.map(c => c.name).join(' · '), true)}</div>` : ''}
 </section>`;
 };
 const otherTasks = tasks.filter(d => d.institution !== 'iacc');
