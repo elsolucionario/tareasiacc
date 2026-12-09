@@ -109,6 +109,7 @@ export const institutions = [
   { id: 'udla', name: 'UDLA', full: 'Universidad de Las Américas' },
   { id: 'icce', name: 'ICCE', full: 'ICCE' },
   { id: 'ucsc', name: 'UCSC', full: 'Universidad Católica de la Santísima Concepción' },
+  { id: 'duoc', name: 'Duoc UC', full: 'Duoc UC' },
 ];
 export const areas = [
   { id: 'mineria', name: 'Minería y geotecnia', icon: 'mountain', description: 'Procesos mineros, geología y operaciones.' },
@@ -124,7 +125,7 @@ export const courseGroups = {
   industria: ['Metrología', 'Seminario de Título', 'Mantenimiento Industrial', 'Automatización y Robótica Industrial', 'Tratamiento y Gestión de Residuos', 'Control de la Calidad', 'Gestión de Mantenimiento Automotriz', 'Electrónica II', 'Calidad Total y Mejoramiento Continuo', 'Microcontroladores', 'Introducción a los Procesos Industriales', 'Taller de Control de Procesos', 'Simulación de Sistemas Industriales'],
   datos: ['Control Estadístico de Procesos y Big Data', 'Análisis de Datos', 'Big Data', 'Introducción a la Programación', 'Herramientas Tecnológicas', 'Modelos Predictivos', 'Analítica de la UNAB', 'Estadística Aplicada', 'Modelos Estocásticos', 'Técnicas de Analítica Predictiva'],
   negocios: ['Contabilidad de Costos', 'Administración Financiera', 'Economía', 'Innovación y Emprendimiento', 'Finanzas Estratégicas', 'Logística de Distribución y Transporte', 'Macroeconomía', 'Gestión Estratégica y Control de Gestión', 'Administración de Operaciones', 'Econometría', 'Comportamiento Organizacional y Liderazgo', 'Finanzas para la Toma de Decisiones', 'Control de Gestión'],
-  ciencias: ['Métodos Cuantitativos', 'Cálculo', 'Física de Procesos', 'Termodinámica', 'Estadística y Probabilidades', 'Resistencia de Materiales', 'Cálculo de Varias Variables', 'Investigación de Operaciones'],
+  ciencias: ['Métodos Cuantitativos', 'Cálculo', 'Herramientas de Álgebra y Cálculo', 'Física de Procesos', 'Termodinámica', 'Estadística y Probabilidades', 'Resistencia de Materiales', 'Cálculo de Varias Variables', 'Investigación de Operaciones'],
   construccion: ['Interpretación de Planos', 'Procesos Extractivos Químicos de Construcción', 'Cálculo Estructural', 'Cubicación y Presupuestos ICCE'],
   formacion: ['Introducción a la Seguridad Privada', 'Habilidades para el Aprendizaje', 'Legislación Laboral y Comercial'],
 };

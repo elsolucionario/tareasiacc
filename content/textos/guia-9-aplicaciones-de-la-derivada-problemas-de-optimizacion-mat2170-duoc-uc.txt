@@ -1,0 +1,185 @@
+## Página 1
+
+Guía 9 Aplicaciones de la derivada: Problemas de optimización – Herramientas de álgebra y cálculo
+
+GUÍA N°9 APLICACIONES DE LA DERIVADA: PROBLEMAS DE OPTIMIZACIÓN
+
+“¿CUÁL ES TU LIBRO FAVORITO?”
+
+¿Cuántos libros existen en el mundo? Parece una pregunta difícil de responder, ya que día a día se publican nuevos títulos. En nuestro país la industria editorial ha ido creciendo anualmente durante los últimos años. En un informe publicado por la Cámara Chilena del Libro se indica que durante el año 2021 se registraron 8.531 nuevos títulos, lo que representa un incremento cercano al 2% respecto al año anterior.
+
+A la hora de publicar un libro se debe tener en cuenta el tamaño en el cuál será impreso. El tamaño depende de si el libro cuenta o no con imágenes o si se trae de una reedición con una portada temática. En caso de que el libro sea muy extenso se recomienda que tenga un tamaño mayor para así evitar que tenga demasiadas páginas.
+
+A continuación desarrollaremos una serie de actividades utilizando GeoGebra. Debe ingresar a www.geogebra.org e iniciar su sesión. Para esta clase utilizaremos “Geogebra clásico”.
+
+Debe crear una carpeta en su cuenta de GeoGebra, para compartir cada una de las actividades que realice en esta guía. Debe nombrar dicha carpeta como “GUÍA 9”.
+
+Suponga que una editorial tiene las siguientes condiciones de impresión para un libro:
+
+• Cada página debe tener un área de impresión1 de 180 𝑐𝑚2.
+
+• Los márgenes de la parte superior e inferior de una página deben ser de 2 centímetros.
+
+• Los márgenes de la izquierda y la derecha deben ser de 1,5 centímetros.
+
+Lo que interesa a la editorial es encontrar las dimensiones de la hoja completa que impliquen el menor gasto de papel y que, al mismo tiempo, permitan cumplir con las condiciones de impresión.
+
+Como no saben de derivadas, los encargados hacen una tabla en Excel para “tantear” qué medidas son más adecuadas:
+
+𝑥 𝑦 𝑥+ 4 𝑦+ 3 Área total 10 18 14 21 294 11 16,3636364 15 19,3636364 290,454545 12 15 16 18 288 13 13,8461538 17 16,8461538 286,384615 14 12,8571429 18 15,8571429 285,428571 15 12 19 15 285 16 11,25 20 14,25 285 17 10,5882353 21 13,5882353 285,352941
+
+1 En este contexto, el área de impresión es la parte de la página en la que podría ir impreso el texto. Tiene forma rectangular.
+
+## Página 2
+
+Guía 9 Aplicaciones de la derivada: Problemas de optimización – Herramientas de álgebra y cálculo
+
+a) Explique qué calculo permite determinar la columna “Área total” y por qué calcularon el área.
+
+b) Según los datos de la tabla, ¿qué valor aproximado de 𝑥 permite usar menos papel?
+
+c) Para determinar con más precisión el valor de 𝑥 que permite usar menos papel, se debe
+
+encontrar el valor mínimo de una función que dependa de 𝑥 y que entregue el área total de la hoja. Para determinarlo siga los siguientes pasos:
+
+i) ¿Es verdadera la igualdad 𝑥∙𝑦= 180? Explique.
+
+ii) Determine la función 𝑓, que permita determinar el área total de la hoja, en función de 𝑥 (use la expresión dada en i) para dejar todo, sólo en términos de 𝑥).
+
+iii) Use 𝑓′(𝑥) para determinar el valor mínimo de 𝑓, es decir, el valor mínimo del área total.
+
+d) ¿Cuál el área mínima que puede tener cada hoja? Y en este caso, ¿cuáles serían las
+
+dimensiones de la hoja?
+
+Una vez finalizada esta actividad, debe compartirla en la carpeta creada en GeoGebra con el nombre “ACTIVIDAD_INICIAL_G9”
+
+ACTIVIDAD INICIAL
+
+RECURSO INTERACTIVO
+
+A continuación, te presentamos un recurso de apoyo en los contenidos que se abordarán en las próximas actividades.
+
+Para acceder haz clic o escanea con tu dispositivo móvil en el siguiente código QR:
+
+Optimización de
+
+funciones:
+
+## Página 3
+
+Guía 9 Aplicaciones de la derivada: Problemas de optimización – Herramientas de álgebra y cálculo
+
+1) Un campesino tiene 2.400 metros de cerca para rodear un campo rectangular que limita con un
+
+río recto. No necesita cercar a lo largo del río. Para averiguar cuáles son las dimensiones del campo que tiene el área más grande, responda:
+
+a) Indique 3 dimensiones posibles para el largo y el ancho del terreno que permitan ocupar
+
+toda la cerca disponible. Agregue un diagrama en cada caso e indique el área resultante.
+
+b) Defina las variables involucradas. Construya las expresiones algebraicas para el perímetro
+
+y el área del terreno. ¿Qué es lo que se desea optimizar?
+
+c) Identifique el dominio de la función a optimizar.
+
+d) Determine las dimensiones del campo que permitan ocupar toda la cerca disponible y que
+
+al mismo tiempo produzcan el área más grande.
+
+2) De todos los pares de números cuya suma sea 36, encuentre aquel cuyo producto sea el mayor
+
+posible. Para esto:
+
+a) Construya una tabla como la siguiente, donde la suma de los números de las dos primeras
+
+columnas sea siempre 36. Coloque tantas filas como considere necesario para estimar su respuesta a partir de los resultados de la tabla.
+
+𝑥 𝑦 𝑃= 𝑥∙𝑦
+
+0 36
+
+1 35
+
+2 34
+
+… … …
+
+b) Aplique el cálculo con derivadas para obtener respuesta al problema y compare sus
+
+resultados con los obtenidos en a).
+
+3) De todos los pares de números cuya diferencia sea 78:
+
+a) Encuentre aquel cuyo producto sea el menor posible.
+
+b) ¿Existe un par de números cuya diferencia sea 78 y cuyo producto sea el mayor de todos?
+
+4) Un rectángulo que posee un área de 1800 𝑚2.
+
+a) Determine las medidas de sus lados de modo que su perímetro sea el menor posible.
+
+b) Si uno de sus lados tuviese que medir como máximo 20 𝑚, ¿cuánto debería medir el
+
+otro para que el perímetro fuese el menor posible en estas nuevas condiciones?
+
+BLOQUE 1 DE ACTIVIDADES
+
+## Página 4
+
+Guía 9 Aplicaciones de la derivada: Problemas de optimización – Herramientas de álgebra y cálculo
+
+5) Se tienen 750 metros de cerca para rodear los bordes de cuatro corrales iguales rectangulares y
+
+unidos entre sí, como muestra la figura:
+
+Determine las dimensiones de cada corral para que el área del terreno formado por los cuatro corrales sea máxima.
+
+6) En un cartel rectangular los márgenes superior e inferior miden 6 𝑐𝑚
+
+cada uno y los laterales, 4 𝑐𝑚 cada uno. Si el área impresa de este cartel se fija en 384 𝑐𝑚2, determine las dimensiones del cartel para que su área sea mínima.
+
+7) Se cuenta con 1200 𝑐𝑚2 de material para hacer una caja de base cuadrada con la parte superior
+
+abierta. ¿Cuál es la capacidad máxima que podría tener la caja?
+
+(Considere que la capacidad es el volumen de la caja).
+
+## Página 5
+
+Guía 9 Aplicaciones de la derivada: Problemas de optimización – Herramientas de álgebra y cálculo
+
+8) Un fabricante utiliza para la construcción de cajas, un trozo de cartón
+
+de forma rectangular de 100 𝑐𝑚 de ancho por 170 𝑐𝑚 de largo. Para fabricar las cajas, corta cuadrados de lado 𝑥 en cada una de las esquinas, para luego doblar los lados hacia arriba.
+
+a) Si x es la medida del lado del cuadrado de la esquina por
+
+cortar, construya una función que dependa de 𝑥 y que entregue el volumen de la caja.
+
+b) Determine el valor de 𝑥, de modo que el volumen de la caja
+
+sea máximo.
+
+9) Se va a construir un contenedor cilíndrico de metal, que tenga una capacidad de 64 𝑚3.
+
+Si 𝑟 es el radio del cilindro y ℎ la altura, ambos en metros, entonces:
+
+𝐴= 2𝜋𝑟ℎ + 𝜋𝑟2, es el área del cilindro
+
+𝑉= 𝜋𝑟2ℎ , es el volumen del cilindro
+
+La función 𝐴(𝑟) =
+
+𝑟+ 3,14𝑟2, nos permite calcular la cantidad de
+
+metal (en 𝑚2) necesaria para construir el cilindro, donde 𝑟 corresponde al radio (en metros).
+
+a) Determine y grafique 𝐴′(𝑟)
+
+b) ¿Cuáles deben ser las dimensiones del cilindro, de forma que la cantidad de metal
+
+requerido para construirlo sea mínima?
+
+c) ¿Cuál es dicha cantidad de metal?

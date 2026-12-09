@@ -1,0 +1,107 @@
+## Página 1
+
+Programa de Matemática
+
+Sede Plaza Oeste
+
+Herramientas de álgebra y cálculo
+
+Segundo semestre 2026
+
+AYUDANTIA EXAMEN – MAT2170
+
+1. Dada la siguiente función:
+
+𝑓(𝑥) = 5 −0.25𝑥
+
+a) Esbozar la gráfica de esta función.
+
+b) De los siguientes puntos, determine cuales pertenecen a la función 𝑓. Justifique.
+
+𝐴= (20 , 0)
+
+𝐵= (18 , 1)
+
+𝐶= (−6 , 7)
+
+𝐷= (−10 , 7.5)
+
+𝐸= (30 , 2.5)
+
+## Página 2
+
+Programa de Matemática
+
+Sede Plaza Oeste
+
+Herramientas de álgebra y cálculo
+
+Segundo semestre 2026
+
+2. Para fabricar un determinado tipo de tela, se incurre en un costo total dado por la siguiente
+
+función:
+
+𝐶(𝑥) = 85000 −48𝑥+
+
+(𝑥+ 180)!
+
+Donde 𝐶(𝑥): costo de producción, medido en pesos.
+
+𝑥: cantidad de tela, medido en metros.
+
+Y con 0 ≤𝑥≤750.
+
+a) Escriba la expresión de 𝐶 ′(𝑥).
+
+b) Determine el valor de 𝐶 ′(150).
+
+c) Si se sabe que 𝐶 ′(500) = 8.62 Interprete este resultado.
+
+d) Indique el rango de valores 𝑥, en donde el costo de producción aumenta. Y también
+
+indique el rango de valores 𝑥, en donde este costo disminuye.
+
+e) ¿Cuál es el costo mínimo de producción?
+
+3. Se desea comprar agendas para regalar entre los asistentes a un diplomado. Los
+
+organizadores, ya cotizaron dos ofertas. En la primera de ellas, cada agenda tiene un valor de $7000 sin costo de envío. Mientras que en la segunda oferta, cada agenda tiene un valor de $6000 más un costo fijo de envío de $40000.
+
+a) Escriba, para cada oferta la expresión del costo total al comprar 𝑥 agendas.
+
+Oferta 1: 𝑓(𝑥) =
+
+Oferta 2: 𝑔(𝑥) =
+
+b) En el siguiente gráfico, en cada recta indique a qué función corresponde.
+
+## Página 3
+
+Programa de Matemática
+
+Sede Plaza Oeste
+
+Herramientas de álgebra y cálculo
+
+Segundo semestre 2026
+
+c) Según el contexto de este problema, defina el nombre de cada eje coordenado
+
+indicando unidad de medida.
+
+Eje 𝑥:
+
+Eje 𝑦:
+
+d) ¿Cuál es el rango de agendas a comprar, para que sea más conveniente el precio con
+
+la oferta 1?
+
+4. Dado un rectángulo, como el de la siguiente figura, cuya área mide 3796 𝑐𝑚!.
+
+Determine las medidas de este rectángulo, de modo que minimicen su perímetro.
+
+Área = 𝑥· 𝑦
+
+Perímetro = 2𝑥+ 2𝑦

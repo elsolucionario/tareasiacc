@@ -283,7 +283,7 @@ const hero = `<section class="hero"><div class="container hero-grid">
 <div class="hero-copy">
 <p class="hero-badge"><span class="live-dot" aria-hidden="true"></span>Agenda abierta · Reserva tus tareas semanales</p>
 <h1>Tus tareas semanales, <em>resueltas a tiempo.</em></h1>
-<p class="lead">Apoyo académico en ${courses.length} ramos de IACC, UNAB, IPLACEX, INACAP, ICCE y UDLA, y una biblioteca gratuita de exámenes y tareas ${formatsText}. Reserva tu semana con anticipación y pídelo de manera confiable y segura.</p>
+<p class="lead">Apoyo académico en ${courses.length} ramos de IACC, Duoc UC, UNAB, IPLACEX, INACAP, ICCE y UDLA, y una biblioteca gratuita de exámenes y tareas ${formatsText}. Reserva tu semana con anticipación y pídelo de manera confiable y segura.</p>
 <div class="btn-row">${button('Reservar mi tarea semanal', wa(reserveMsg))}${button('Ver exámenes y tareas', '/biblioteca/', 'ghost', 'book')}</div>
 ${guaranteeRow(' is-pills is-dark hero-guarantees')}
 <dl class="hero-stats">${[[exams.length, 'exámenes'], [tasks.length, 'tareas'], [courses.length, 'ramos con apoyo'], [countries.length, 'países']].map(([n, t]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join('')}</dl>
@@ -320,8 +320,8 @@ const homeRails = [
 ].filter(Boolean);
 
 await emit('/', {
-  title: 'Tareas y exámenes IACC, UNAB, INACAP y UDLA | El Solucionario',
-  description: `Tareas semanales, exámenes, clases virtuales y tesis para IACC, UNAB, INACAP, UDLA e IPLACEX. Biblioteca ${formatsText} gratis y reservas por WhatsApp ${s.phone}.`,
+  title: 'Tareas y exámenes IACC, Duoc UC, UNAB, INACAP y UDLA | El Solucionario',
+  description: `Tareas semanales, exámenes, clases virtuales y tesis para IACC, Duoc UC, UNAB, INACAP, UDLA e IPLACEX. Biblioteca ${formatsText} gratis y reservas por WhatsApp ${s.phone}.`,
   active: 'home',
   ld: [
     { '@context': 'https://schema.org', '@graph': [organization, { '@type': 'WebSite', '@id': `${s.domain}/#sitio`, url: `${s.domain}/`, name: 'Tareas IACC', inLanguage: 'es-CL', publisher: { '@id': `${s.domain}/#organizacion` }, potentialAction: { '@type': 'SearchAction', target: `${s.domain}/biblioteca/?q={search_term_string}`, 'query-input': 'required name=search_term_string' } }] },
@@ -375,8 +375,8 @@ await listing({
 });
 await listing({
   route: '/biblioteca/', list: docs, crumb: 'Biblioteca', withCategory: true,
-  title: 'Biblioteca de exámenes y tareas: IACC, UNAB, UDLA y UCSC',
-  description: `${docs.length} exámenes y tareas de IACC, UNAB, UDLA y UCSC. Busca por tipo, ramo, institución o semana, revisa el enunciado en línea y descárgalo gratis.`,
+  title: 'Biblioteca de exámenes y tareas: IACC, Duoc UC, UNAB, UDLA y UCSC',
+  description: `${docs.length} exámenes y tareas de IACC, Duoc UC, UNAB, UDLA y UCSC. Busca por tipo, ramo, institución o semana, revisa el enunciado en línea y descárgalo gratis.`,
   eyebrow: 'Material de estudio · Chile', h1: 'Biblioteca de exámenes <em>y tareas.</em>',
   text: 'Todo el material publicado en un solo lugar. Cada documento tiene su propia ficha con visor, descarga y contenido completo.',
 });
@@ -637,8 +637,8 @@ ${sameArea.length ? `<div class="container section compact rails">${rail(`Más d
 {
   const crumbs = breadcrumbs([['Universidades']]);
   await emit('/instituciones/', {
-    title: 'Universidades e institutos: IACC, UNAB, UDLA, IPLACEX, INACAP, ICCE y UCSC',
-    description: 'IACC es nuestra especialidad. También acompañamos a estudiantes de UNAB, IPLACEX, INACAP, UDLA, ICCE y UCSC con tareas, exámenes y asesoría académica.',
+    title: 'Universidades e institutos: IACC, Duoc UC, UNAB, UDLA, IPLACEX, INACAP, ICCE y UCSC',
+    description: 'IACC es nuestra especialidad. También acompañamos a estudiantes de Duoc UC, UNAB, IPLACEX, INACAP, UDLA, ICCE y UCSC con tareas, exámenes y asesoría académica.',
     active: 'institutions', ld: [crumbs.ld],
     body: `${pageHero(crumbs, 'Universidades e institutos de Chile', 'Elige tu universidad, <em>encuentra tu ramo.</em>', 'Cada universidad o instituto tiene su página con sus exámenes y tareas, ordenados por ramo y semana. IACC es nuestra especialidad.')}
 <div class="container section compact"><div class="institution-grid">${instOrder.map(i => { const n = docs.filter(d => d.institution === i.id).length; return `<a class="institution-card${i.featured ? ' featured' : ''}" href="/instituciones/${i.id}/"><span class="eyebrow">${i.featured ? 'Nuestra especialidad' : 'Chile'}</span><h2>${i.name}</h2><p>${esc(i.full)}</p><span class="institution-status">${n ? countLabel(n) : 'Pedir asesoría'} ${icon('right', 16)}</span></a>`; }).join('')}</div></div>

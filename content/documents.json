@@ -1039,7 +1039,7 @@
   {
     "slug": "s7-tarea-toma-de-decisiones-mejora-continua-accidentes-minera-iacc",
     "title": "Tarea S7 de Comportamiento Organizacional y Liderazgo (IACC): toma de decisiones y mejora continua ante accidentes laborales – caso Minera del Sol",
-    "description": "Tarea S7 de Comportamiento Organizacional y Liderazgo IACC: pasos para identificar el problema y herramientas de mejora continua para bajar los accidentes en Minera del Sol. PDF de 3 páginas.",
+    "description": "Tarea S7 de Comportamiento Organizacional y Liderazgo IACC: pasos para identificar el problema y herramientas de mejora continua para reducir accidentes en Minera del Sol. PDF de 3 págs.",
     "tags": [
       "Toma de decisiones",
       "Mejora continua",
@@ -1289,6 +1289,65 @@
       "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/pagina-1.jpg",
       "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/pagina-2.jpg",
       "/assets/documents/s8-tarea-tecnicas-e-instrumentos-de-recoleccion-de-datos-seminario-de-titulo-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "ayudantia-examen-mat2170-funciones-derivadas-optimizacion-herramientas-de-algebra-y-calculo-duoc-uc",
+    "title": "Ayudantía de examen MAT2170 Herramientas de Álgebra y Cálculo (Duoc UC): función lineal, derivada del costo, comparación de ofertas y optimización",
+    "description": "Ayudantía de examen MAT2170 de Duoc UC (Herramientas de Álgebra y Cálculo): función lineal, derivada del costo, comparación de ofertas y rectángulo de perímetro mínimo. PDF de 3 páginas.",
+    "tags": [
+      "MAT2170",
+      "Función lineal",
+      "Derivadas",
+      "Costo mínimo",
+      "Optimización"
+    ],
+    "institution": "duoc",
+    "course": "Herramientas de Álgebra y Cálculo",
+    "type": "Ayudantía de examen",
+    "pages": 3,
+    "date": "2026-12-09",
+    "pdf": "/assets/documents/ayudantia-examen-mat2170-funciones-derivadas-optimizacion-herramientas-de-algebra-y-calculo-duoc-uc/documento.pdf",
+    "cover": "/assets/documents/ayudantia-examen-mat2170-funciones-derivadas-optimizacion-herramientas-de-algebra-y-calculo-duoc-uc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/ayudantia-examen-mat2170-funciones-derivadas-optimizacion-herramientas-de-algebra-y-calculo-duoc-uc/pagina-1.jpg",
+      "/assets/documents/ayudantia-examen-mat2170-funciones-derivadas-optimizacion-herramientas-de-algebra-y-calculo-duoc-uc/pagina-2.jpg",
+      "/assets/documents/ayudantia-examen-mat2170-funciones-derivadas-optimizacion-herramientas-de-algebra-y-calculo-duoc-uc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc",
+    "title": "Guía 9 MAT2170 Herramientas de Álgebra y Cálculo (Duoc UC): aplicaciones de la derivada y problemas de optimización con GeoGebra",
+    "description": "Guía 9 de MAT2170 Duoc UC (Herramientas de Álgebra y Cálculo): problemas de optimización con derivadas y GeoGebra: área máxima, perímetro mínimo, cajas y cilindro. PDF de 5 páginas.",
+    "tags": [
+      "MAT2170",
+      "Aplicaciones de la derivada",
+      "Optimización",
+      "GeoGebra",
+      "Máximos y mínimos"
+    ],
+    "institution": "duoc",
+    "course": "Herramientas de Álgebra y Cálculo",
+    "type": "Guía",
+    "pages": 5,
+    "week": 9,
+    "date": "2026-12-09",
+    "pdf": "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/documento.pdf",
+    "cover": "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/portada.jpg",
+    "pageSize": [
+      1000,
+      1414
+    ],
+    "images": [
+      "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-1.jpg",
+      "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-2.jpg",
+      "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-3.jpg",
+      "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-4.jpg",
+      "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-5.jpg"
     ]
   }
 ]
