@@ -1349,5 +1349,31 @@
       "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-4.jpg",
       "/assets/documents/guia-9-aplicaciones-de-la-derivada-problemas-de-optimizacion-mat2170-duoc-uc/pagina-5.jpg"
     ]
+  },
+  {
+    "slug": "examen-calculo-de-varias-variables-divergencia-hessiana-derivada-direccional-trabajo-udla",
+    "title": "Examen de Cálculo de Varias Variables (UDLA): divergencia, matriz hessiana, derivada direccional, trabajo y volumen entre cilindros",
+    "description": "Examen de Cálculo de Varias Variables UDLA en imagen: divergencia e integral de superficie, matriz hessiana, derivada direccional, trabajo y volumen.",
+    "tags": [
+      "Teorema de la divergencia",
+      "Matriz hessiana",
+      "Derivada direccional",
+      "Integral de línea"
+    ],
+    "institution": "udla",
+    "course": "Cálculo de Varias Variables",
+    "type": "Examen",
+    "week": null,
+    "date": "2026-12-14",
+    "format": "imagen",
+    "pages": 1,
+    "pageSize": [
+      1400,
+      2425
+    ],
+    "cover": "/assets/imagenes/examen-calculo-de-varias-variables-divergencia-hessiana-derivada-direccional-trabajo-udla/portada.jpg",
+    "images": [
+      "/assets/imagenes/examen-calculo-de-varias-variables-divergencia-hessiana-derivada-direccional-trabajo-udla/imagen.webp"
+    ]
   }
 ]

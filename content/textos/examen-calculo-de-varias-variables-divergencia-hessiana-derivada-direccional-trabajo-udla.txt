@@ -1,0 +1,48 @@
+Examen de Cálculo de Varias Variables – Universidad de Las Américas (UDLA)
+
+Pregunta 1 (20 puntos)
+
+Sea G: ℝ³ → ℝ³ el campo vectorial definido por G(x, y, z) = 2x î − 2y ĵ + z k̂.
+
+(a) Calcular la divergencia de G.
+
+(b) Sea R el tetraedro acotado por el plano 3x + y + z = 6 y los planos coordenados, es decir, R = {(x, y, z) ∈ ℝ³ : 0 ≤ x ≤ 2 ∧ 0 ≤ y ≤ 6 − 3x ∧ 0 ≤ z ≤ 6 − 3x − y}. Si S es la superficie frontera del sólido R, orientada con el vector normal unitario exterior n̂, calcular la integral de superficie ∬_S G · n̂ dA.
+
+Pregunta 2 (10 puntos)
+
+Una empresa fabrica dos productos. Si produce x e y cientos de unidades de cada uno, su utilidad (en miles de dólares) está dada por U(x, y) = −3x² + 3xy − 3y² + 33x + 6y − 28. Utilizando el criterio de la matriz hessiana, ¿cuál de las siguientes afirmaciones sobre el punto crítico de U es correcta?
+
+A. Utilidad máxima de 119 miles de dólares, en (8,5)
+B. Utilidad máxima de 147 miles de dólares, en (8,5)
+C. Utilidad mínima de 119 miles de dólares, en (8,5)
+D. El punto (8,5) es un punto silla, por lo que no existe utilidad máxima
+E. Utilidad máxima de 38 miles de dólares, en (5,8)
+
+Pregunta 3 (10 puntos)
+
+La temperatura (en °C) en cada punto (x, y) de una placa metálica delgada, con x e y medidos en metros, está dada por T(x, y) = 40 − x² − xy − 4y². Un insecto se encuentra en el punto P(3, 3) y comienza a desplazarse en la dirección del vector v = ⟨6, 8⟩. ¿Cuál es la razón de cambio instantánea de la temperatura (en °C/m) que experimenta el insecto al partir de P?
+
+A. −270
+B. −27
+C. −23,4
+D. −15,6
+E. 27
+
+Pregunta 4 (10 puntos)
+
+Un objeto, sobre el que actúan varias fuerzas, se mueve a lo largo de la parábola y = x², desde el origen hasta el punto (1, 1). Una de las fuerzas que actúan sobre el objeto es F(x, y) = x³ î + xy ĵ. Calcule el trabajo realizado por F.
+
+A. 2/5
+B. 1/4
+C. 1/2
+D. 13/20
+E. 7/12
+
+Pregunta 5 (10 puntos)
+
+El volumen del sólido limitado por los cilindros x² + y² = a² y x² + z² = a² es:
+
+A. V = 16a²/3 u³
+B. V = 16a³/3 u³
+C. V = 8a³/3 u³
+D. V = 16a³/9 u³
