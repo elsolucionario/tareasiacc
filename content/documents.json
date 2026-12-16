@@ -1469,5 +1469,38 @@
       "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-6.jpg",
       "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-7.jpg"
     ]
+  },
+  {
+    "slug": "sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab",
+    "title": "Sumativa 4 de Simulación de Sistemas Industriales (ACIN213, UNAB): rendimiento absoluto y relativo del caso OficinaPlus con SIMIO",
+    "description": "Sumativa 4 de Simulación de Sistemas Industriales (ACIN213, UNAB): caso OficinaPlus en SIMIO, simulación terminal, intervalos de confianza y comparación de escenarios. PDF de 9 páginas.",
+    "tags": [
+      "SIMIO",
+      "Simulación",
+      "Intervalos de confianza",
+      "Análisis del output"
+    ],
+    "institution": "unab",
+    "course": "Simulación de Sistemas Industriales",
+    "type": "Evaluación sumativa",
+    "pages": 9,
+    "date": "2026-12-15",
+    "pdf": "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/documento.pdf",
+    "cover": "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-1.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-2.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-3.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-4.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-5.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-6.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-7.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-8.jpg",
+      "/assets/documents/sumativa-4-oficinaplus-rendimiento-absoluto-relativo-simulacion-terminal-simio-acin213-unab/pagina-9.jpg"
+    ]
   }
 ]

@@ -1,0 +1,201 @@
+## Página 1
+
+Simulación de sistemas industriales (ACIN213) Del output a la decisión: análisis del rendimiento absoluto y relativo del caso OficinaPlus
+
+Semana 11 Evaluación Sumativa 4
+
+## Página 2
+
+Unidad V “Estimación de rendimiento absoluto y relativo, simulación de sistemas de manufactura”
+
+Aprendizajes Esperados
+
+AE5. Diferenciar los tipos de simulación y la naturaleza estocástica del output, considerando medidas de rendimiento absoluto y relativo, para el análisis del output en simulaciones de sistemas de manufactura.
+
+Indicadores de Logro
+
+IL 5.1 Diferencian los resultados obtenidos en simulaciones terminales y estables según la naturaleza estocástica del output y su relación con el rendimiento de sistemas de manufactura.
+
+IL 5.2 Descomponen casos de estudio en sistemas de manufactura, distinguiendo los elementos que afectan los resultados de simulación y las medidas de rendimiento.
+
+Instrucciones Generales
+
+Le damos la bienvenida a la Sumativa 4 del curso Simulación de Sistemas Industriales, evaluación que cierra la Fase IV de la metodología de casos. Su propósito es que usted diferencie los tipos de simulación y la naturaleza estocástica del output del caso OficinaPlus, determine sus medidas de rendimiento absoluto y relativo, y descomponga el sistema de manufactura distinguiendo los elementos que afectan sus resultados. El producto a entregar es un informe individual de 6 a 8 páginas, acompañado del archivo del modelo construido en SIMIO.
+
+Material de apoyo. Utilice los recursos de las semanas 9 y 10 disponibles en Canvas:
+
+el apunte de análisis del output en simulaciones terminales y estables, la cápsula de medidas de rendimiento absoluto y relativo, la infografía de casos de estudio en sistemas de manufactura, la guía de reflexión individual con su solucionario y la guía “Pasos Caso 4” de SIMIO. Use Excel para organizar los resultados.
+
+Uso de IA. No se permite emplear herramientas automatizadas de generación de contenidos (IA generativa) para producir respuestas completas; estas herramientas podrán utilizarse únicamente para organizar ideas o mejorar la redacción, siempre que se explicite su uso en el material de apoyo correspondiente.
+
+Consultas al docente. Recuerde que puede plantear cualquier duda sobre los contenidos o la evaluación en el foro “Consultas al docente”, disponible durante toda la semana para acompañar su proceso de trabajo.
+
+## Página 3
+
+Características de la Evaluación. Esta evaluación es de intencionalidad sumativa y de modalidad individual, con agente de heteroevaluación e instrumento rúbrica. Su ponderación es de un 30 % (equivalente a un 21 % en Canvas según la estructura evaluativa del curso).
+
+Retroalimentación. Recibirá retroalimentación individual en la plataforma mediante la rúbrica en Canvas, con comentarios asociados a cada criterio, dentro de un plazo máximo de 3 días después del cierre de la evaluación.
+
+Instrucciones Específicas
+
+Lea atentamente el siguiente caso, que será la base de todo el informe:
+
+Caso: OficinaPlus. La empresa OficinaPlus fabrica escritorios. Desde una estación de trabajo anterior llegan carros cargados con materias primas semiprocesadas: cubiertas y patas, y cada carro trae solo un tipo de pieza. Los carros con cubiertas traen 6 unidades y llegan cada 12 minutos en forma exponencial; los carros con patas traen 24 unidades y llegan cada 16 minutos, con igual distribución. Todas las piezas pasan por la etapa de barnizado, que cuenta con 4 máquinas (capacidad para 4 piezas simultáneas):
+
+el barnizado de cada cubierta se distribuye Normal (2,5; 0,5) minutos y cada pata demora exactamente 1,2 minutos. Luego, en la estación de ensamble, cada escritorio requiere 1 cubierta y 4 patas, con tiempo de ensamblado Uniforme (4, 7) minutos; la máquina ensambladora falla en promedio cada 90 minutos en forma exponencial y su reparación demora 6 minutos. Cada escritorio terminado es transportado por una grúa a la empacadora con menor cola, entre dos disponibles, con tiempo de empacado Triangular (4, 8, 11) minutos. La jornada de operación es de 10 horas diarias.
+
+Parte 1. Construcción del modelo y ejecución del experimento (requisito de la evaluación) Construya el modelo del caso en SIMIO aplicando la lógica trabajada en la guía “Pasos
+
+Caso 4” (dos Source con llegadas por lotes, tabla de datos para los tiempos de barnizado por tipo de pieza, Combiner para el ensamble de 1 cubierta y 4 patas, falla configurada en Reliability Logic, grúa con ruteo a la empacadora de menor cola y dos empacadoras). Configure un experimento con 30 réplicas de una jornada de 10 horas para el escenario base y para el Escenario B (una segunda ensambladora idéntica, incluidas sus fallas). Esta parte es requisito para desarrollar las secciones evaluadas:
+
+su correcta implementación se evidencia en los resultados que reporte en las Partes 2, 3 y 4. Adjunte el archivo del modelo (.spfx) y las capturas del layout y del experimento.
+
+Parte 2. Tipo de simulación y naturaleza estocástica del output (IL 5.1 – Criterio 1
+
+– 21 puntos)
+
+a) Diferencie si el estudio de la jornada de OficinaPlus corresponde a una simulación terminal o estable, señalando el evento de término, el rol de las condiciones iniciales y
+
+## Página 4
+
+la unidad de observación, e indique si corresponde aplicar período de calentamiento (warm-up).
+
+b) Describa el contraste con el caso opuesto: qué cambiaría en el análisis si la planta operara en régimen continuo (24/7), señalando las herramientas propias del análisis de simulaciones estables (warm-up y método de Welch o medias por lotes).
+
+c) Describa la naturaleza estocástica del output a partir de sus réplicas: reporte la media y el intervalo de confianza al 95 % (media ± half-width) de la producción diaria, del tiempo promedio de un escritorio en el sistema y de la utilización de la ensambladora y de las empacadoras, e indique qué representa el half-width obtenido.
+
+d) Determine cuántas réplicas serían necesarias para estimar la producción diaria con un error máximo de ±1 escritorio al 95 % de confianza, mostrando el procedimiento (n ≈ (t·s/h)²).
+
+Parte 3. Medidas de rendimiento absoluto y relativo del sistema (IL 5.1 – Criterio 2
+
+– 21 puntos)
+
+a) Presente en una tabla las medidas de rendimiento absoluto del escenario base:
+
+producción por jornada, tiempo promedio en el sistema, utilización de cada recurso y número promedio de escritorios en espera.
+
+b) Presente las mismas medidas para el Escenario B y compare ambos escenarios mediante sus intervalos de confianza al 95 %, señalando en qué indicadores las diferencias no son atribuibles al azar (intervalos que no se traslapan) y en cuáles sí podrían serlo.
+
+c) Describa el papel de los números aleatorios comunes en esta comparación de escenarios y por qué la comparación de medias sin sus intervalos resulta insuficiente.
+
+Parte 4. Descomposición del sistema de manufactura (IL 5.2 – Criterio 3 – 21 puntos)
+
+a) Descomponga el caso identificando los elementos del sistema de manufactura que afectan los resultados de la simulación: flujo y layout, capacidad y dotación, variabilidad de los tiempos, fallas y mantención, buffers e inventarios en proceso, y políticas de operación. Para cada elemento, indique cómo se presenta en OficinaPlus.
+
+b) Para cada elemento identificado, distinga la medida o medidas de rendimiento que afecta (producción, tiempo de ciclo, inventario en proceso, utilización o nivel de servicio), señalando el sentido del efecto.
+
+c) Distinga el elemento que limita el desempeño en el escenario base y el que lo limitaría en el Escenario B, describiendo los datos de utilización que respaldan cada caso.
+
+Parte 5. Aspectos formales (Criterio 4 – 12 puntos) Cuide la presentación del informe según lo indicado en el apartado “Aspectos Formales”: estructura completa, formato, extensión, citación, ortografía, redacción, nombre del archivo y entrega del modelo SIMIO.
+
+## Página 5
+
+Aspectos Formales
+
+Considere el siguiente formato (evaluación de modalidad Individual):
+
+En textos, utilice letra Arial, tamaño 12 e interlineado 1,5.
+
+Extensión: 6 a 8 páginas (sin considerar portada ni bibliografía; las tablas y capturas de pantalla se incluyen dentro del desarrollo).
+
+Estructura: portada, introducción, desarrollo según las Partes 1 a 4 (identificadas con su respectivo título), conclusiones y bibliografía si corresponde.
+
+Utilice formato APA en citas y referencias.
+
+Uso adecuado de la ortografía, la gramática y la redacción académica.
+
+El nombre del archivo se debe ajustar al siguiente ejemplo: acin213_s10_cdiaz Entregue su informe en formato PDF en la Tarea “Sumativa 4” de Canvas, adjuntando el archivo del modelo SIMIO (.spfx) con los experimentos configurados.
+
+Plazo de entrega: hasta las 23:59 hrs. del último día de la semana 10.
+
+## Página 6
+
+Rúbrica
+
+CRITERIOS
+
+NIVELES DE LOGRO
+
+EXCELENTE
+
+BUENO
+
+INSUFICIENTE
+
+DEFICIENTE/
+
+NO ENTREGA/ NO CUMPLE
+
+Criterio 1 Diferenciación del tipo de simulación y de la naturaleza estocástica del output (IL 5.1) 21 puntos máximos
+
+Diferencia el tipo de simulación que corresponde al estudio del caso, sustentando su decisión en el evento de término, en el rol de las condiciones iniciales y en la unidad de observación, y establece de manera consistente con esa decisión si procede aplicar período de calentamiento.
+
+Contrasta el estudio con el tipo de simulación opuesto, señalando las herramientas de análisis propias de este último.
+
+Describe la naturaleza estocástica del output reportando la media y el intervalo de confianza al 95 % de todos los indicadores
+
+Diferencia el tipo de simulación sustentando su decisión en la mayoría de los elementos solicitados, contrasta con el tipo opuesto y reporta los indicadores con sus intervalos de confianza, con errores menores en la verificación del half-width o en la determinación del número de réplicas.
+
+Clasifica el estudio sin sustentar su decisión en los elementos solicitados, o reporta los indicadores sin intervalos de confianza, o interpreta el half-width como si describiera el resultado de una réplica individual.
+
+No presenta la sección, o la información entregada no corresponde a lo solicitado.
+
+## Página 7
+
+solicitados, interpreta el significado del half-width obtenido y determina el número de réplicas necesario para la precisión exigida, mostrando el procedimiento.
+
+21 puntos 14 puntos 7 puntos 0 puntos
+
+Criterio 2 Determinación y comparación de las medidas de rendimiento absoluto y relativo (IL 5.1) 21 puntos máximos
+
+Determina las medidas de rendimiento absoluto solicitadas para ambos escenarios —producción, tiempo en el sistema, utilización de cada recurso e inventario en espera— y las presenta con sus unidades.
+
+Compara los escenarios indicador por indicador a partir de sus intervalos de confianza al 95 %, estableciendo en cada caso si la diferencia observada puede atribuirse al azar y fundamentando ese juicio en el traslape o separación de los intervalos.
+
+Describe el papel de los números aleatorios comunes en la
+
+Determina las medidas de rendimiento de ambos escenarios y los compara a partir de sus intervalos de confianza, con errores menores de cálculo o describiendo de manera parcial el papel de los números aleatorios comunes.
+
+Determina las medidas de rendimiento de solo uno de los escenarios, o compara los escenarios únicamente a partir de sus medias, sin considerar los intervalos de confianza.
+
+No presenta la sección, o los resultados no corresponden a lo solicitado.
+
+## Página 8
+
+comparación de escenarios y explica por qué la comparación de medias sin sus intervalos resulta insuficiente.
+
+21 puntos 14 puntos 7 puntos 0 puntos
+
+Criterio 3 Descomposición del caso de manufactura y su relación con las medidas de rendimiento (IL
+
+5.2) 21 puntos máximos
+
+Descompone el caso identificando los elementos del sistema de manufactura que afectan los resultados de la simulación y describiendo cómo se presenta cada uno en el proceso analizado.
+
+Distingue, para cada elemento identificado, la medida o medidas de rendimiento sobre las que incide y el sentido de ese efecto.
+
+Determina el elemento que limita el desempeño en cada uno de los escenarios evaluados, respaldando su determinación con los datos de utilización disponibles.
+
+Descompone el caso identificando la mayoría de los elementos del sistema y las medidas de rendimiento asociadas, con imprecisiones menores en el sentido del efecto o en los datos con que respalda el elemento limitante.
+
+Identifica elementos del sistema de manera aislada, sin distinguir las medidas de rendimiento sobre las que incide cada uno, o determina el elemento limitante sin respaldarlo en los datos disponibles.
+
+No presenta la sección, o el análisis no corresponde a lo solicitado.
+
+21 puntos 14 puntos 7 puntos 0 puntos
+
+## Página 9
+
+Criterio 4 Aspectos formales del informe 12 puntos máximos
+
+El informe cumple con todos los aspectos formales solicitados:
+
+estructura completa según el apartado Aspectos Formales, formato de fuente e interlineado indicados, extensión requerida, citas y referencias en APA, ortografía y redacción académica adecuadas, nombre de archivo según el ejemplo entregado y entrega del archivo del modelo SIMIO con los experimentos configurados.
+
+El informe incumple uno o dos aspectos formales menores, sin afectar la comprensión del trabajo.
+
+El informe incumple varios aspectos formales, dificultando la lectura o comprensión del trabajo, u omite el archivo del modelo SIMIO.
+
+No entrega el informe, o este no cumple con los aspectos formales mínimos que permitan su revisión.
+
+12 puntos 8 puntos 4 puntos 0 puntos
