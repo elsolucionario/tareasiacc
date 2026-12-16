@@ -1,0 +1,119 @@
+## Página 1
+
+Interpretación de planos Semana 02
+
+TAREA
+
+## Página 2
+
+Interpretación de Planos
+
+1. Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la unidad. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta unidad.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible
+
+en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar
+
+en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en
+
+formato PDF.
+
+• Para la correcta evaluación de esta actividad, es obligatorio adjuntar el archivo
+
+desarrollado en AutoCAD (formato DWG). La ausencia de este archivo impedirá verificar la elaboración de los dibujos solicitados y afectará la evaluación de los indicadores asociados a representación gráfica y uso de herramientas CAD. No se considerarán como evidencia suficiente únicamente imágenes, capturas de pantalla o documentos que no incluyan el archivo editable generado en AutoCAD.
+
+## Página 3
+
+Interpretación de Planos
+
+2. Desarrollo de la actividad
+
+La empresa minera LCJ S.A. se encuentra desarrollando un proyecto de ampliación de su planta de procesamiento con el propósito de aumentar la capacidad de tratamiento de mineral y mejorar la eficiencia de sus operaciones. Como parte de esta iniciativa, se instalarán nuevos equipos de chancado, sistemas de bombeo, correas transportadoras, estanques de almacenamiento y redes de servicios industriales que deberán integrarse a la infraestructura existente.
+
+Para ejecutar las obras de manera segura y eficiente, el departamento de ingeniería ha elaborado una serie de planos técnicos que incluyen distribuciones generales de equipos, diagramas de proceso, detalles constructivos, esquemas de tuberías y representaciones de las nuevas instalaciones. Antes de iniciar la etapa de construcción y montaje, es necesario revisar la documentación gráfica para verificar la correcta ubicación de los equipos, la interpretación de la simbología utilizada, las dimensiones críticas y la coherencia entre las distintas representaciones técnicas.
+
+La compañía busca incorporar técnicos capaces de interpretar adecuadamente la documentación gráfica utilizada en minería, identificar símbolos y elementos presentes en los planos, comprender vistas y cortes de equipos industriales y elaborar representaciones básicas utilizando AutoCAD para apoyar tareas de revisión y coordinación técnica.
+
+Como integrante del equipo de apoyo de ingeniería, debes analizar la información técnica disponible y aplicar los principios de interpretación de planos para contribuir al desarrollo del proyecto.
+
+A partir de la situación descrita, responde las siguientes preguntas fundamentando adecuadamente cada una de tus respuestas.
+
+Pregunta 01
+
+Explique la importancia de la simbología en planos industriales y mencione al menos tres ejemplos de símbolos utilizados habitualmente en planos industriales.
+
+Pregunta 02
+
+Durante la revisión de la documentación técnica de la ampliación se observan diferentes representaciones de equipos industriales, tales como estanques, bombas y sistemas de transporte de mineral.
+
+• Describa cómo las vistas y cortes permiten interpretar un equipo industrial.
+
+## Página 4
+
+Interpretación de Planos
+
+Incluya:
+
+• Qué información proporciona una vista.
+
+• Qué información proporciona un corte.
+
+• La importancia de utilizar ambas representaciones para comprender completamente un
+
+equipo o instalación.
+
+Pregunta 03
+
+Como parte de las actividades de apoyo técnico, se solicita generar esquemas preliminares utilizando AutoCAD, el técnico debe utilizar distintos sistemas de coordenadas para construir lo solicitado, para ello:
+
+3.1 Explique las funciones básicas del entorno AutoCAD, mencionando al menos 3 acciones iniciales que un usuario debe conocer.
+
+3.2 Dibuja un hexágono utilizando coordenadas polares en AutoCAD. Indique los comandos y coordenadas principales que utilizaría.
+
+Pregunta 04
+
+Dibuje de forma manual o digital, la vista, sección y corte para la imagen que se presenta a continuación y utilice los principios básicos para acotar cada una de las imágenes.
+
+Ilustración 1: Pieza a dibujar
+
+Fuente: elaboración propia
+
+## Página 5
+
+Interpretación de Planos
+
+Indicadores de Evaluación
+
+Identifica la simbología, tipos de líneas y normas de representación presentes en planos técnicos de acuerdo con la normativa gráfica vigente.
+
+Reconoce vistas, cortes y secciones en planos técnicos considerando orientación, escala y correspondencia entre representaciones.
+
+Dibuja planos técnicos básicos mediante el uso de herramientas de dibujo y sistemas de coordenadas en AutoCAD.
+
+Representa vistas, cortes y secciones en planos aplicando simbología, tipos de línea y escalas normalizadas.

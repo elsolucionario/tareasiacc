@@ -59,6 +59,16 @@
       "ocr": ""
     }
   ],
+  "s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc": [
+    {
+      "src": "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/figura-4-1.jpg",
+      "page": 4,
+      "width": 438,
+      "height": 626,
+      "caption": "Fuente: elaboración propia",
+      "ocr": ""
+    }
+  ],
   "s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc": [
     {
       "src": "/assets/documents/s5-control-rmr-mrmr-gsi-caracterizacion-macizo-rocoso-geotecnia-iacc/figura-3-1.jpg",
@@ -165,6 +175,16 @@
       "height": 540,
       "caption": "Imagen 2: Representación estereográfica de las estructuras presentes en el talud.",
       "ocr": "Cara roca superior Superficie deslizamiento Ángulo fricción interna Inclinación reducida pendiente rocosa"
+    }
+  ],
+  "s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc": [
+    {
+      "src": "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/figura-3-1.jpg",
+      "page": 3,
+      "width": 1200,
+      "height": 851,
+      "caption": "Fuente: Elaboración propia",
+      "ocr": "COMPONENTE BASE SOPORTE VERSION UNIDADES MILÍMETROS ESCALA SISTEMA COORDENADAS VISTA FRONTAL LATERAL DERECHA PUNTO| DESCRIPCIÓN ESQUINA SUPERIOR PLACA INFERIOR IZQUIERDA diámetro del orificio central longitud total esquinas bloque INDICACIONES IMPORTANTES ISOMETRICA DIBUJAR ESPACIO MODELO Bit REAL UTILIZAR LAS VISTAS DIBUJADA’ EVES MUESTRA IMAGEN PROYECTO VB-01"
     }
   ],
   "s8-tarea-simbologia-arquitectonica-autocad-interpretacion-de-planos": [

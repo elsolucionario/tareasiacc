@@ -1,0 +1,249 @@
+## Página 1
+
+Interpretación de planos Semana 8
+
+TAREA
+
+## Página 2
+
+Interpretación de Planos
+
+1. Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la unidad. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta unidad.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible
+
+en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos
+
+virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar
+
+en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la
+
+semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea8) en
+
+formato PDF.
+
+• Entregue tres archivos: el informe de respuestas en PDF, el plano exportado desde
+
+AutoCAD en PDF y el dibujo editable en formato DWG. El archivo DWG es obligatorio para verificar la elaboración del dibujo y el uso de las herramientas CAD. Su ausencia afectará la evaluación de los indicadores asociados a representación gráfica y uso de herramientas CAD. Las imágenes o capturas de pantalla no sustituyen el archivo editable.
+
+## Página 3
+
+Interpretación de Planos
+
+2. Desarrollo de la actividad
+
+Usted se desempeña como dibujante técnico en una empresa dedicada a la fabricación de equipos y dispositivos para el montaje de componentes mecánicos en procesos industriales.
+
+La empresa se encuentra desarrollando un dispositivo de posicionamiento que será incorporado a una mesa de ensamblaje. Para su instalación, el área de ingeniería requiere fabricar una base de soporte provista de perforaciones de fijación y un bloque central elevado, cuya función será sostener y posicionar un elemento mecánico durante las operaciones de montaje.
+
+Antes de enviar la documentación al taller de fabricación, el jefe de ingeniería le solicita elaborar el plano digital del componente en AutoCAD, asegurando que cumpla con los estándares internos de representación técnica. Para ello, deberá preparar correctamente el archivo de trabajo, elaborar el dibujo del componente, representar sus perforaciones y detalles constructivos, comprobar la información gráfica, verificar dimensiones y coordenadas, organizar la presentación del plano y generar el archivo PDF que será utilizado durante el proceso de fabricación.
+
+Para desarrollar esta actividad, se entrega el plano de la base de soporte que deberá reproducir en AutoCAD. No es necesario dibujar la vista isométrica, ya que se presenta únicamente como referencia para facilitar la comprensión espacial del componente.
+
+Imagen 1: Imagen a Replicar en AutoCAD
+
+Fuente: Elaboración propia
+
+## Página 4
+
+Interpretación de Planos
+
+Propuesta de capas para elaborar en AutoCAD (opcional)
+
+Capa Color Uso CONTORNOS Celeste Aristas visibles del componente OCULTAS Rojo Aristas no visibles EJES Verde Centros y ejes de simetría COTAS Celeste Líneas y textos de acotación TEXTOS Blanco Títulos, notas e identificaciones AUXILIAR Amarillo Líneas temporales de construcción (si lo requiere) MARCO Blanco Marco y cuadro de rotulación De acuerdo con la situación expuesta anteriormente, responda las siguientes preguntas:
+
+Pregunta 1 Antes de comenzar el dibujo, prepare un archivo nuevo de AutoCAD considerando los requerimientos del proyecto.
+
+Configure:
+
+a) unidades de trabajo
+
+b) capas necesarias para el desarrollo del componente
+
+c) color y tipo de línea de cada capa
+
+d) referencias a objetos (OSNAP) que utilizará durante el dibujo Finalmente, explique la importancia de utilizar capas y referencias a objetos durante el desarrollo de planos técnicos.
+
+Evidencias que debe incorporar a la tarea:
+
+• Captura de pantalla de unidades
+
+• Captura de pantalla del Administrador de capas
+
+• Captura de pantalla de referencias a objetos
+
+• Explicación del paso a paso
+
+Pregunta 2 Utilizando el plano entregado por la empresa, reproduzca completamente el componente mecánico en AutoCAD (sin incluir la vista isométrica). Durante su elaboración deberá:
+
+a) utilizar herramientas de dibujo
+
+b) organizar cada elemento en la capa correspondiente
+
+c) incorporar los textos solicitados en el plano
+
+d) acotar completamente el componente siguiendo las dimensiones entregadas.
+
+e) Incluir borde de plano y cuadro de rotulación con sus datos
+
+## Página 5
+
+Interpretación de Planos
+
+Evidencias que debe incorporar en la tarea
+
+• Archivo DWG.
+
+• Captura del dibujo terminado.
+
+Pregunta 3 Antes de continuar con el desarrollo del proyecto, el supervisor le solicita comprobar que la información gráfica del componente sea consistente con el plano de referencia. Utilizando las herramientas disponibles en AutoCAD:
+
+a) compruebe dos dimensiones del componente mediante la herramienta de medición
+
+b) consulte las coordenadas X e Y de los dos puntos identificados como P1 y P2 en el plano de
+
+referencia y compruebe su correspondencia mediante capturas de pantalla
+
+c) compruebe que los elementos del dibujo se encuentren organizados en las capas
+
+correspondientes
+
+d) configure una vista que permita visualizar completamente el componente durante la
+
+revisión.
+
+Finalmente, explique cómo estas comprobaciones contribuyen a detectar errores durante el desarrollo del plano.
+
+Evidencias que debe incorporar en su tarea:
+
+• Capturas de pantalla de las mediciones.
+
+• Captura de pantalla de consulta de coordenadas.
+
+• Captura de pantalla de las capas.
+
+• Captura de pantalla de la vista configurada.
+
+Pregunta 4 Durante la revisión del proyecto, el proyectista requiere confirmar algunas dimensiones críticas del componente antes de aprobar su incorporación al conjunto general. Utilizando referencias a objetos y herramientas de medición de AutoCAD:
+
+a) determine el diámetro del orificio central del bloque, representado en la vista superior e
+
+identificado como M1
+
+b) determine la longitud total de la base en dirección horizontal, entre sus extremos exteriores,
+
+identificada como M2 en la vista superior; no mida únicamente el tramo recto comprendido entre los redondeos Para cada medición indique:
+
+a) referencia a objetos utilizada
+
+b) herramienta empleada
+
+c) resultado obtenido Evidencias que debe incorporar a la tarea
+
+• Tabla de resultados.
+
+• Capturas de pantalla de cada medición.
+
+## Página 6
+
+Interpretación de Planos
+
+Pregunta 5 El componente ha sido aprobado y debe enviarse al cliente para su revisión. Prepare el plano para su entrega.
+
+Configure:
+
+a) tamaño de hoja
+
+b) escala
+
+c) área de impresión
+
+d) vista previa.
+
+Finalmente, genere el archivo PDF del plano.
+
+Explique por qué la revisión de la vista previa constituye una buena práctica antes de exportar un plano.
+
+Evidencias que debe incorporar en su tarea:
+
+• Captura de pantalla de configuración de impresión.
+
+• Captura de pantalla de vista previa.
+
+• Archivo PDF.
+
+Pregunta 6 El plano será enviado al cliente para su fabricación. Como último paso del proceso, el jefe de ingeniería le solicita realizar una verificación técnica final, con el propósito de determinar si la documentación cumple los estándares de calidad establecidos por la empresa y puede ser liberada para su entrega. Realice una revisión integral del plano elaborado durante esta actividad. Para ello:
+
+a) verifique que el diámetro del orificio central (M1) y la longitud total de la base (M2), definidos
+
+en la pregunta 4, coincidan con las dimensiones del plano de referencia, utilizando las herramientas de medición de AutoCAD
+
+b) verifique la ubicación de los puntos señalados (P1 y P2) mediante la consulta de coordenadas
+
+c) verifique que la organización de las capas permita una correcta interpretación del plano y
+
+que todos los elementos gráficos se encuentren en la capa correspondiente
+
+d) verifique que la configuración de la vista permita visualizar adecuadamente el componente
+
+para su revisión Con base en la revisión realizada, elabore un Informe Técnico de Verificación (en la misma tarea), en el que:
+
+a) Indique si el plano cumple o no cumple con las condiciones para ser entregado al cliente
+
+b) Justifique técnicamente su decisión utilizando los resultados obtenidos durante la revisión.
+
+Si detectó inconsistencias, describa las correcciones que deberían realizarse antes de liberar el plano.
+
+Evidencias que debe incorporar en su tarea:
+
+• Capturas de pantalla de las verificaciones realizadas (mediciones, coordenadas, capas y
+
+vista).
+
+## Página 7
+
+Interpretación de Planos
+
+La tarea debe ser presentada como un informe técnico detallado, es decir, debe contar con la siguiente estructura:
+
+• Introducción
+
+• Desarrollo de la tarea
+
+• Conclusiones
+
+Indicadores de Evaluación
+
+Configura archivos de dibujo en AutoCAD estableciendo unidades, capas, propiedades y referencias a objetos.
+
+Dibuja piezas, recintos o componentes básicos mediante el uso de herramientas de dibujo, edición, textos y cotas.
+
+Comprueba información gráfica del plano mediante herramientas de medición, consulta de coordenadas, control de capas y configuración de vistas.
+
+Utiliza referencias a objetos y herramientas básicas de medición, verificando distancias y dimensiones dentro del plano.
+
+Organiza una vista simple para visualización o impresión en escala adecuada, generando un archivo digital básico
+
+Verifica información gráfica del plano mediante el uso de herramientas de medición, consulta de coordenadas, control de capas y configuración de vistas.

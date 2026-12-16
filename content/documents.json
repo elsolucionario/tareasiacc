@@ -1375,5 +1375,99 @@
     "images": [
       "/assets/imagenes/examen-calculo-de-varias-variables-divergencia-hessiana-derivada-direccional-trabajo-udla/imagen.webp"
     ]
+  },
+  {
+    "slug": "s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc",
+    "title": "Tarea Semana 2 Interpretación de Planos IACC (Set B): simbología industrial, vistas y cortes, hexágono con coordenadas polares en AutoCAD",
+    "description": "Tarea S2 Set B de Interpretación de Planos IACC: simbología en planos industriales de una planta minera, vistas y cortes, entorno AutoCAD y hexágono con coordenadas polares.",
+    "tags": [
+      "INTPL1204",
+      "Simbología industrial",
+      "Vistas y cortes",
+      "Coordenadas polares",
+      "AutoCAD"
+    ],
+    "institution": "iacc",
+    "course": "Interpretación de Planos",
+    "type": "Tarea",
+    "pages": 5,
+    "week": 2,
+    "date": "2026-12-15",
+    "pdf": "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/documento.pdf",
+    "cover": "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/pagina-1.jpg",
+      "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/pagina-2.jpg",
+      "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/pagina-3.jpg",
+      "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/pagina-4.jpg",
+      "/assets/documents/s2-tarea-set-b-simbologia-vistas-cortes-hexagono-coordenadas-polares-autocad-interpretacion-de-planos-iacc/pagina-5.jpg"
+    ]
+  },
+  {
+    "slug": "s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc",
+    "title": "Tarea Semana 5 Interpretación de Planos IACC (Set B): revisión del plano de una sala de bombeo y correcciones en AutoCAD",
+    "description": "Tarea S5 Set B de Interpretación de Planos IACC: revisión del plano de la sala de bombeo de Aqua Ingeniería, bomba, estanque y válvulas, y correcciones con comandos de AutoCAD.",
+    "tags": [
+      "INTPL1204",
+      "Sala de bombeo",
+      "Lectura de planos",
+      "Comandos AutoCAD",
+      "Capas"
+    ],
+    "institution": "iacc",
+    "course": "Interpretación de Planos",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 5,
+    "date": "2026-12-15",
+    "pdf": "/assets/documents/s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc/documento.pdf",
+    "cover": "/assets/documents/s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc/pagina-1.jpg",
+      "/assets/documents/s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc/pagina-2.jpg",
+      "/assets/documents/s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc/pagina-3.jpg",
+      "/assets/documents/s5-tarea-set-b-revision-plano-sala-de-bombeo-aqua-ingenieria-autocad-interpretacion-de-planos-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc",
+    "title": "Tarea Semana 8 Interpretación de Planos IACC (Set B): plano de una base de soporte en AutoCAD con capas, cotas, rotulación y PDF",
+    "description": "Tarea S8 Set B de Interpretación de Planos IACC: plano de una base de soporte en AutoCAD con capas, OSNAP, cotas, comprobación de coordenadas, rotulación y exportación a PDF.",
+    "tags": [
+      "INTPL1204",
+      "Dibujo mecánico",
+      "Capas y OSNAP",
+      "Acotación",
+      "AutoCAD"
+    ],
+    "institution": "iacc",
+    "course": "Interpretación de Planos",
+    "type": "Tarea",
+    "pages": 7,
+    "week": 8,
+    "date": "2026-12-15",
+    "pdf": "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-3.jpg",
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-4.jpg",
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-5.jpg",
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-6.jpg",
+      "/assets/documents/s8-tarea-set-b-plano-base-de-soporte-capas-osnap-cotas-rotulacion-autocad-interpretacion-de-planos-iacc/pagina-7.jpg"
+    ]
   }
 ]
