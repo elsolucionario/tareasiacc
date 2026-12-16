@@ -1,0 +1,121 @@
+## Página 1
+
+CIBERSEGURIDAD
+
+Evaluación 1
+
+## Página 2
+
+INSTRUCCIONES GENERALES
+
+Una vez realizada la lectura comprensiva de la unidad I del material de estudio, es fundamental la realización de este taller, el que tiene por objetivo medir la correcta
+
+internalización y aplicación de los conceptos abordados en las mencionadas unidades.
+
+Contenidos asociados:
+
+• Ciberseguridad e Información.
+
+El desarrollo de este trabajo es individual. Se sancionará el plagio.
+
+Instrucciones específicas Realizar cada una de las actividades en el orden que se presentan.
+
+Se solicita:
+
+Primera Etapa Una vez realizada la lectura comprensiva del material de estudio, debe desarrollar la presente actividad.
+
+Ha sido contactado por una organización, quien le ha solicitado efectuar un Diagnóstico relacionado con materias del ámbito de la Ciberseguridad.
+
+Uno de los primeros desafíos que se ha planteado, es conocer detalles de este organismo (puede ser público o privado, por ejemplo, una empresa o un Municipio):
+
+
+
+Esta actividad será evaluada por el profesor de la asignatura, por lo
+
+que se sugiere, para su realización, considerar los Criterios de
+
+Evaluación detallados al final de este documento.
+
+El puntaje total de este taller es de 100 puntos, y el puntaje mínimo
+
+de aprobación es de 60 puntos.
+
+
+
+## Página 3
+
+1.- Efectúe una descripción acabada de todas aquellas variables o materias que considere relevantes para dar inicio al proceso de diagnóstico. (a lo menos 5 variables)
+
+2.- Para un adecuado levantamiento de datos considere información de fuentes abiertas y cerradas, siendo posible, en el caso de un municipio, que se mencione la comuna en la cual desarrollará su trabajo (incorporen mapas, datos georeferenciados, estadísticas y todo lo que consideren relevante). Despliegue iniciativa en relación a las fuentes, utilizando información válida y relevante, la cual debe ser referenciada (ejemplo: I. Municipalidad de xxxx, Datos estadísticos …., etc.). (02 páginas). En este punto es importante que incorpore las características que tiene la organización que ha seleccionado (personal de planta que compone la organización, grupos de interés a quienes atiende).
+
+Nota: Esta Organización o Estamento del sector público, lo acompañará durante el desarrollo de todos los talleres de la Asignatura.
+
+Segunda Etapa
+
+3.- Una vez conocida la organización en la cual desarrollará su proceso de diagnóstico, identifique los activos de información:
+
+3.1.
+
+Señale el método utilizado para identificarlos, (a lo menos 06)
+
+3.2.
+
+Mencionen los antecedentes que solicitará a la organización para clasificar estos activos de información (ejemplo: Actualizada, Relevante, Oportuna). A lo menos 06 datos. En este punto es importante que señale porqué considera que es activos de información.
+
+3.3.
+
+Desarrolle un Inventario de activos de información, debiendo considerar los atributos descritos en el numeral 4.2 de semana 1.
+
+3.4.
+
+Finalmente, y ya en conocimiento pleno de la organización en la cual se encuentra desarrollando el proceso de diagnóstico, refiérase a las vulnerabilidades detectadas en los ámbitos de:
+
+a) Seguridad física
+
+b) Seguridad lógica
+
+c) Seguridad activa
+
+d) Seguridad pasiva (No más de 02 páginas)
+
+## Página 4
+
+FORMALIDADES DE ENTREGA
+
+• Tipo de letra: Arial 12
+
+• Interlineado: 1,15
+
+• Formato: Entrega del taller en archivo word
+
+• Subir archivo a la plataforma
+
+Criterios de Evaluación Puntaje
+
+Primera Etapa
+
+Efectúa una descripción acabada de aquellas variables relevantes para diagnóstico 10
+
+Considera información de fuentes abiertas y cerradas en la descripción 10
+
+Describe las características de la organización o estamento seleccionado.
+
+Segunda Etapa
+
+Indica el método para identificar los activos de información.
+
+Menciona los antecedentes que solicitará a la organización para clasificar los activos 10
+
+Desarrolla un Inventario de activos de información.
+
+Detecta vulnerabilidades en los ámbitos de la clasificación de la Ciberseguridad 15
+
+Analiza vulnerabilidades en los ámbitos de la clasificación de la Ciberseguridad 15
+
+Otros aspectos a evaluar del Trabajo
+
+Redacción y Ortografía 5
+
+Puntualidad en la entrega del trabajo 5
+
+Puntaje Total 100

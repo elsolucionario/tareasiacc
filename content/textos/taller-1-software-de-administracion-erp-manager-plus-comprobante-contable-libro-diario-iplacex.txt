@@ -1,0 +1,221 @@
+## Página 1
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+TALLER 1 / Evaluación Unidad N°1
+
+Nombre de la Unidad:
+
+PARÁMETROS DEL SISTEMA ERP
+
+Nombre de la Asignatura:
+
+SOFTWARE DE ADMINISTRACIÓN ERP
+
+## Página 2
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+Aprendizaje Esperado
+
+• Conocer el ingreso de plan de cuentas y tablas, para la operatividad en el sistema de los distintos módulos.
+
+• Ingresar tablas al sistema para su operatividad, en los distintos módulos que se aplican al proceso de negocio.
+
+En esta actividad lograrás operar software de contabilidad para ejecutar procesos administrativos, considerando parámetros necesarios y de estructura del negocio.
+
+INSTRUCCIONES GENERALES
+
+Una vez realizada la lectura comprensiva de la unidad I del material de estudio, es fundamental la realización de este taller, el que tiene por objetivo medir la correcta internalización y aplicación de los conceptos abordados en la mencionada unidad.
+
+El desarrollo de este trabajo es individual, no se permitirán entregas de talleres en duplas o en grupos
+
+CONTENIDOS ASOCIADOS AL TALLER:
+
+• Parámetros iniciales de software ERP.
+
+• Ingreso de plan de cuentas.
+
+• Ingreso de tablas al sistema.
+
+INSTRUCCIONES ESPECÍFICAS
+
+1. Desarrollar previamente la guía de ejercicios.
+
+2. Utilizar en todos los datos el usuario asignado.
+
+3. Revisar todos los parámetros creados en el sistema,
+
+según las actividades señaladas en la unidad.
+
+## Página 3
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+Se solicita:
+
+CASO DE ESTUDIO:
+
+Utiliza el software Manager+ para generar una entrada de diario transfiriendo fondos de tu cuenta bancaria actual a tu cuenta bancaria alternativa, para luego emitir los informes contables correspondientes.
+
+1. Transacción contable.
+
+Contabiliza ahora una transferencia de fondos por $5.000.000 desde la cuenta del Banco Santander al Banco Chile.
+
+En el menú de Finanzas, presiona Comprobantes:
+
+Presiona Ingresa los datos de cabecera del comprobante contable:
+
+• Tipo de contabilidad: Ambas
+
+• Tipo de comprobante: Ingreso
+
+• Unidad de negocio: SUCURSAL SDA4002-#-## según el curso al que corresponda y
+
+usuario.
+
+• Fecha contable: Fecha actual
+
+• Glosa: “Transferencia de fondos”
+
+## Página 4
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+Presiona En la siguiente pantalla debes agregar las líneas de detalle:
+
+Presiona Agregar línea de detalle.
+
+Ingresar los siguientes campos:
+
+## Página 5
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+• Cuenta contable: Banco Chile ##
+
+• Glosa: “Transferencia de fondos”
+
+• Debe: $5.000.000
+
+Luego
+
+Presiona
+
+Ingresa ahora la cuenta de contrapartida.
+
+## Página 6
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+• Cuenta contable: Banco Santander ##
+
+• Glosa: “Transferencia de fondos”
+
+• Haber: $5.000.000
+
+Luego
+
+## Página 7
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+Revisa tu comprobante y cuando estes seguro que todo está bien debes cambiar el estado a “Contabilizar”
+
+Esta acción permite registrar el comprobante en la contabilidad.
+
+Presiona CONFIRMAR.
+
+## Página 8
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+Descarga tu comprobante y súbelo en el aula virtual como evidencia de tu tarea.
+
+EVIDENCIA N°1
+
+## Página 9
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+2. Informes tributarios Para obtener informes vamos al menú Finanzas → Comprobantes → Informes tributarios
+
+Selecciona Libro diario, el periodo donde se contabilizó el comprobante y la Unidad de
+
+negocio que te corresponde y luego presionar
+
+Exporta en formato PDF tu informe
+
+Finalmente sube tu evidencia a la plataforma virtual.
+
+EVIDENCIA N°2
+
+## Página 10
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+FORMALIDADES
+
+• Subir archivos a la plataforma
+
+Información Importante
+
+Esta actividad será evaluada por el profesor de la asignatura,
+
+por lo que se sugiere, para su realización, considerar los Criterios de Evaluación detallados al final de este documento.
+
+El puntaje total de este taller es de 100 puntos, y el puntaje
+
+mínimo de aprobación es de 60 puntos.
+
+## Página 11
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
+
+Pauta de Evaluación
+
+Criterios de Evaluación Indicadores de Logro Puntaje
+
+El software de Contabilidad
+
+para realizar procesos contables es operado, considerando los parámetros
+
+necesarios y estructura
+
+empresaria
+
+Crea cuentas contables.
+
+Realiza comprobante de ingreso, de acuerdo con las instrucciones descritas.
+
+Emite libro diario, dejando las evidencias solicitadas.
+
+Puntaje Total 100
+
+## Página 12
+
+ADMINISTRACIÓN Y NEGOCIOS
+
+www.iplacex.cl
