@@ -1,0 +1,121 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 3
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+Situación problemática
+
+Actualmente te encuentras trabajando como Gerente Operativo, de la empresa Gas Chile C.A., tienes asignados dos becarios en tu departamento y tienen dudas referentes a los temas de Ciclos de potencia: gas, vapor y combinados.
+
+Como experto en el área debes darles una clase magistral a los estudiantes, con el propósito de que puedan comprender a cabalidad la temática y puedan desempeñarse de manera óptimas a nivel laboral.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Elabora una tabla comparativa entre los diferentes ciclos de potencia de gas, indicando: sus principales características, sus componentes (dispositivos) principales, los procesos que los componen, sus ventajas y desventajas, y un ejemplo de aplicación.
+
+Pregunta 2
+
+La relación de compresión de un ciclo de Otto de aire estándar es de 9,5. Antes del proceso de compresión isentrópica, el aire está a 100 kPa, 35 °C y ocupa un volumen de 600 cm3. La temperatura al final del proceso de expansión isentrópica es de 800 K.
+
+Usando valores de calores específicos a temperatura ambiente, determina:
+
+o La temperatura más alta y la presión más alta en el ciclo.
+
+o La cantidad de calor transferido al fluido de trabajo, en kJ.
+
+o La eficiencia térmica.
+
+o La presión media efectiva (PME).
+
+Pregunta 3
+
+En un Ciclo de Brayton ideal simple, que usa aire como fluido de trabajo, se tiene una relación de presiones de 12, una temperatura de entrada al compresor de 300 K y una temperatura de entrada
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+a la turbina de 1.000 K. Suponiendo calores específicos constantes a temperatura ambiente:
+
+Determina el flujo másico de aire necesario para obtener una producción neta de potencia de 70 MW, suponiendo que tanto el compresor como la turbina tienen una eficiencia isentrópica de: 1) 100% y 2) 85%.
+
+Pregunta 4
+
+Considera una planta termoeléctrica de vapor de agua que opera en el ciclo Rankine ideal con recalentamiento. La planta mantiene la caldera a 5000 kPa, la sección de recalentamiento a 1200 kPa t el condensador a 20 kPa. La calidad del vapor húmedo a la salida de ambas turbinas es del 96%.
+
+Determina la temperatura a la entrada de cada turbina y la eficiencia térmica del ciclo.
+
+Indicadores de Evaluación
+
+• Reconoce los ciclos de potencia: gas, vapor y combinados a partir de sus consideraciones
+
+básicas con la finalidad de aplicarlo en un contexto industrial.
+
+• Identifica los ciclos de Otto, Diesel, Stirling y Brayton a partir de su aplicabilidad para
+
+distinguir sus respectivas curvas adiabáticas.
+
+• Distingue el desempeño de los ciclos de potencia y sus aplicaciones para reconocer su
+
+eficiencia energética.
+
+• Realiza el cálculo de los diferentes ciclos de potencia de gas y de vapor considerando sus
+
+aplicaciones para su utilización en la industria.

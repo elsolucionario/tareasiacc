@@ -1,0 +1,105 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 3
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+Situación problemática
+
+Pedro Castillo es un reconocido millonario de Chile, actualmente quiere expandir sus negocios y tiene proyectada la creación de una empresa de botellas de plástico, por lo que se encuentra en la búsqueda de un experto en el área de termodinámica, para que le explique de forma clara los procesos químicos y de combustión.
+
+Decide ir a IACC para conocer estudiantes destacados en el tema, y te seleccionan a ti para cumplir ese requerimiento.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Si se quemara metano (CH4) con aire seco, y el análisis de los productos en base seca fuera de 5,20% de CO2, 0,33% de CO, 11,24% de O2 y 83,2 % de N2. Determina:
+
+o La relación aire-combustible o El porcentaje usado del aire teórico.
+
+Pregunta 2
+
+Si se quemara metano (CH4) con 300% de exceso de aire en un contenedor adiabático de volumen constante. Inicialmente, el aire y el metano están a 1 atm y 25 °C. Suponiendo combustión completa, determina la presión y la temperatura finales de los productos de combustión.
+
+Pregunta 3
+
+Si se quemara propano (C3H8) gaseoso en un proceso de flujo estacionario a presión constante a 100 kPa, con 200% de aire teórico. Durante el proceso de combustión, 90% del carbono en el combustible se convirtió en CO2 y 10% se convirtió en CO. Determina:
+
+o La ecuación de combustión balanceada o La temperatura de punto de rocío del producto, en °C
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+o La transferencia de calor de la cámara de combustible en kJ, después de que 100 kmol
+
+de combustible se queman cuando los reactivos entran a la cámara de combustión a 25 °C y los productos se enfrían a 25 °C.
+
+Indicadores de Evaluación
+
+• Reconoce las diferentes reacciones químicas y combustión, considerando los procesos de
+
+combustión, combustión teórica y real, entalpías de formación y combustión y temperatura de flama adiabática con la finalidad de determinar relaciones entre aire y combustible.
+
+• Distingue los sistemas reactivos de flujo estacionario y los sistemas de flujo cerrados a partir
+
+de su análisis y las leyes de la termodinámica con el objetivo balancear ecuaciones de reacción.
+
+• Identifica la temperatura de flama adiabática para mezclas reactivas considerando el análisis
+
+volumétrico con el fin de distinguir su aplicación en contextos industriales.

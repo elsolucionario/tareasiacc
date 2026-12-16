@@ -1,0 +1,143 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 3
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+Situación problemática
+
+Actualmente te encuentras postulándote para ingresar como coordinador de operaciones de una empresa de gas y vapores a nivel industrial. El objetivo de la organización es ser líder en el país en el área y referente para otras empresas. Muchos practicante y recién graduados postulan a “Vapor Sup” para ejercer sus profesiones, pero son pocos los que logran superar las pruebas de conocimientos que se requieren para trabajar en la compañía. Por lo tanto, debes estar preparado para quedar entre las opciones seleccionadas.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Se tiene una mezcla de gases en la cual todos los componentes tienen la misma masa, ¿serán idénticas todas las fracciones másicas? y ¿qué sucede con las fracciones molares? Argumenta tu respuesta.
+
+Pregunta 2
+
+Un recipiente rígido que contiene 2 kg de N2 a 25 °C y 550 kPa está conectado a otro recipiente rígido que contiene 4 kg de O2 a 25 °C y 150 kPa. Se abre la válvula que conecta los dos recipientes y se permite que los dos gases se mezclen. Si la temperatura final de la mezcla es de 25 °C, determina el volumen de cada recipiente y la presión final de la mezcla.
+
+Pregunta 3
+
+Si una mezcla de gases consiste en 5 kg de O2, 8 kg de N2 y 10 kg de CO2, determina:
+
+o La fracción másica de cada componente.
+
+o La fracción molar de cada componente.
+
+o La masa molar promedio y la constante del gas de la mezcla.
+
+Pregunta 4
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+Un sistema de acondicionamiento de aire opera a presión total de 1 atm y consiste en una sección de calentamiento y un humidificador que agrega vapor de agua saturado a 100 °C. El aire entra a la sección de calentamiento a 10 °C y 70% de humedad relativa, a razón de 35 m3 /min, y sale de la sección de humidificación a 20 °C y 60% de humedad relativa. Determina:
+
+o La temperatura y la humedad relativa del aire cuando sale de la sección de
+
+calentamiento.
+
+o La tasa de transferencia de calor en la sección de calentamiento.
+
+o El flujo de adición de agua al aire en la sección de humidificación.
+
+Pregunta 5
+
+El aire de un cuarto tiene una presión de 1 atm, una temperatura de bulbo seco de 24 °C y una temperatura de bulbo húmedo de 17 °C. Usando la carta psicrométrica, determine:
+
+o La humedad específica.
+
+o La entalpía, en kJ/kg aire seco.
+
+o La humedad relativa o La temperatura de punto de rocío y e. el volumen específico del aire, en m3 /kg aire
+
+seco.
+
+Para tu respuesta, incluya la determinación de las propiedades sobre la carta psicrométrica.
+
+## Página 4
+
+PAG. 4
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+Indicadores de Evaluación
+
+• Relaciona las diferentes mezclas de gases, gases- vapores y acondicionamiento de aire con la
+
+composición de una mezcla de gases para determinar cómo se afectan entre sí.
+
+• Reconoce el comportamiento P-v-T de las mezclas de gas para definir variables utilizando las
+
+leyes de Dalton y Amagat, con la finalidad de identificar las relaciones entre estas variables.
+
+• Examina las propiedades de mezclas de gases a partir de sus características para establecer
+
+su comportamiento en el sistema.
+
+• Realiza el cálculo de la humedad específica y relativa del aire atmosférico para determinar la
+
+temperatura del punto de rocío del aire atmosférico con el fin de obtener la saturación de agua de un ambiente.
+
+• Utiliza la carta psicrométrica como herramienta para determinar las propiedades del aire
+
+atmosférico con el propósito de estudiar cómo se comportan estas variables entre sí.

@@ -1694,5 +1694,242 @@
       "/assets/documents/taller-1-software-de-administracion-erp-manager-plus-comprobante-contable-libro-diario-iplacex/pagina-11.jpg",
       "/assets/documents/taller-1-software-de-administracion-erp-manager-plus-comprobante-contable-libro-diario-iplacex/pagina-12.jpg"
     ]
+  },
+  {
+    "slug": "s2-tarea-set-a-punto-critico-refrigerante-134a-tablas-de-propiedades-recipientes-de-aire-termodinamica-iacc",
+    "title": "S2 Tarea Set A de Termodinámica (IACC): punto crítico, tablas del refrigerante 134a y equilibrio de dos recipientes de aire",
+    "description": "Tarea de la semana 2 de Termodinámica IACC (Set A): punto crítico, líquido saturado y comprimido, tabla del refrigerante 134a y presión final de dos recipientes de aire.",
+    "tags": [
+      "Sustancias puras",
+      "Refrigerante 134a",
+      "Punto crítico",
+      "Gas ideal",
+      "Tablas de propiedades"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 2,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s2-tarea-set-a-punto-critico-refrigerante-134a-tablas-de-propiedades-recipientes-de-aire-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s2-tarea-set-a-punto-critico-refrigerante-134a-tablas-de-propiedades-recipientes-de-aire-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s2-tarea-set-a-punto-critico-refrigerante-134a-tablas-de-propiedades-recipientes-de-aire-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s2-tarea-set-a-punto-critico-refrigerante-134a-tablas-de-propiedades-recipientes-de-aire-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s2-tarea-set-a-punto-critico-refrigerante-134a-tablas-de-propiedades-recipientes-de-aire-termodinamica-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc",
+    "title": "S3 Tarea Set A de Termodinámica (IACC): primera ley, válvula de estrangulamiento, tobera e intercambiador de calor",
+    "description": "Tarea de la semana 3 de Termodinámica IACC (Set A): primera ley, energía de flujo, calefactor en ducto, estrangulamiento de vapor, tobera e intercambiador de calor.",
+    "tags": [
+      "Primera ley",
+      "Volumen de control",
+      "Tobera",
+      "Intercambiador de calor",
+      "Balance de energía"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 3,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc/pagina-3.jpg",
+      "/assets/documents/s3-tarea-set-a-primera-ley-estrangulamiento-tobera-intercambiador-de-calor-termodinamica-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s4-tarea-set-a-segunda-ley-bomba-de-calor-cop-acondicionador-entropia-turbina-termodinamica-iacc",
+    "title": "S4 Tarea Set A de Termodinámica (IACC): segunda ley, bomba de calor, COP de un acondicionador y generación de entropía",
+    "description": "Tarea de la semana 4 de Termodinámica IACC (Set A): eficiencia de plantas solares, bomba de calor, COP real y máximo con R-134a y entropía generada en una turbina.",
+    "tags": [
+      "Segunda ley",
+      "Bomba de calor",
+      "COP",
+      "Entropía",
+      "Carnot"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 4,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s4-tarea-set-a-segunda-ley-bomba-de-calor-cop-acondicionador-entropia-turbina-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s4-tarea-set-a-segunda-ley-bomba-de-calor-cop-acondicionador-entropia-turbina-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s4-tarea-set-a-segunda-ley-bomba-de-calor-cop-acondicionador-entropia-turbina-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s4-tarea-set-a-segunda-ley-bomba-de-calor-cop-acondicionador-entropia-turbina-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s4-tarea-set-a-segunda-ley-bomba-de-calor-cop-acondicionador-entropia-turbina-termodinamica-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s5-tarea-set-a-ciclos-de-potencia-otto-brayton-rankine-con-recalentamiento-termodinamica-iacc",
+    "title": "S5 Tarea Set A de Termodinámica (IACC): ciclos de potencia Otto, Brayton y Rankine con recalentamiento",
+    "description": "Tarea de la semana 5 de Termodinámica IACC (Set A): tabla comparativa de ciclos de gas, ciclo Otto, ciclo Brayton de 70 MW y Rankine ideal con recalentamiento.",
+    "tags": [
+      "Ciclo Otto",
+      "Ciclo Brayton",
+      "Ciclo Rankine",
+      "Ciclos de potencia",
+      "Eficiencia térmica"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 5,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s5-tarea-set-a-ciclos-de-potencia-otto-brayton-rankine-con-recalentamiento-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s5-tarea-set-a-ciclos-de-potencia-otto-brayton-rankine-con-recalentamiento-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s5-tarea-set-a-ciclos-de-potencia-otto-brayton-rankine-con-recalentamiento-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s5-tarea-set-a-ciclos-de-potencia-otto-brayton-rankine-con-recalentamiento-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s5-tarea-set-a-ciclos-de-potencia-otto-brayton-rankine-con-recalentamiento-termodinamica-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s6-tarea-set-a-ciclos-de-refrigeracion-compresion-de-vapor-r134a-cop-termodinamica-iacc",
+    "title": "S6 Tarea Set A de Termodinámica (IACC): ciclos de refrigeración por compresión de vapor con R-134a y COP",
+    "description": "Tarea de la semana 6 de Termodinámica IACC (Set A): Carnot invertido vs. compresión de vapor, refrigeración industrial, COP con R-134a y eficiencia del compresor.",
+    "tags": [
+      "Refrigeración",
+      "Compresión de vapor",
+      "Refrigerante 134a",
+      "COP",
+      "Diagrama T-s"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 6,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s6-tarea-set-a-ciclos-de-refrigeracion-compresion-de-vapor-r134a-cop-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-set-a-ciclos-de-refrigeracion-compresion-de-vapor-r134a-cop-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-set-a-ciclos-de-refrigeracion-compresion-de-vapor-r134a-cop-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-set-a-ciclos-de-refrigeracion-compresion-de-vapor-r134a-cop-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-set-a-ciclos-de-refrigeracion-compresion-de-vapor-r134a-cop-termodinamica-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc",
+    "title": "S7 Tarea Set A de Termodinámica (IACC): mezclas de gases, fracciones másicas y molares, acondicionamiento de aire y carta psicrométrica",
+    "description": "Tarea de la semana 7 de Termodinámica IACC (Set A): fracciones másicas y molares, mezcla de N2 y O2, calentamiento con humidificación y carta psicrométrica.",
+    "tags": [
+      "Mezclas de gases",
+      "Fracción molar",
+      "Psicrometría",
+      "Acondicionamiento de aire",
+      "Humedad relativa"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 7,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc/pagina-3.jpg",
+      "/assets/documents/s7-tarea-set-a-mezclas-de-gases-fracciones-molares-acondicionamiento-de-aire-psicrometria-termodinamica-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-set-a-combustion-metano-propano-relacion-aire-combustible-temperatura-de-flama-termodinamica-iacc",
+    "title": "S8 Tarea Set A de Termodinámica (IACC): combustión de metano y propano, relación aire-combustible y temperatura final",
+    "description": "Tarea de la semana 8 de Termodinámica IACC (Set A): combustión de metano y propano, relación aire-combustible, aire teórico, punto de rocío y calor transferido.",
+    "tags": [
+      "Combustión",
+      "Relación aire-combustible",
+      "Aire teórico",
+      "Metano",
+      "Propano"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 8,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s8-tarea-set-a-combustion-metano-propano-relacion-aire-combustible-temperatura-de-flama-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-a-combustion-metano-propano-relacion-aire-combustible-temperatura-de-flama-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-a-combustion-metano-propano-relacion-aire-combustible-temperatura-de-flama-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-a-combustion-metano-propano-relacion-aire-combustible-temperatura-de-flama-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-a-combustion-metano-propano-relacion-aire-combustible-temperatura-de-flama-termodinamica-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc",
+    "title": "Evaluación final S9 Set A de Termodinámica (IACC): propiedades del agua, turbina, refrigeración, ciclo combinado y psicrometría",
+    "description": "Evaluación final de Termodinámica IACC (Set A): tabla del agua, turbina con extracción, acondicionador con R-134a, ciclo combinado Brayton-Rankine y carta psicrométrica.",
+    "tags": [
+      "Evaluación final",
+      "Ciclo combinado",
+      "Turbina de vapor",
+      "Refrigeración",
+      "Psicrometría"
+    ],
+    "institution": "iacc",
+    "course": "Termodinámica",
+    "type": "Evaluación final",
+    "pages": 6,
+    "week": 9,
+    "date": "2026-12-16",
+    "pdf": "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/documento.pdf",
+    "cover": "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-1.jpg",
+      "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-2.jpg",
+      "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-3.jpg",
+      "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-4.jpg",
+      "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-5.jpg",
+      "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-6.jpg"
+    ]
   }
 ]

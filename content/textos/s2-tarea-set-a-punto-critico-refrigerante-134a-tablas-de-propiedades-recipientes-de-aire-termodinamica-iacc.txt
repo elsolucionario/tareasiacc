@@ -1,0 +1,119 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 1 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 1
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 1 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+En la actualidad te encuentras trabajando para la empresa TERMOCEL, encargada del suministro de energía en la región metropolitana de Santiago.
+
+En este momento te encuentras en un proceso de captación y adiestramiento de personal, y tus jefes te han pedido que pongas a prueba los conocimientos del nuevo personal a ser contratado por la empresa, para ello necesitas responder a una serie de planteamientos para demostrar que te encuentras preparado para aplicar la evaluación al nuevo ingreso.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Define con tus palabras:
+
+o ¿Qué es punto crítico? consiga en internet los valores de la temperatura crítica para
+
+tres sustancias diferentes o ¿Cuál es la diferencia entre líquido saturado y líquido comprimido?
+
+o Si aumenta la presión de una sustancia durante un proceso de ebullición ¿aumentará
+
+también la temperatura, o permanecerá constante?, ¿Por qué?
+
+o ¿Cambia hfg con la presión?, ¿Cómo cambia?
+
+Pregunta 2
+
+Utilizando las tablas de propiedades termodinámicas para el refrigerante 134a, completa la siguiente tabla:
+
+T (°C) P (kPa) v (m3/kg) Descripción de
+
+la fase
+
+-12 320
+
+30 0,0065
+
+550 Vapor
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 1 | TERMODINÁMICA
+
+IACC | 2026
+
+saturado
+
+60 600
+
+Pregunta 3
+
+Un recipiente de 1 m3 con aire a 25 °C y 500 kPa, se conecta con otro recipiente que contiene 5 kg de aire a 35 °C y 200 kPa, a través de una válvula. La válvula se abre y se deja que todo el sistema llegue al equilibrio térmico con los alrededores, que se encuentran a 20 °C. Determina el volumen del segundo recipiente y la presión final de equilibrio del aire.
+
+Indicadores de Evaluación
+
+• Identifica las propiedades y fases y procesos de las sustancias puras a partir del concepto de
+
+sustancia pura con el propósito de reconocer su comportamiento y cambios fisicoquímicos.
+
+• Reconoce el concepto de entalpía considerando sus estados de líquido saturado y de vapor
+
+saturado, mezcla saturada de líquido – vapor, vapor sobrecalentado y líquido comprimido, con la finalidad determinar sus efectos en la mezcla.
+
+• Distingue calor específico a partir de diferentes procesos y aplicaciones con la finalidad de
+
+identificar como afectan éstos.

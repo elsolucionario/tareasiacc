@@ -1,0 +1,259 @@
+## Página 1
+
+Información importante para desarrollar la Evaluación Final
+
+1. ¿Qué es la Evaluación Final?
+
+La Evaluación Final es una actividad que puede abordar contenidos cubiertos
+
+desde la semanal a la semana 8 y puede tener una o más preguntas, o también
+
+ejercicios prácticos. Las preguntas o ejercicios tienen por objetivo evaluar si cada
+
+estudiante ha comprendido y alcanzado los aprendizajes esperados de la
+
+asignatura.
+
+2.¿Por qué las instrucciones quedan visibles desde la semana 6?
+
+Debido a que la Evaluación Final es una actividad que tiene una gran importancia
+
+en la calificación final, sus instrucciones quedan visibles desde la semana 6, de
+
+manera que cada estudiante pueda leerlas y consultar a su docente sobre
+
+cualquier duda que tenga sobre ellas.
+
+IACC l 2026 1
+
+TERMODINÁMICA
+
+Evaluación Final
+
+Instrucciones
+
+## Página 2
+
+EVALUACIÓN FINAL | TERMODINÁMICA
+
+3.¿Puedo comenzar a desarrollar la Evaluación Final desde la semana 6?
+
+Sí. Cada estudiante puede comenzar tan pronto como lo desee. No tiene que
+
+esperar a que llegue la semana 9 para desarrollar la Evaluación Final, ya que en esta
+
+no hay contenidos, ni actividades evaluativas, pues está pensada para que el
+
+estudiante se dedique exclusivamente a terminar la Evaluación Final.
+
+4.¿Puedo entregar la Evaluación Final antes de la semana 9?
+
+No. Si por alguna razón el estudiantado termina la Evaluación Final antes de la semana
+
+9, deberá dejarla guardada en su computadora y esperar a que se active el enlace
+
+"Evaluación Final" para adjuntarla. Si se envía antes al equipo docente, por ejemplo,
+
+a través de un correo electrónico, no se considerará una entrega válida.
+
+5.¿Puedo atrasarme en la entrega de la Evaluación Final?
+
+No. El plazo de entrega de la Evaluación Final vence el último día de la semana 9, no
+
+pudiendo entregarse después del último día de clases. En otras palabras, no se
+
+aceptan evaluaciones finales atrasadas y si ello sucede será calificada como
+
+insuficiente.
+
+6.Si tengo dudas, ¿cómo puedo contactarme con mi docente?
+
+En la parte superior del aula virtual se ha habilitado un foro llamado "Foro Evaluación
+
+Final". Si el estudiantado tiene alguna consulta se le recomienda utilizar este foro para
+
+contactar a su docente. Cada estudiante está invitado a usar este recurso en lugar
+
+del correo electrónico, ya que su pregunta y la respuesta pueden ser muy útiles.
+
+IACC l 2026 2
+
+## Página 3
+
+EVALUACIÓN FINAL | TERMODINÁMICA
+
+Instrucciones de la Evaluación Final
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer
+
+lugar, encontrarás una situación problemática o caso relacionado con el mundo
+
+laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto
+
+tiene como propósito evidenciar el logro del aprendizaje propuesto para esta
+
+semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta
+
+disponible en el aula, la que contiene los indicadores de evaluación
+
+propuestos para esta unidad. Por ello, te invitamos a revisarla antes de
+
+comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los
+
+objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o
+
+complementaria de la asignatura, en otros textos o sitios web relacionados
+
+con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se
+
+deben señalar en la sección Referencias bibliográficas, ubicada al final de la
+
+Evaluación Final, pues esto da fundamento y veracidad a tu respuesta y
+
+forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el
+
+IACC l 2026 3
+
+## Página 4
+
+EVALUACIÓN FINAL | TERMODINÁMICA
+
+Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca
+
+Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción
+
+de la semana.
+
+• La Evaluación Final debe ser desarrollada en la plantilla establecida por IACC,
+
+disponible para ser descargada desde la plataforma de la asignatura junto a
+
+estas instrucciones.
+
+Elaboración de la Evaluación Final
+
+Pedro se encuentra próximo a finalizar la asignatura de termodinámica, pero necesita realizar un examen final donde demuestre los conocimientos adquiridos durante la materia. Sin embargo, tiene dudas en los contenidos y ha recurrido a ti como experto para que le brindes apoyo intelectual.
+
+Elabora con Pedro las siguientes actividades:
+
+1. Completa las celdas vacías de la siguiente tabla de propiedades para el agua utilizando las tablas de propiedades correspondientes. En la última columna, describe la condición del agua como líquido comprimido, mezcla saturada, vapor sobrecalentado, o información insuficiente si no se disponen de los datos suficientes para identificar el estado. En el caso que sea aplicable, indica la calidad de la mezcla.
+
+IACC l 2026 4
+
+Envía el documento creado con tu nombre y apellido
+
+{Nombre_Apellido_EvaluacionFinal} en formato PDF.
+
+## Página 5
+
+EVALUACIÓN FINAL | TERMODINÁMICA
+
+PRESIÓN
+
+(kPa)
+
+TEMPERATURA
+
+(°C)
+
+VOLUMEN ESPECÍFICO
+
+(m³/kg)
+
+ENTALPÍA
+
+(kJ/kg)
+
+DESCRIPCIÓN DE LA
+
+CONDICIÓN Y LA CALIDAD (SI APLICA)
+
+200 Vapor saturado
+
+- 1520
+
+101,42 100 x = 0,20
+
+3000 180
+
+450 300 Vapor sobrecalentado
+
+Tabla 1. Propiedades termodinámicas del agua.
+
+Fuente: elaboración propia.
+
+2. Entra vapor a una turbina de flujo uniforme con un flujo másico de 20 kg/s a 600 °C, 5 MPa, y una velocidad despreciable. El vapor se expande en la turbina hasta vapor saturado a 500 kPa, de donde 10 por ciento del vapor se extrae para algún otro uso. El resto del vapor continúa expandiéndose a la salida de la turbina, donde la presión es 10 kPa y la calidad es de 85 %. Si la turbina es adiabática, determina la tasa de trabajo realizado por el vapor durante este proceso.
+
+3. Se usa un acondicionador de aire con refrigerante 134a como fluido de trabajo para mantener un cuarto a 23 °C rechazando el calor de desecho al aire exterior a 37 °C. El cuarto gana calor a través de las paredes y las ventanas a razón de 250 kJ/min, mientras que el calor generado por la computadora, la TV y las luces es de 900 W. El refrigerante entra al compresor a 400 kPa como vapor saturado a razón de 100 L/min y sale a 1.200 kPa y 70 °C, determina:
+
+a) El coeficiente de desempeño (COP).
+
+b) El coeficiente de desempeño (COP) máximo.
+
+c) El requerimiento de potencia mínimo del compresor
+
+d) El flujo volumétrico mínimo del refrigerante en la entrada del compresor para
+
+las mismas condiciones de entrada y salida del compresor.
+
+4. Considera un ciclo combinado de potencia de gas/vapor. El ciclo de gas es un ciclo Brayton simple que tiene una relación de presiones de 7. El aire entra al compresor a 15 °C a razón de 10 kg/s, y a la turbina de gas a 950 °C. El ciclo de vapor es un ciclo Rankine con recalentamiento entre los límites de presión de 6 MPa y 10 kPa. El vapor de agua se calienta en el intercambiador de calor a razón de 1,15 kg/s por los gases de escape que salen de la turbina de gas, y los gases de escape salen del intercambiador de calor a 200 °C. El vapor sale de la turbina de alta presión a 1.0 MPa y se recalienta a 400 °C en el
+
+IACC l 2026 5
+
+## Página 6
+
+EVALUACIÓN FINAL | TERMODINÁMICA
+
+intercambiador de calor antes de que se expanda en la presión de baja presión.
+
+Suponiendo una eficiencia isentrópica de 80 % para todas las bombas, turbinas y compresor. Determina:
+
+a) El contenido de humedad a la salida de la turbina de baja presión.
+
+b) La temperatura del vapor a la entrada de la turbina de alta presión.
+
+c) La producción neta de potencia
+
+d) La eficiencia térmica de la planta combinada.
+
+5. Entra refrigerante 134a al compresor de un refrigerador a 100 kPa y 20 °C a un flujo másico de 0,5 m3 /min y sale a 0,8 MPa. La eficiencia isentrópica del compresor es de 78 %. El refrigerante entra a la válvula de estrangulación a 750 kPa y 26 °C y sale del evaporador como vapor saturado a -26 °C, determina:
+
+a) La entrada de potencia al compresor.
+
+b) La tasa de remoción de calor del espacio refrigerado.
+
+c) La caída de presión y la tasa de ganancia de calor en la línea entre el
+
+evaporador y el compresor.
+
+6. El aire de una habitación se encuentra a una presión de 1 atmósfera, una temperatura de bulbo seco de 24°C y una temperatura de bulbo húmedo de 17°C. Utilizando la carta psicrométrica determine: la humedad específica, la humedad relativa, la entalpía, la temperatura en el punto de rocío y el volumen específico del aire en m3/kg de aire seco.
+
+Indicadores de Evaluación
+
+• Identifica las propiedades y fases y procesos de las sustancias puras a partir del concepto de sustancia pura con el propósito de reconocer su comportamiento y cambios fisicoquímicos.
+
+• Identifica la primera ley de la termodinámica tomando en consideración los principios de conservación de masa y el balance de energía para sistemas cerrados para reconocer su comportamiento.
+
+• Asocia la segunda ley de la termodinámica con la conservación de energía con la finalidad de determinar la eficiencia térmica en máquinas específicas.
+
+• Distingue el desempeño de los ciclos de potencia y sus aplicaciones para reconocer su eficiencia energética.
+
+• Vincula los ciclos de refrigeración con el coeficiente de desempeño con el propósito de identificar el desempeño de refrigeradores y bombas de calor.
+
+• Examina las propiedades de mezclas de gases a partir de sus características para establecer su comportamiento en el sistema.
+
+IACC l 2026 6

@@ -1,0 +1,111 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 3
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+Situación problemática
+
+Ramiro es estudiante de último semestre de Ingeniería Industrial, y quiere realizar una investigación científica para explicar los sistemas de refrigeración y sus ciclos. Sin embargo, presenta algunas dudas que le gustaría aclarar antes de proseguir con su investigación. Tomando en cuenta que fuiste su profesor en la materia de termodinámica, te ha solicitado asesorías en estos temas.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Compara los procesos entre el ciclo invertido de Carnot y los ciclos ideales y reales de compresión de vapor. Señala similitudes y diferencias entre ellos y explica brevemente las causas de esas diferencias.
+
+Pregunta 2
+
+Realiza una búsqueda en internet e identifica dos sistemas comerciales de refrigeración para uso industrial, compara sus componentes, desempeño y tipo de refrigerante utilizado. Indica cuáles criterios se tomaron en cuenta para definir el uso de ese refrigerante.
+
+Pregunta 3
+
+Un ciclo ideal de refrigeración por compresión de vapor que usa refrigerante 134a como fluido de trabajo mantiene un condensador a 1.000 kPa y el evaporador a 4 °C. Determina el COP de este sistema y la cantidad de potencia necesaria para proporcionar una carga de enfriamiento de 400 kW.
+
+Pregunta 4
+
+Entra refrigerante 134a al compresor de un refrigerador como vapor sobrecalentado a 0,20 MPa y - 5 °C a un flujo másico de 0,7 kg/s, y sale a 1,2 MPa y 70 °C. El refrigerante se enfría en el condensador a 44 °C y 1,15 MPa, y se estrangula a 0,2 MPa. Despreciando cualquier transferencia de calor y cualquier caída de presión en las líneas de conexión entre los componentes, muestra el ciclo en un diagrama T-s con respecto a las líneas de saturación, y determina:
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 3 | TERMODINÁMICA
+
+IACC | 2026
+
+o La tasa de remoción de calor del espacio refrigerado y la entrada de potencia al
+
+compresor.
+
+o La eficiencia isentrópica del compresor.
+
+o El COP del refrigerador.
+
+Indicadores de Evaluación
+
+• Vincula los ciclos de refrigeración con el coeficiente de desempeño con el propósito de
+
+identificar el desempeño de refrigeradores y bombas de calor.
+
+• Relaciona el ciclo ideal de refrigeración por compresión de vapor con ciclo el real de
+
+refrigeración por compresión de vapor para identificar la diferencia entre ellos.
+
+• Distingue los factores relevantes para la selección del refrigerante adecuado considerando
+
+sus características, con la finalidad de utilizarlo en el contexto industrial.
+
+• Compara los tipos de sistemas de refrigeración a partir de sus aplicaciones con la finalidad de
+
+identificar su utilidad en el contexto industrial.

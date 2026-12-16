@@ -1,0 +1,113 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 2
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+Situación problemática
+
+Juan se encuentra cursando su último semestre en la carrera de ingeniería industrial, pero, para dar feliz término a sus estudios, requiere presentar un trabajo especial de grado sobre un tema en particular, durante sus estudios sentía especial interés sobre los temas de energía térmica, proceso reversibles e irreversibles, entre otros.
+
+Para la realización de su investigación requiere de un tutor especializado en el tema, y dentro de los especialistas de la universidad te encuentras tú. En consecuencia, has sido designado por la institución para que brindes apoyo y asesorías a Juan para que realice su estudio.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Considera dos plantas eléctricas reales que operan con energía solar. Una planta recibe energía de un estanque solar a 80 °C, y la otra la recibe de colectores concentradores que elevan la temperatura del agua a 600 °C. ¿Cuál de estas plantas eléctricas tendrá una eficiencia más alta? Explica.
+
+Pregunta 2
+
+Se usa una bomba de calor para mantener una casa a una temperatura constante de 23°C. La casa pierde calor hacia el aire exterior a través de las paredes y las ventanas a una tasa de 85,000 kJ/h, mientras que la energía generada dentro de la casa por las personas, las luces y los aparatos domésticos es de 4,000 kJ/h. Para un COP de 3,2, determina la potencia necesaria para la operación de bomba de calor.
+
+Pregunta 3
+
+Se usa un acondicionador de aire con refrigerante 134a como fluido de trabajo para mantener un dormitorio a 23 °C, rechazando el calor de desecho al aire exterior a 37 °C. El cuarto gana calor a través de las paredes y las ventanas a razón de 250 kJ/min, mientras que el calor generado por la computadora, la TV y las luces es de 900 W. El refrigerante entra al compresor a 400 kPa como vapor saturado a razón de 100 L/min y sale a 1.200 kPa y 70 °C. Determina:
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
+
+o El COP real.
+
+o El COP máximo.
+
+o El flujo volumétrico mínimo del refrigerante en la entrada del compresor para las
+
+mismas condiciones de entrada y salida del compresor.
+
+Pregunta 4
+
+Se expande vapor de agua de una manera estacionaria en una turbina a un flujo másico de 40.000 kg/h, entrando a 8 MPa y 500 °C y saliendo a 40 kPa como vapor saturado. Si la potencia generada por la turbina es de 8,2 MW, Determina la tasa de generación de entropía para este proceso, suponiendo que el medio ambiente está a 25 °C.
+
+Indicadores de Evaluación
+
+• Asocia la segunda ley de la termodinámica con la conservación de energía con la finalidad de
+
+determinar la eficiencia térmica en máquinas de uso industrial.
+
+• Reconoce el ciclo ideal de Carnot considerando su extensión a máquinas térmicas con el
+
+propósito de distinguir las transformaciones isotérmicas y adiabáticas en el sistema.
+
+• Utiliza la segunda ley de la termodinámica en ciclos y dispositivos cíclicos para definir la
+
+reversibilidad de los sistemas.
+
+• Determina el trabajo necesario de una máquina térmica ejecutando los cálculos
+
+correspondientes a los diferentes procesos y cambios térmicos considerando la entropía con la finalidad de definir parámetros eficiencias térmicas.

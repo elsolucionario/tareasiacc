@@ -1,0 +1,141 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta disponible en
+
+el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los objetos virtuales
+
+de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se deben señalar en
+
+la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el Manual sobre
+
+Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción de la semana.
+
+Tarea
+
+UNIDAD 2
+
+TERMODINÁMICA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible para ser
+
+descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea1) en formato PDF.
+
+Desarrollo de la actividad
+
+Actualmente, te encuentras trabajando en una empresa transnacional de servicios eléctricos y unos clientes tienen dificultades para comprender de qué se tratan las propiedades de sustancias puras.
+
+Estos han solicitado al dueño de la compañía una asesoría que los ayude a comprender sobre el tema.
+
+El Sr. José López te ha solicitado que realices un proceso de formación referente a sustancias puras para que los clientes estén informados y se sientan en confianza con la organización. Sin embargo, antes de presentar los contenidos a los clientes, debes realizar una presentación a la gerencia general para demostrar tus conocimientos en el área.
+
+A continuación, completa las siguientes actividades/responde las siguientes preguntas:
+
+Pregunta 1
+
+Elabora las siguientes actividades a partir de lo comprendido en la ley de termodinámica:
+
+o Señala dos enunciados de la 1ra Ley de la termodinámica e indica cómo se relacionan
+
+entre sí.
+
+o La energía cinética de un fluido aumenta a medida que se acelera en una tobera
+
+diabética. ¿De dónde procede esa energía cinética?
+
+o ¿Qué es energía de flujo?, ¿Poseen energía de flujo los fluidos en reposo?
+
+o Una casa tiene un sistema eléctrico de calefacción, formado por un ventilador de 300
+
+W de potencia y un elemento calefactor de resistencia eléctrica, colocados en un ducto. Por el ducto pasa constantemente aire a un flujo de 0.6 kg/s y su temperatura aumenta 7 °C. La tasa de pérdida de calor del aire en el ducto se estima en 300 W.
+
+Determina la potencia del elemento calefactor de resistencia eléctrica.
+
+Pregunta 2
+
+Realiza las siguientes actividades a partir de lo estudiado y comprendido por la formulación de volumen de control:
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
+
+o Se estrangula vapor de agua a través de una válvula bien aislada, de 8 MPa y 350 °C
+
+hasta 2 MPa. Determina la temperatura final del vapor.
+
+o A una tobera entra aire constantemente a 300 kPa, 200 °C y 45 m/s, y sale a 100 kPa
+
+y 180 m/s. El área de entrada de la tobera es de 110 cm2. A partir de estos datos calcula:
+
+▪ El flujo másico por la tobera.
+
+▪ La temperatura del aire a la salida y ▪ El área de salida de la tobera.
+
+Pregunta 3
+
+Realiza las siguientes actividades a partir de lo estudiado en análisis de masa y energía de volumen de control:
+
+o Un intercambiador de calor de tubos concéntricos con pared delgada, de contraflujo,
+
+se usa para enfriar aceite (cp = 2,20 kJ/kg · °C) de 150 °C a 40 °C, a un caudal de 2 kg/s, utilizando agua (cp = 4,18 kJ/kg · °C), que entra a 22 °C, a un caudal de 1,5 kg/s.
+
+Determina:
+
+▪ La tasa de transferencia de calor en el intercambiador y ▪ La temperatura de salida del agua.
+
+Indicadores de Evaluación
+
+• Identifica la primera ley de la termodinámica tomando en consideración los principios de
+
+conservación de masa y el balance de energía para sistemas cerrados para reconocer su comportamiento.
+
+• Reconoce los parámetros para la formulación del volumen de control a partir de sus
+
+características con la finalidad identificar sus impactos en el proceso.
+
+• Utiliza el análisis de masa y energía de volúmenes de control considerando flujos, balances,
+
+trabajo y energía de un fluido en movimiento, análisis de energía de sistemas de flujo estacionario para definir los dispositivos de ingeniería de flujo estacionario aplicables en diferentes casos.
+
+## Página 4
+
+PAG. 4
+
+TAREA UNIDAD 2 | TERMODINÁMICA
+
+IACC | 2026
