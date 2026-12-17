@@ -1931,5 +1931,67 @@
       "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-5.jpg",
       "/assets/documents/s9-evaluacion-final-set-a-turbina-refrigeracion-ciclo-combinado-psicrometria-termodinamica-iacc/pagina-6.jpg"
     ]
+  },
+  {
+    "slug": "s8-tarea-set-a-seguridad-minera-ds-132-iper-epp-plan-de-emergencia-operaciones-unitarias-iacc",
+    "title": "S8 Tarea Set A de Operaciones Unitarias y Servicios Mina (IACC): D.S. 132, IPER, EPP y plan de emergencia en mina subterránea",
+    "description": "Tarea de la semana 8 de Operaciones Unitarias y Servicios Mina IACC (Set A): D.S. 132, IPER de cuatro peligros, EPP, trabajo seguro y emergencias en mina.",
+    "tags": [
+      "Seguridad minera",
+      "D.S. 132",
+      "IPER",
+      "EPP",
+      "Plan de emergencia"
+    ],
+    "institution": "iacc",
+    "course": "Operaciones Unitarias y Servicios Mina",
+    "type": "Tarea",
+    "pages": 3,
+    "week": 8,
+    "date": "2026-12-17",
+    "pdf": "/assets/documents/s8-tarea-set-a-seguridad-minera-ds-132-iper-epp-plan-de-emergencia-operaciones-unitarias-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-a-seguridad-minera-ds-132-iper-epp-plan-de-emergencia-operaciones-unitarias-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-a-seguridad-minera-ds-132-iper-epp-plan-de-emergencia-operaciones-unitarias-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-a-seguridad-minera-ds-132-iper-epp-plan-de-emergencia-operaciones-unitarias-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-a-seguridad-minera-ds-132-iper-epp-plan-de-emergencia-operaciones-unitarias-iacc/pagina-3.jpg"
+    ]
+  },
+  {
+    "slug": "s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc",
+    "title": "S8 Tarea Set D de Interpretación de Planos (IACC): soporte con poste y placa en AutoCAD, capas, OSNAP, mediciones y PDF",
+    "description": "Tarea de la semana 8 de Interpretación de Planos IACC (Set D): soporte con poste y placa en AutoCAD, capas, OSNAP, coordenadas, mediciones y plano en PDF.",
+    "tags": [
+      "AutoCAD",
+      "Capas",
+      "OSNAP",
+      "Acotación",
+      "Plano en PDF"
+    ],
+    "institution": "iacc",
+    "course": "Interpretación de Planos",
+    "type": "Tarea",
+    "pages": 7,
+    "week": 8,
+    "date": "2026-12-17",
+    "pdf": "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-3.jpg",
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-4.jpg",
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-5.jpg",
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-6.jpg",
+      "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-7.jpg"
+    ]
   }
 ]
