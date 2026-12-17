@@ -1993,5 +1993,39 @@
       "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-6.jpg",
       "/assets/documents/s8-tarea-set-d-soporte-con-poste-y-placa-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-7.jpg"
     ]
+  },
+  {
+    "slug": "s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc",
+    "title": "S8 Tarea Set A de Interpretación de Planos (IACC): escuadra de montaje en AutoCAD, capas, OSNAP, mediciones y PDF",
+    "description": "Tarea de la semana 8 de Interpretación de Planos IACC (Set A): escuadra de montaje en AutoCAD, capas, OSNAP, coordenadas, mediciones y plano en PDF.",
+    "tags": [
+      "AutoCAD",
+      "Capas",
+      "OSNAP",
+      "Acotación",
+      "Plano en PDF"
+    ],
+    "institution": "iacc",
+    "course": "Interpretación de Planos",
+    "type": "Tarea",
+    "pages": 8,
+    "week": 8,
+    "date": "2026-12-17",
+    "pdf": "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-3.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-4.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-5.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-6.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-7.jpg",
+      "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-8.jpg"
+    ]
   }
 ]
