@@ -1,0 +1,281 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 3 | METROLOGÍA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la semana. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta
+
+disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los
+
+objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se
+
+deben señalar en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+Tarea
+
+UNIDAD 3
+
+METROLOGÍA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 3 | METROLOGÍA
+
+IACC | 2026
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el
+
+Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas a tu docente en el Foro de Interacción
+
+de la semana.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible
+
+para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Unidad3) en formato PDF.
+
+Desarrollo de la actividad
+
+La planta de proceso opera la bomba centrífuga B-204. Durante una ronda programada, el personal técnico en metrología registra variables de la bomba y revisa las condiciones de control de los instrumentos empleados (identificación, estado, vigencia, cero, condición de uso y registro). El área de calidad necesita saber qué mediciones pueden respaldar decisiones y cuáles requieren verificación adicional antes de utilizarse.
+
+Los antecedentes disponibles de la ronda son los siguientes.
+
+Tabla 1. Datos registrados en la ronda de la bomba B-204
+
+Variable Lectura Referencia de
+
+comparación
+
+Instrumento y antecedentes
+
+de control
+
+Presión de descarga 6,8 bar Valor nominal: 6,0 bar;
+
+desviaciones límite: ±0,5
+
+bar
+
+Manómetro M-08; tag legible y
+
+coincidente; calibración
+
+vigente
+
+Presión auxiliar 6,2 bar Valor nominal: 6,0 bar;
+
+desviaciones límite: ±0,5
+
+bar
+
+Panel de operación y hoja de
+
+ronda
+
+Temperatura superficial 92 No consignada Registro de ronda
+
+Condiciones de control del manómetro M-08 (presión de descarga):
+
+• Identificación: tag legible y coincidente con el registro.
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 3 | METROLOGÍA
+
+IACC | 2026
+
+• Estado físico o funcional: sin daño, limpio y funcional.
+
+• Rango: 0 bar a 10 bar; resolución: 0,1 bar.
+
+• Vigencia: calibración vigente.
+
+• Cero: puesta a cero comprobada.
+
+• Condición de uso: bomba en carga estable.
+
+• Registro: completo, con los antecedentes de la medición (identificación,
+
+condición de uso, referencia y responsable).
+
+Registros de la presión auxiliar:
+
+• Panel de operación: 6,2 bar.
+
+• Hoja de ronda: 6,2 bar.
+
+Registro de la temperatura superficial (dato de la ronda):
+
+Campo Estado en el
+
+registro
+
+Valor 92
+
+Unidad No consignada
+
+Referencia No consignada
+
+Instrumento (identificación del
+
+termómetro)
+
+Faltante
+
+Estado del instrumento Faltante
+
+Condición de uso No consignada
+
+Responsable No consignado
+
+En el registro están faltantes la unidad, la referencia de comparación, la identificación del termómetro, los antecedentes sobre su estado o aptitud, la condición de uso y la persona responsable. Ninguno de estos antecedentes debe completarse por suposición.
+
+A continuación, responde las siguientes preguntas:
+
+1. Contexto del caso laboral: Antes de interpretar la presión de descarga registrada con el manómetro M-08, se deben revisar las condiciones de control metrológico del instrumento.
+
+## Página 4
+
+PAG. 4
+
+TAREA UNIDAD 3 | METROLOGÍA
+
+IACC | 2026
+
+Revisa, de manera conjunta, las condiciones de control metrológico del manómetro M- 08 considerando al menos los siguientes criterios:
+
+1. Identificación del instrumento y su correspondencia con el registro.
+
+2. Estado físico o funcional.
+
+3. Adecuación del rango y de la resolución para la magnitud y los límites derivados de
+
+la especificación evaluada.
+
+4. Vigencia o control.
+
+5. Cero o referencia inicial cuando corresponda.
+
+6. Condición de uso.
+
+7. Consistencia y trazabilidad documental del registro.
+
+Concluye con un veredicto de aptitud del instrumento, fundamentado en los criterios revisados, indicando si la evidencia disponible permite utilizar el manómetro M-08 para respaldar la medición. En esta pregunta no se solicita determinar la conformidad del producto o del proceso.
+
+2. Contexto del caso laboral: La presión auxiliar de la bomba B-204 se registra en el panel de operación y en la hoja de ronda, ambas bajo la condición de bomba en carga estable. Los antecedentes no identifican el punto de medición de la presión auxiliar. La referencia de comparación corresponde a un valor nominal de 6,0 bar con desviaciones límite de ±0,5 bar.
+
+Contrasta el resultado de medición de la presión auxiliar. Para ello:
+
+1. Identifica el valor medido, su unidad y la referencia utilizada.
+
+2. Calcula los límites inferior y superior del intervalo admisible.
+
+3. Compara el valor medido con esos límites.
+
+4. Revisa la coherencia técnica entre la lectura del panel de operación y la hoja de
+
+ronda considerando la unidad y la condición de uso; indica si los antecedentes permiten confirmar el mismo punto de medición y, si no lo permiten, declara esa limitación.
+
+5. Entrega una interpretación técnica limitada al dato disponible.
+
+3. Contexto del caso laboral: La presión de descarga de la bomba B-204 se registró con el manómetro M-08, cuyo tag es legible y coincidente con el registro y cuya calibración está vigente; el registro es completo. La referencia de comparación corresponde a un valor nominal de 6,0 bar con desviaciones límite de ±0,5 bar.
+
+## Página 5
+
+PAG. 5
+
+TAREA UNIDAD 3 | METROLOGÍA
+
+IACC | 2026
+
+Para este caso, la regla de decisión aplicable está documentada y permite realizar la clasificación mediante comparación con los límites especificados cuando la aptitud del instrumento y la integridad del registro son suficientes.
+
+Analiza la conformidad del resultado de medición de la presión de descarga. Para ello:
+
+1. Calcula los límites del intervalo admisible.
+
+2. Compara el valor medido con esos límites.
+
+3. Determina la clasificación del resultado según los criterios de conformidad
+
+definidos en los contenidos de la semana 8.
+
+4. Selecciona la acción o combinación de acciones iniciales técnicamente
+
+fundada, según las acciones básicas definidas en los contenidos de la semana 8 y el procedimiento aplicable. Si propones un ajuste, especifica que corresponde al proceso o al equipo y que su efecto debe comprobarse mediante una nueva medición. Considera además las medidas preventivas establecidas por la organización cuando el riesgo lo requiera.
+
+5. Justifica tu decisión considerando el valor medido, los límites del intervalo
+
+admisible y la calidad de la evidencia disponible (aptitud del instrumento e integridad del registro).
+
+4. Contexto del caso laboral: El registro de ronda de la bomba B-204 conserva las variables registradas. El dato de temperatura superficial aparece en el registro con el valor 92; faltan la identificación del termómetro (instrumento) y su estado, y no se consignan la unidad, la referencia, la condición de uso ni la persona responsable.
+
+Examina el registro de ronda de la bomba B-204. Para ello:
+
+1. Identifica los campos presentes en el registro y los campos faltantes del
+
+dato de temperatura superficial.
+
+2. Evalúa la trazabilidad documental y el control de la información del dato de
+
+temperatura superficial.
+
+3. Propón la decisión y el seguimiento requerido frente a la deficiencia
+
+identificada.
+
+4. Explica cómo esa deficiencia del registro puede afectar al menos dos de los
+
+siguientes ámbitos: continuidad operacional, seguridad y calidad industrial.
+
+Puedes complementar el análisis con efectos sobre mantenimiento u operaciones.
+
+No completes los datos faltantes por suposición; declara la información que se requeriría para reconstruir la medición.
+
+## Página 6
+
+PAG. 6
+
+TAREA UNIDAD 3 | METROLOGÍA
+
+IACC | 2026
+
+Indicadores de Evaluación
+
+• Revisa condiciones de control metrológico, a partir del estado del instrumento,
+
+la identificación del equipo, la condición de uso y la consistencia y trazabilidad del registro.
+
+• Contrasta resultados de medición en procesos industriales, según valores
+
+medidos, valores de referencia, tolerancias y la coherencia técnica entre lecturas y registros.
+
+• Analiza la conformidad de resultados de medición, según criterios de
+
+aceptación, rechazo o ajuste en conformidad con las especificaciones, tolerancias y desviaciones observadas.
+
+• Examina registros metrológicos de uso técnico, según la trazabilidad, control de
+
+la información y su impacto en la continuidad operacional, seguridad y calidad industrial.

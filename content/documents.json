@@ -2027,5 +2027,37 @@
       "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-7.jpg",
       "/assets/documents/s8-tarea-set-a-escuadra-de-montaje-capas-osnap-mediciones-pdf-autocad-interpretacion-de-planos-iacc/pagina-8.jpg"
     ]
+  },
+  {
+    "slug": "s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc",
+    "title": "S8 Tarea Set A de Metrología (IACC): control metrológico de un manómetro, regla de decisión y trazabilidad en bomba centrífuga",
+    "description": "Tarea de la semana 8 de Metrología IACC (Set A): control metrológico del manómetro de la bomba B-204, contraste con tolerancias, regla de decisión y trazabilidad.",
+    "tags": [
+      "Control metrológico",
+      "Calibración",
+      "Tolerancias",
+      "Regla de decisión",
+      "Trazabilidad"
+    ],
+    "institution": "iacc",
+    "course": "Metrología",
+    "type": "Tarea",
+    "pages": 6,
+    "week": 8,
+    "date": "2026-12-20",
+    "pdf": "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/documento.pdf",
+    "cover": "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-1.jpg",
+      "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-2.jpg",
+      "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-3.jpg",
+      "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-4.jpg",
+      "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-5.jpg",
+      "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-6.jpg"
+    ]
   }
 ]
