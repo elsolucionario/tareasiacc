@@ -2059,5 +2059,35 @@
       "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-5.jpg",
       "/assets/documents/s8-tarea-set-a-control-metrologico-manometro-bomba-centrifuga-regla-de-decision-trazabilidad-metrologia-iacc/pagina-6.jpg"
     ]
+  },
+  {
+    "slug": "s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc",
+    "title": "S1 Tarea de Proyecto de Título para Ingeniería Industrial (IACC): fundamentación teórica, objetivos, marco teórico y metodología",
+    "description": "Tarea de la semana 1 de Proyecto de Título para Ingeniería Industrial IACC: planteamiento del problema, objetivos, justificación, marco teórico y metodología.",
+    "tags": [
+      "Proyecto de título",
+      "Planteamiento del problema",
+      "Objetivos de investigación",
+      "Marco teórico",
+      "Metodología"
+    ],
+    "institution": "iacc",
+    "course": "Proyecto de Título para Ingeniería Industrial",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 1,
+    "date": "2026-12-23",
+    "pdf": "/assets/documents/s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc/documento.pdf",
+    "cover": "/assets/documents/s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc/pagina-1.jpg",
+      "/assets/documents/s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc/pagina-2.jpg",
+      "/assets/documents/s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc/pagina-3.jpg",
+      "/assets/documents/s1-tarea-fundamentacion-teorica-objetivos-marco-teorico-metodologia-proyecto-de-titulo-ingenieria-industrial-iacc/pagina-4.jpg"
+    ]
   }
 ]
