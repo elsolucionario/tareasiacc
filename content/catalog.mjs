@@ -127,7 +127,7 @@ export const courseGroups = {
   negocios: ['Contabilidad de Costos', 'Software de Administración ERP', 'Administración de Procesos y Contratos', 'Economía Circular', 'Formulación de Proyectos', 'Administración Financiera', 'Economía', 'Innovación y Emprendimiento', 'Finanzas Estratégicas', 'Logística de Distribución y Transporte', 'Macroeconomía', 'Gestión Estratégica y Control de Gestión', 'Administración de Operaciones', 'Econometría', 'Comportamiento Organizacional y Liderazgo', 'Finanzas para la Toma de Decisiones', 'Control de Gestión'],
   ciencias: ['Métodos Cuantitativos', 'Cálculo', 'Herramientas de Álgebra y Cálculo', 'Física de Procesos', 'Termodinámica', 'Estadística y Probabilidades', 'Resistencia de Materiales', 'Cálculo de Varias Variables', 'Investigación de Operaciones'],
   construccion: ['Interpretación de Planos', 'Procesos Extractivos Químicos de Construcción', 'Cálculo Estructural', 'Cubicación y Presupuestos ICCE'],
-  formacion: ['Introducción a la Seguridad Privada', 'Emprendimiento e Intraemprendimiento', 'Habilidades para el Aprendizaje', 'Legislación Laboral y Comercial'],
+  formacion: ['Introducción a la Seguridad Privada', 'Salud Ocupacional y Epidemiología', 'Psicoprevención y Psicología de la Emergencia', 'Emprendimiento e Intraemprendimiento', 'Habilidades para el Aprendizaje', 'Legislación Laboral y Comercial'],
 };
 export const slugify = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const courses = Object.entries(courseGroups).flatMap(([area, names]) => names.map(name => ({ id: slugify(name), name, area })));

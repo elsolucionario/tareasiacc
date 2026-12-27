@@ -2122,5 +2122,65 @@
       "/assets/documents/s8-tarea-soporte-con-canal-en-v-capas-osnap-coordenadas-verificacion-autocad-interpretacion-de-planos-iacc/pagina-6.jpg",
       "/assets/documents/s8-tarea-soporte-con-canal-en-v-capas-osnap-coordenadas-verificacion-autocad-interpretacion-de-planos-iacc/pagina-7.jpg"
     ]
+  },
+  {
+    "slug": "s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc",
+    "title": "S6 Tarea Set A de Salud Ocupacional y Epidemiología (IACC): método epidemiológico, factores de riesgo e informe de diagnóstico",
+    "description": "Tarea de la semana 6 de Salud Ocupacional y Epidemiología IACC: método epidemiológico en una fábrica de zapatos, factores de riesgo e informe de diagnóstico.",
+    "tags": [
+      "Método epidemiológico",
+      "Factores de riesgo",
+      "Exposición a químicos",
+      "Informe de diagnóstico",
+      "Vigilancia de la salud"
+    ],
+    "institution": "iacc",
+    "course": "Salud Ocupacional y Epidemiología",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 6,
+    "date": "2026-12-27",
+    "pdf": "/assets/documents/s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-set-a-metodo-epidemiologico-ocupacional-fabrica-de-zapatos-salud-ocupacional-y-epidemiologia-iacc/pagina-4.jpg"
+    ]
+  },
+  {
+    "slug": "s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc",
+    "title": "S6 Tarea de Psicoprevención y Psicología de la Emergencia (IACC): técnicas de autocontrol, manejo colectivo y plan de prevención",
+    "description": "Tarea de la semana 6 de Psicoprevención y Psicología de la Emergencia IACC: autocontrol, manejo colectivo de la conducta y plan tras un accidente en obra.",
+    "tags": [
+      "Psicología de la emergencia",
+      "Autocontrol",
+      "Manejo colectivo",
+      "Gestión basada en la conducta",
+      "Plan de prevención"
+    ],
+    "institution": "iacc",
+    "course": "Psicoprevención y Psicología de la Emergencia",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 6,
+    "date": "2026-12-27",
+    "pdf": "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/pagina-4.jpg"
+    ]
   }
 ]
