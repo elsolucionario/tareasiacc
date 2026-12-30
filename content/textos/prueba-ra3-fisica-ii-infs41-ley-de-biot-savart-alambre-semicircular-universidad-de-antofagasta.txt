@@ -1,0 +1,14 @@
+Prueba RA3 – Física II INFS41 – Universidad de Antofagasta (UANTOF)
+Departamento de Física – 29 de diciembre de 2026 – 2 semestre 2026
+
+Ejercicio 2
+
+El alambre conductor de la figura está formado por dos segmentos rectos, cada uno de largo L, unidos por un segmento semicircular de radio a. Por el alambre circula una corriente eléctrica I, en el sentido indicado en la figura. Usando la ley de Biot-Savart:
+
+a) Calcule, mostrando su desarrollo, el campo magnético producido por cada segmento recto en el punto O de la figura (centro del segmento semicircular).
+
+b) Calcule, mostrando su desarrollo, el campo magnético producido por el segmento semicircular en el punto O de la figura (centro del segmento semicircular).
+
+c) Vuelva a realizar lo solicitado en a) y b) considerando que la corriente eléctrica I circula en sentido opuesto.
+
+Figura: dos tramos rectos horizontales de largo L unidos por una semicircunferencia superior de radio a y centro O; la corriente I circula de derecha a izquierda.

@@ -2182,5 +2182,57 @@
       "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/pagina-3.jpg",
       "/assets/documents/s6-tarea-tecnicas-psicologicas-autocontrol-manejo-colectivo-psicoprevencion-y-psicologia-de-la-emergencia-iacc/pagina-4.jpg"
     ]
+  },
+  {
+    "slug": "prueba-ra3-fisica-ii-infs41-fuerza-magnetica-espira-triangular-universidad-de-antofagasta",
+    "title": "Prueba RA3 de Física II, Universidad de Antofagasta (UANTOF): fuerza magnética sobre una espira triangular",
+    "description": "Ejercicio 1 de la Prueba RA3 de Física II INFS41, Universidad de Antofagasta: fuerza magnética sobre una espira triangular equilátera en un campo uniforme.",
+    "tags": [
+      "Fuerza magnética",
+      "Espira triangular",
+      "Campo magnético uniforme",
+      "Corriente eléctrica"
+    ],
+    "institution": "uantof",
+    "course": "Física II",
+    "type": "Prueba",
+    "week": null,
+    "date": "2026-12-30",
+    "format": "imagen",
+    "pages": 1,
+    "pageSize": [
+      1400,
+      1506
+    ],
+    "cover": "/assets/imagenes/prueba-ra3-fisica-ii-infs41-fuerza-magnetica-espira-triangular-universidad-de-antofagasta/portada.jpg",
+    "images": [
+      "/assets/imagenes/prueba-ra3-fisica-ii-infs41-fuerza-magnetica-espira-triangular-universidad-de-antofagasta/imagen.webp"
+    ]
+  },
+  {
+    "slug": "prueba-ra3-fisica-ii-infs41-ley-de-biot-savart-alambre-semicircular-universidad-de-antofagasta",
+    "title": "Prueba RA3 de Física II, Universidad de Antofagasta (UANTOF): ley de Biot-Savart en un alambre con tramo semicircular",
+    "description": "Ejercicio 2 de la Prueba RA3 de Física II INFS41, Universidad de Antofagasta: campo magnético con la ley de Biot-Savart en un alambre recto y semicircular.",
+    "tags": [
+      "Ley de Biot-Savart",
+      "Campo magnético",
+      "Alambre semicircular",
+      "Corriente eléctrica"
+    ],
+    "institution": "uantof",
+    "course": "Física II",
+    "type": "Prueba",
+    "week": null,
+    "date": "2026-12-30",
+    "format": "imagen",
+    "pages": 1,
+    "pageSize": [
+      1400,
+      1276
+    ],
+    "cover": "/assets/imagenes/prueba-ra3-fisica-ii-infs41-ley-de-biot-savart-alambre-semicircular-universidad-de-antofagasta/portada.jpg",
+    "images": [
+      "/assets/imagenes/prueba-ra3-fisica-ii-infs41-ley-de-biot-savart-alambre-semicircular-universidad-de-antofagasta/imagen.webp"
+    ]
   }
 ]
