@@ -2234,5 +2234,35 @@
     "images": [
       "/assets/imagenes/prueba-ra3-fisica-ii-infs41-ley-de-biot-savart-alambre-semicircular-universidad-de-antofagasta/imagen.webp"
     ]
+  },
+  {
+    "slug": "s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc",
+    "title": "S6 Tarea Set C de Análisis e Interpretación de Datos en Minería (IACC): Excel, BUSCARV, tabla dinámica, TMEF, TMPR y dashboard",
+    "description": "Tarea de la semana 6 de Análisis e Interpretación de Datos en Minería IACC (Set C): mina Santa Fe en Excel, BUSCARV, tabla dinámica, TMEF, TMPR y dashboard.",
+    "tags": [
+      "Excel",
+      "BUSCARV e ÍNDICE-COINCIDIR",
+      "Tabla dinámica",
+      "TMEF y TMPR",
+      "Dashboard de KPI"
+    ],
+    "institution": "iacc",
+    "course": "Análisis e Interpretación de Datos en Minería",
+    "type": "Tarea",
+    "pages": 4,
+    "week": 6,
+    "date": "2027-01-01",
+    "pdf": "/assets/documents/s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc/documento.pdf",
+    "cover": "/assets/documents/s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc/portada.jpg",
+    "pageSize": [
+      1000,
+      1295
+    ],
+    "images": [
+      "/assets/documents/s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc/pagina-1.jpg",
+      "/assets/documents/s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc/pagina-2.jpg",
+      "/assets/documents/s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc/pagina-3.jpg",
+      "/assets/documents/s6-tarea-set-c-excel-mina-santa-fe-buscarv-tabla-dinamica-tmef-tmpr-dashboard-analisis-de-datos-en-mineria-iacc/pagina-4.jpg"
+    ]
   }
 ]

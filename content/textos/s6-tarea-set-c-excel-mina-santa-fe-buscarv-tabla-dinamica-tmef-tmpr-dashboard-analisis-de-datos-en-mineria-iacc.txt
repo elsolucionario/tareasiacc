@@ -1,0 +1,183 @@
+## Página 1
+
+PAG. 1
+
+TAREA UNIDAD 2 | ANÁLISIS E INTERPRETACIÓN DE DATOS EN MINERÍA
+
+IACC | 2026
+
+Instrucciones de la Tarea
+
+Estudiante:
+
+A continuación, te presentamos la actividad evaluativa de la unidad. En primer lugar, encontrarás una situación problemática o caso relacionado con el mundo laboral, la que deberás resolver respondiendo las preguntas que se presentan. Esto tiene como propósito evidenciar el logro del aprendizaje propuesto para esta semana.
+
+Antes de comenzar considera lo siguiente:
+
+• Una vez que la entregues, tu docente la revisará empleando la rúbrica o pauta
+
+disponible en el aula, la que contiene los indicadores de evaluación propuestos para esta unidad. Por ello, te invitamos a revisarla antes de comenzar.
+
+• Las respuestas deben ser una elaboración propia. Te puedes apoyar en los
+
+objetos virtuales de aprendizaje de la unidad, en la bibliografía obligatoria o complementaria de la asignatura, en otros textos o sitios web relacionados con los contenidos de la pregunta.
+
+• Recuerda que los datos estadísticos o las referencias a citas de autores, se
+
+deben señalar en la sección Referencias bibliográficas, ubicada al final de la tarea, pues esto da fundamento y veracidad a tu respuesta y forma parte de tu calificación.
+
+Tarea
+
+UNIDAD 2
+
+ANÁLISIS E INTERPRETACIÓN DE DATOS EN MINERÍA
+
+## Página 2
+
+PAG. 2
+
+TAREA UNIDAD 2 | ANÁLISIS E INTERPRETACIÓN DE DATOS EN MINERÍA
+
+IACC | 2026
+
+• Te sugerimos que utilices la Norma APA para referenciar. Puedes buscar el
+
+Manual sobre Normas APA disponible en la colección CREDTI de la Biblioteca Virtual de IACC. Cuida tu redacción y ortografía.
+
+• Si tienes dudas, puedes realizar consultas al docente en el Foro de Interacción
+
+de la unidad.
+
+• La tarea debe ser desarrollada en la plantilla establecida por IACC, disponible
+
+para ser descargada desde la plataforma de la asignatura junto a estas instrucciones.
+
+• Como respaldo del trabajo realizado, deberás adjuntar el archivo Excel utilizado
+
+para desarrollar la actividad. Este archivo debe contener los datos, cálculos, procedimientos y/o análisis efectuados para obtener los resultados presentados en tus respuestas.
+
+Envía el documento creado con tu nombre y apellido (Nombre_Apellido_Tarea2) en formato PDF.
+
+Desarrollo de la actividad
+
+La mina subterránea Santa Fe opera con un jumbo de perforación JUM-01 (Jumbo Sandvik DD422), una pala LHD-05 (Pala LHD CAT R1700) para la extracción del mineral y un camión de bajo perfil CAM-03 (Camión bajo perfil Toro 40D) para el transporte interior mina. El área de planificación gestiona la información operacional de estos equipos en Microsoft Excel, consolidando diariamente los reportes de turno y mensualmente la base de datos de producción y costos de extracción y transporte.
+
+Con el propósito de estandarizar el procesamiento de esta información, la mina dispone de una tabla maestra de equipos (BaseEquipos), que registra el código, el área, la capacidad nominal y el estado de mantención de cada equipo, y que debe relacionarse con los reportes diarios de producción mediante funciones de búsqueda y referencia. Asimismo, el área de mantención registra los eventos de falla de cada equipo, clasificando las horas de detención según la metodología ASARCO para el cálculo de los indicadores de confiabilidad y mantenibilidad.
+
+Toda la información de este caso: el reporte de turno sin procesar, la tabla maestra de equipos, la base de datos de producción y costos y el registro de eventos de falla se encuentran en el archivo Excel adjunto SET_C_Santa_Fe_ANIDM1201.xlsx, distribuida en las hojas Reporte_Turno, BaseEquipos, Produccion_Costos y Fallas. La hoja Dashboard se entrega en blanco como espacio de trabajo para la última actividad.
+
+## Página 3
+
+PAG. 3
+
+TAREA UNIDAD 2 | ANÁLISIS E INTERPRETACIÓN DE DATOS EN MINERÍA
+
+IACC | 2026
+
+A continuación, completa las siguientes actividades:
+
+1. Revisa la hoja Reporte_Turno del archivo Excel adjunto, correspondiente al reporte
+
+de turno sin procesar del equipo LHD-05 (Pala LHD CAT R1700).
+
+a) Identifica al menos cuatro problemas de estructura o normalización presentes
+
+en los datos, indicando la celda o campo afectado.
+
+b) Propone la estructura corregida de la base de datos (encabezados, tipo de dato
+
+de cada columna y regla de normalización aplicada a cada problema detectado) y constrúyela como una Tabla de Excel.
+
+c) Diseña una regla de validación de datos para la columna Equipo que impida el
+
+ingreso de códigos inconsistentes en futuros reportes, especificando el tipo de validación utilizada y su configuración.
+
+2. En la hoja BaseEquipos se encuentra la tabla maestra de equipos de Santa Fe. En el
+
+reporte diario de producción, cada fila contiene únicamente el código de equipo (por ejemplo, "LHD-05") y se requiere incorporar automáticamente el campo Estado del equipo.
+
+a) Utiliza la fórmula BUSCARV que permite traer el Estado desde BaseEquipos
+
+hacia el reporte de producción, indicando el valor concreto de cada argumento para este caso.
+
+b) Usa la fórmula equivalente utilizando ÍNDICE y COINCIDIR.
+
+c) El área de mantención agrega una nueva columna "Responsable" entre el
+
+Código y el Estado en BaseEquipos. Explica qué ocurre con cada una de las dos fórmulas anteriores tras este cambio y justifica cuál de las dos funciones resulta más robusta en este escenario.
+
+3. La hoja Produccion_Costos contiene la base de datos de producción y costos de
+
+Santa Fe correspondiente a noviembre, diciembre y enero.
+
+a) Especifica cómo configurarías una tabla dinámica para obtener el total de
+
+toneladas y el costo operativo total por operación unitaria y por mes, indicando qué campo ubicarías en Filas, cuál en Columnas y cuáles en Valores, junto con la función de resumen utilizada en cada caso.
+
+b) Construye la tabla dinámica y presenta los resultados obtenidos (toneladas y
+
+costo total por operación unitaria y mes).
+
+c) Interpreta los resultados: ¿Qué operación unitaria presenta el mayor costo
+
+operativo total del período? ¿Qué acción de gestión sugerirías?
+
+4. La hoja Fallas registra los eventos de falla de equipos JUM-01 y LHD-05 durante un
+
+período de 15 días, junto con las horas de operación del período de cada equipo.
+
+a) Calcula el Tiempo Medio Entre Fallas (TMEF) y el Tiempo Medio de Reparación
+
+(TMPR) de cada equipo.
+
+b) Interpreta la diferencia: ¿Cuál de los dos equipos presenta mayor confiabilidad?
+
+¿Cuál presenta mayor mantenibilidad?
+
+## Página 4
+
+PAG. 4
+
+TAREA UNIDAD 2 | ANÁLISIS E INTERPRETACIÓN DE DATOS EN MINERÍA
+
+IACC | 2026
+
+c) Considerando ambos indicadores en conjunto, ¿Qué tipo de intervención de
+
+mantenimiento priorizarías para cada equipo (orientada a reducir la frecuencia de fallas o a mejorar la rapidez de la reparación)? Justifica.
+
+5. Con base en la hoja Produccion_Costos y el plan operacional mensual indicado más
+
+arriba:
+
+a) Calcula el porcentaje de cumplimiento del plan para cada operación unitaria y
+
+cada mes, y el costo unitario (USD/t) del trimestre para cada operación unitaria.
+
+b) Diseña, en la hoja Dashboard, un dashboard operacional básico: propón al
+
+menos tres KPI para la parte superior del panel (indicando su fórmula y el rango de datos del que se calculan) y dos gráficos para la parte inferior (indicando el tipo de gráfico y qué compara o muestra cada uno), justificando por qué cada elemento responde a una pregunta de gestión concreta.
+
+c) Aplica una regla de formato condicional basada en fórmulas a la tabla de
+
+porcentaje de cumplimiento, que muestre relleno rojo cuando el cumplimiento sea inferior a 95%, amarillo entre 95% y 100%, y verde cuando sea igual o superior a 100%.
+
+Indicadores de Evaluación
+
+• Construye y normaliza una base de datos operacional minera en Excel, aplicando
+
+reglas de estructura y validación.
+
+• Utiliza funciones de búsqueda y referencia consolidando datos provenientes de
+
+distintas fuentes operacionales (producción, mantenimiento, seguridad, entre otros.
+
+• Elabora tablas dinámicas que permitan el análisis de datos de producción o
+
+costos operacionales, interpretando los resultados obtenidos.
+
+• Calcula e interpreta indicadores de confiabilidad y mantenibilidad en el marco
+
+de la clasificación de horas ASARCO.
+
+• Construye e interpreta un dashboard básico de KPI operacionales en Excel.
